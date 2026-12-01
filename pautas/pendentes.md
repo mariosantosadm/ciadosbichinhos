@@ -27,7 +27,7 @@ Revisado em 07/11 pelo `pesquisador-seo` (datas e sazonalidade) e pelo `redator`
 
 **Reservas** (entram no lugar de qualquer local que travar): Cachorro idoso dormindo muito: o que muda na rotina (sênior, sem verificação); *(proposta)* Brincadeiras para cachorro idoso: como gastar energia sem forçar as articulações (sênior, linkar artrite e brinquedo certo); *(proposta)* Cachorro assustado no dia seguinte aos fogos ou ao trovão (só se ficar restrita ao dia seguinte e não repetir o post de 28/12).
 
-**Pendência antes de 01/12:** o Mário abre a Lei 7.870/2026 no SINJ-DF e confere se ela substitui a Lei 6.647/2020 (fogos), a lei de guia e coleira ou a Lei 7.765/2025 (Cria). Sinal vindo de busca (legisweb e FAOLEX), não confirmado.
+**Lei 7.870/2026 (conferida pelo Mário no SINJ-DF em 01/12):** existe (06/05/2026, DODF 84 de 11/05/2026), institui o Código de Direitos e Bem-estar Animal do DF e, no art. 194, IV, revoga a Lei 4.060/2007; mas consta como **suspensa por liminar** (ADIs 0730828-58.2026.8.07.0000 e 0725974-21.2026.8.07.0000, TJDFT, 13/07/2026). Alcance das liminares não conferido. Nas pautas de 11/12 (guia e coleira), 18/12 (Cria) e 23/12 (fogos), conferir no SINJ-DF se a 7.870 revoga também essas leis e escrever do mesmo jeito do post de 02/12: citar a lei que a fonte oficial cita e informar que o novo código está suspenso, sem afirmar qual vale.
 
 As linhas marcadas *(proposta)* (21/12 a 01/01) foram sugeridas em 28/11 pelo `pesquisador-seo` e ajustadas pelo `redator`; aguardam o "aprovado" do Mário.
 
