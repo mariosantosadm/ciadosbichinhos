@@ -53,12 +53,18 @@ O pin é criado **sozinho** pelo Pinterest: cada pasta do Pinterest está ligada
 
 1. Antes de criar o arquivo do post (passo e), confira que o frontmatter tem `pinBoard` com uma das 4 pastas: `alimentacao`, `comportamento`, `cuidados-e-higiene` ou `saude-e-seguranca` (use a pasta que o `social-media` costuma escolher para o tema; sem `pinBoard`, vale a padrão pela categoria em `src/lib/pinterest.ts`).
 2. Depois do deploy, confira que o post aparece em `https://ciadosbichinhos.com.br/pinterest/<pinBoard>.xml` com o `<enclosure>` do pin, e diga ao Mário: "o Pinterest deve criar o pin sozinho nas próximas horas (até ~1 dia), na pasta X".
-3. **Enquanto o RSS não estiver ligado** (o Pinterest ainda não gravou a reivindicação do site; conferido em 27/11/2026), entregue ao Mário o prompt abaixo para o Claude in Chrome, com os textos da variação 1 e a pasta. Ele usa o "Salvar do URL" com o endereço do post: a página traz a arte do pin no bloco "Salve no Pinterest" (testado em 27/11/2026). Não peça para baixar nem anexar imagem.
+3. **Feeds conectados no Pinterest** (o site foi reivindicado em 02/12/2026; o Pinterest recusa feed vazio, com a mensagem "Não há itens no feed RSS.", então cada feed é conectado quando recebe o primeiro post, publicado a partir de 03/12/2026). Atualize esta lista quando o Mário confirmar uma conexão:
+   - `saude-e-seguranca`: não conectado
+   - `comportamento`: não conectado
+   - `cuidados-e-higiene`: não conectado
+   - `alimentacao`: não conectado
+
+   **Se a pasta do post já estiver conectada:** só confira o feed (item 2). **Se ainda não estiver:** depois do deploy, confira que o feed já tem o item e entregue ao Mário o prompt abaixo para o Claude in Chrome (ao conectar, o Pinterest cria o pin desse post sozinho; não crie pin manual, senão duplica):
 
 ```
-No Pinterest (já estou logado), crie UM pin a partir do endereço do post: abra Criar > Criar pin > "Salvar do URL" e cole <URL_DO_POST> . Na lista de imagens, selecione SÓ a arte vertical do pin, com o título "<pinTitle>" e o logo Cia dos Bichinhos (não escolha a foto). Depois preencha: título: <título da variação 1>; descrição: <descrição da variação 1>; link de destino: <URL_DO_POST>; pasta: <pasta>; tags (se houver o campo): <tags>. Se a arte do pin não aparecer na lista, me diga quais imagens apareceram e pare. Preencha tudo e PARE antes de publicar, para eu revisar e clicar em Publicar. Não crie mais de um pin e não mexa em nenhuma outra configuração da conta.
+No Pinterest (conta Cia dos Bichinhos, já estou logado), conecte UM feed RSS: vá em Configurações > Importar conteúdo > Criar Pins em massa > Publicar automaticamente > Conectar o feed RSS. URL do feed: https://ciadosbichinhos.com.br/pinterest/<pinBoard>.xml ; pasta: <nome da pasta>. Se recusar por causa do domínio, tente com "www." na frente (https://www.ciadosbichinhos.com.br/pinterest/<pinBoard>.xml). Se recusar por outro motivo, pare e me diga a mensagem exata. Não crie pins manualmente e não mexa em nenhuma outra configuração. No fim, me diga se o feed ficou conectado e em qual pasta.
 ```
 
-   Quando o RSS for ligado, este passo deixa de existir: aí só confira que o post entrou no feed.
+   Se o feed não conectar de jeito nenhum, volte ao plano B: o prompt de "Salvar do URL" (pin manual), usado até 02/12/2026: abrir Criar > Criar pin > "Salvar do URL" com o endereço do post, escolher só a arte vertical do pin, preencher título, descrição, link, pasta e tags da variação 1 e PARAR antes de publicar.
 
 Não pule esta etapa — ela é parte obrigatória do fluxo do `/post`, mesmo quando não for pedida explicitamente na invocação do comando.
