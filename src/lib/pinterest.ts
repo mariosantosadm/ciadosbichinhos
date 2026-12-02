@@ -15,6 +15,20 @@ export type PinterestBoard = keyof typeof PINTEREST_BOARDS;
 // feeds RSS passam a publicar sozinhos. Incluir posts antigos faria o Pinterest duplicar pins.
 export const PINTEREST_FEED_DESDE = new Date('2026-12-03T00:00:00Z');
 
+// Posts antigos, ainda sem pin no Pinterest (confirmado pelo Mário em 02/12/2026), que entram
+// nos feeds para cada pasta ter pelo menos 1 item: o Pinterest recusa feed vazio.
+// Ao conectar o feed, o Pinterest cria o pin deles. Não incluir post que já tenha pin.
+export const PINTEREST_FEED_EXTRA = new Set<string>([
+  'cachorro-comeu-bala-ou-chiclete-sem-acucar-o-perigo-do-xilitol', // alimentacao
+  'ansiedade-de-separacao-em-caes-como-identificar-e-ajudar', // comportamento
+  'produtos-de-higiene-pet-mais-sustentaveis-o-que-considerar', // cuidados-e-higiene
+  'sinais-de-que-seu-pet-esta-doente', // saude-e-seguranca (pinBoard no frontmatter)
+]);
+
+export function entraNoFeedPinterest(post: CollectionEntry<'blog'>): boolean {
+  return post.data.pubDate >= PINTEREST_FEED_DESDE || PINTEREST_FEED_EXTRA.has(post.slug);
+}
+
 // Pasta do post: a do frontmatter (pinBoard) ou, se não houver, uma padrão pela categoria.
 export function pinterestBoardOf(post: CollectionEntry<'blog'>): PinterestBoard {
   if (post.data.pinBoard) return post.data.pinBoard;

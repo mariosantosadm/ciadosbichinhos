@@ -6,7 +6,7 @@ import { getCollection } from 'astro:content';
 import type { APIContext } from 'astro';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
-import { PINTEREST_BOARDS, PINTEREST_FEED_DESDE, pinterestBoardOf } from '../../lib/pinterest';
+import { PINTEREST_BOARDS, entraNoFeedPinterest, pinterestBoardOf } from '../../lib/pinterest';
 
 function csv(value: string): string {
   return `"${value.replace(/"/g, '""')}"`;
@@ -15,7 +15,7 @@ function csv(value: string): string {
 export async function GET(context: APIContext) {
   const site = (context.site ?? new URL('https://ciadosbichinhos.com.br')).toString().replace(/\/$/, '');
   const posts = (await getCollection('blog'))
-    .filter((p) => p.data.pubDate >= PINTEREST_FEED_DESDE)
+    .filter((p) => entraNoFeedPinterest(p))
     .filter((p) => existsSync(path.join(process.cwd(), 'public', 'pins', `${p.slug}.png`)))
     .sort((a, b) => a.data.pubDate.valueOf() - b.data.pubDate.valueOf());
 

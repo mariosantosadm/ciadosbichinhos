@@ -6,7 +6,7 @@ import { getCollection } from 'astro:content';
 import type { APIContext } from 'astro';
 import { existsSync, statSync } from 'node:fs';
 import path from 'node:path';
-import { PINTEREST_BOARDS, PINTEREST_FEED_DESDE, pinterestBoardOf, type PinterestBoard } from '../../lib/pinterest';
+import { PINTEREST_BOARDS, entraNoFeedPinterest, pinterestBoardOf, type PinterestBoard } from '../../lib/pinterest';
 
 export function getStaticPaths() {
   return Object.keys(PINTEREST_BOARDS).map((pasta) => ({ params: { pasta } }));
@@ -16,7 +16,7 @@ export async function GET(context: APIContext) {
   const pasta = context.params.pasta as PinterestBoard;
   const site = (context.site ?? new URL('https://ciadosbichinhos.com.br')).toString().replace(/\/$/, '');
   const posts = (await getCollection('blog'))
-    .filter((p) => p.data.pubDate >= PINTEREST_FEED_DESDE && pinterestBoardOf(p) === pasta)
+    .filter((p) => entraNoFeedPinterest(p) && pinterestBoardOf(p) === pasta)
     .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
 
   const items = posts.flatMap((post) => {

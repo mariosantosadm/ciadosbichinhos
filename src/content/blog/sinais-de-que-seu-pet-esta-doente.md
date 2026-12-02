@@ -7,6 +7,7 @@ species: ambos
 pilar: cuidar
 tags: ["saúde do pet", "sinais de doença", "emergência veterinária"]
 heroImage: "https://cdn.pixabay.com/photo/2019/05/07/12/53/vet-4185908_1280.jpg"
+pinBoard: saude-e-seguranca
 affiliate: false
 ---
 
