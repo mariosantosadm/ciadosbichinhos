@@ -54,10 +54,10 @@ O pin é criado **sozinho** pelo Pinterest: cada pasta do Pinterest está ligada
 1. Antes de criar o arquivo do post (passo e), confira que o frontmatter tem `pinBoard` com uma das 4 pastas: `alimentacao`, `comportamento`, `cuidados-e-higiene` ou `saude-e-seguranca` (use a pasta que o `social-media` costuma escolher para o tema; sem `pinBoard`, vale a padrão pela categoria em `src/lib/pinterest.ts`).
 2. Depois do deploy, confira que o post aparece em `https://ciadosbichinhos.com.br/pinterest/<pinBoard>.xml` com o `<enclosure>` do pin, e diga ao Mário: "o Pinterest deve criar o pin sozinho nas próximas horas (até ~1 dia), na pasta X".
 3. **Feeds conectados no Pinterest** (o site foi reivindicado em 02/12/2026; o Pinterest recusa feed vazio, com a mensagem "Não há itens no feed RSS.", então cada feed é conectado quando recebe o primeiro post, publicado a partir de 03/12/2026). Atualize esta lista quando o Mário confirmar uma conexão:
-   - `saude-e-seguranca`: não conectado
-   - `comportamento`: não conectado
-   - `cuidados-e-higiene`: não conectado
-   - `alimentacao`: não conectado
+   - `saude-e-seguranca`: conectado em 02/12/2026
+   - `comportamento`: conectado em 02/12/2026
+   - `cuidados-e-higiene`: conectado em 02/12/2026
+   - `alimentacao`: conectado em 02/12/2026
 
    **Se a pasta do post já estiver conectada:** só confira o feed (item 2). **Se ainda não estiver:** depois do deploy, confira que o feed já tem o item e entregue ao Mário o prompt abaixo para o Claude in Chrome (ao conectar, o Pinterest cria o pin desse post sozinho; não crie pin manual, senão duplica):
 
