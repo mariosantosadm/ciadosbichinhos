@@ -1,10 +1,3 @@
-<!--
-Rascunho do /preparar de 01/12/2026 para o post de qua 02/12/2026. Passou pelo redator e pelo revisor-tecnico.
-Correções do revisor aplicadas: "horário" e "endereço completo" fora da lista atribuída à Sepan; flagrante → PMDF; tabela com "animal bravio na rua" e Bombeiros 193; "Em vez disso" no lead; abrigo público sem prometer órgão.
-Verificação: itens 1 a 9 confirmados pelo Mário em 01/12/2026 (Sepan e SINJ-DF, via Claude in Chrome). Texto atualizado com: Lei 7.870/2026 existe, revoga a 4.060/2007, mas consta suspensa por liminar no SINJ-DF (o post não diz qual lei vale); exposição a riscos; MPDFT por canais específicos; nomes por extenso de CCZ, DIVAL, CBMDF, Ibram; resgate feito em geral por protetores e ONGs (sem nomes); atropelado doméstico "com coleira ou microchip".
-Foto recebida em 02/12 (Pexels 32687834). Decisões do Mário em 02/12: manter o 190 da PMDF conforme a Sepan; category "cuidados".
-Decisões do Mário: (a) manter o 190 da PMDF em flagrante (a Sepan dá o 190 da PM, mas na resposta sobre ataque); (b) category "cachorro" ou "cuidados" (o endereço não muda); (c) encurtar a "Resposta rápida" (~100 palavras).
--->
 ---
 title: "Maus-tratos ou animal abandonado no DF: a quem recorrer"
 description: "Viu maus-tratos ou achou um animal abandonado no DF? Veja o que reunir, onde denunciar e quem atende cada caso: PCDF, PMDF, Bombeiros, CCZ, HVEP e SLU."
@@ -19,6 +12,8 @@ heroImagePosition: "center 45%"
 pinTitle: "Maus-tratos no DF"
 pinSubtitle: "A quem recorrer em cada caso"
 pinBoard: saude-e-seguranca
+pinterestTitle: "Maus-tratos ou animal abandonado no DF: a quem recorrer em cada caso"
+pinterestDescription: "Viu maus-tratos ou achou um animal abandonado em Brasília? Veja o que reunir antes de denunciar e onde fazer a denúncia: Boletim de Ocorrência na PCDF, PMDF pelo 190 em flagrante, MPDFT ou Ouvidoria do Brasília Ambiental pelo 162. Saiba também quem atende cada caso no DF: Bombeiros, CCZ, HVEP e SLU. Informações conferidas em 01/12/2026 na página da Sepan-DF."
 affiliate: false
 ---
 
