@@ -2,19 +2,20 @@
 Rascunho do /preparar de 01/12/2026 para o post de qua 02/12/2026. Passou pelo redator e pelo revisor-tecnico.
 Correções do revisor aplicadas: "horário" e "endereço completo" fora da lista atribuída à Sepan; flagrante → PMDF; tabela com "animal bravio na rua" e Bombeiros 193; "Em vez disso" no lead; abrigo público sem prometer órgão.
 Verificação: itens 1 a 9 confirmados pelo Mário em 01/12/2026 (Sepan e SINJ-DF, via Claude in Chrome). Texto atualizado com: Lei 7.870/2026 existe, revoga a 4.060/2007, mas consta suspensa por liminar no SINJ-DF (o post não diz qual lei vale); exposição a riscos; MPDFT por canais específicos; nomes por extenso de CCZ, DIVAL, CBMDF, Ibram; resgate feito em geral por protetores e ONGs (sem nomes); atropelado doméstico "com coleira ou microchip".
-PENDENTE antes do /post: foto (heroImage e heroImageAlt vazios; sem animal ferido explícito).
+Foto recebida em 02/12 (Pexels 32687834). Decisões do Mário em 02/12: manter o 190 da PMDF conforme a Sepan; category "cuidados".
 Decisões do Mário: (a) manter o 190 da PMDF em flagrante (a Sepan dá o 190 da PM, mas na resposta sobre ataque); (b) category "cachorro" ou "cuidados" (o endereço não muda); (c) encurtar a "Resposta rápida" (~100 palavras).
 -->
 ---
 title: "Maus-tratos ou animal abandonado no DF: a quem recorrer"
 description: "Viu maus-tratos ou achou um animal abandonado no DF? Veja o que reunir, onde denunciar e quem atende cada caso: PCDF, PMDF, Bombeiros, CCZ, HVEP e SLU."
 pubDate: 2026-12-02
-category: cachorro
+category: cuidados
 species: ambos
 pilar: cuidar
 tags: ["brasília", "distrito federal", "maus-tratos", "animal abandonado", "denúncia", "sepan", "animal atropelado", "ccz", "hvep"]
-heroImage: ""
-heroImageAlt: ""
+heroImage: "https://images.pexels.com/photos/32687834/pexels-photo-32687834.jpeg"
+heroImageAlt: "Três filhotes de cachorro caramelo e branco deitados juntos sobre panos velhos azulados num canto de calçada, ao sol, olhando para a câmera"
+heroImagePosition: "center 45%"
 pinTitle: "Maus-tratos no DF"
 pinSubtitle: "A quem recorrer em cada caso"
 pinBoard: saude-e-seguranca
@@ -114,11 +115,11 @@ Para a remoção de animal morto em via pública, o responsável é o **SLU (Ser
 | Animal preso, em risco ou em local de difícil acesso | Corpo de Bombeiros, 193 |
 | Animal de rua bravio ou doente | CCZ (Secretaria de Saúde) |
 | Ataque de animal bravio na rua | PM, 190, ou PCDF, 197 |
-| Animal com risco sanitário (zoonose) | DIVAL (Secretaria de Saúde) |
+| Animal com risco sanitário (zoonose) | DIVAL |
 | Animal silvestre atropelado | Bombeiros, 193, ou PM Ambiental, 190 |
 | Cão ou gato atropelado | Clínica veterinária de emergência ou HVEP (nos horários de atendimento) |
 | Animal morto na via | SLU, pela Ouvidoria (162 ou Participa DF) |
 
 Denunciar maus-tratos é uma das atitudes que mais fazem diferença na vida dos animais, junto com outras que listamos em [5 atitudes simples que mudam a vida de um pet](/blog/dia-mundial-dos-animais-5-atitudes-simples-que-mudam-a-vida-de-um-pet/). E, se você também passeia com o seu cachorro pela cidade, vale ler o nosso [guia para passear com o cachorro no DF](/blog/pet-em-brasilia-guia-para-passear-com-o-cachorro-no-df/).
 
-*Informações conferidas em 01/12/2026 na página de perguntas frequentes da Sepan-DF. Canais e regras podem mudar: na dúvida, confirme no órgão.*
+*Informações conferidas em 01/12/2026 na página de perguntas frequentes da Sepan-DF e, sobre a Lei 7.870/2026, no SINJ-DF. Canais e regras podem mudar: na dúvida, confirme no órgão.*
