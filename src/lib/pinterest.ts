@@ -10,9 +10,10 @@ export const PINTEREST_BOARDS = {
 
 export type PinterestBoard = keyof typeof PINTEREST_BOARDS;
 
-// Só entram nos feeds posts publicados a partir desta data. Os anteriores já foram
-// pinados à mão (o de 23/11, viagem de fim de ano, também); incluí-los faria o Pinterest criar pins duplicados.
-export const PINTEREST_FEED_DESDE = new Date('2026-11-24T00:00:00Z');
+// Só entram nos feeds posts publicados a partir desta data. Até 02/12/2026 os pins foram
+// criados à mão (Claude in Chrome); o site foi reivindicado no Pinterest em 02/12/2026 e os
+// feeds RSS passam a publicar sozinhos. Incluir posts antigos faria o Pinterest duplicar pins.
+export const PINTEREST_FEED_DESDE = new Date('2026-12-03T00:00:00Z');
 
 // Pasta do post: a do frontmatter (pinBoard) ou, se não houver, uma padrão pela categoria.
 export function pinterestBoardOf(post: CollectionEntry<'blog'>): PinterestBoard {
