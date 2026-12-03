@@ -25,6 +25,7 @@ const {
   heroImage,
   heroImageAlt,
   heroImagePosition,
+  heroImageCredit,
   affiliate,
   affiliateProduct,
 } = post.data;
@@ -67,6 +68,11 @@ const dateFormatter = new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: 
             alt={heroImageAlt ?? title}
             style={`object-position: ${heroImagePosition ?? 'center'}`}
           />
+        )
+      }
+      {
+        heroImage && heroImageCredit && (
+          <p class="post-layout__credit">Foto: {heroImageCredit}</p>
         )
       }
 
@@ -177,6 +183,13 @@ const dateFormatter = new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: 
     object-fit: cover;
     border-radius: var(--radius);
     margin: 1.5rem 0;
+  }
+
+  .post-layout__credit {
+    margin: -1rem 0 1.5rem;
+    font-size: 0.8rem;
+    color: var(--color-text-muted, #5b6660);
+    text-align: right;
   }
 
   .post-layout__content {

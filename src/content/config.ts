@@ -15,6 +15,8 @@ const blog = defineCollection({
     heroImage: z.string().optional(),
     heroImageAlt: z.string().optional(),
     heroImagePosition: z.string().optional(),
+    // Crédito da foto (ex.: "Tony Oliveira/Agência Brasília"), mostrado sob a foto do post e no pin.
+    heroImageCredit: z.string().optional(),
     pinTitle: z.string().optional(),
     pinSubtitle: z.string().optional(),
     // Pasta do Pinterest onde o pin entra pelo feed RSS automático (src/pages/pinterest/[pasta].xml.ts).

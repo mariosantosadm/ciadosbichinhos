@@ -238,7 +238,34 @@ function computeTopPanelHeightB(pinTitle, pinSubtitle, fontSize) {
   );
 }
 
-function buildTree({ layout, category, affiliate, pinTitle, pinSubtitle, photoDataUri, topPanelHeightB, logoDataUri, fontSize }) {
+// Foto com crédito opcional (heroImageCredit) no canto inferior direito, exigido por fontes como a Agência Brasília.
+function photoNode({ src, width, height, credit }) {
+  const img = h('img', { src, width, height });
+  if (!credit) return img;
+  return h('div', { style: { position: 'relative', display: 'flex', width, height } }, [
+    img,
+    h(
+      'div',
+      {
+        style: {
+          position: 'absolute',
+          right: 16,
+          bottom: 12,
+          display: 'flex',
+          padding: '4px 10px',
+          borderRadius: 6,
+          background: 'rgba(0,0,0,0.55)',
+          color: '#FFFFFF',
+          fontSize: 20,
+          fontFamily: 'Nunito',
+        },
+      },
+      `Foto: ${credit}`
+    ),
+  ]);
+}
+
+function buildTree({ layout, category, affiliate, pinTitle, pinSubtitle, photoDataUri, topPanelHeightB, logoDataUri, fontSize, credit }) {
   const cat = CATEGORY_META[category] ?? CATEGORY_META.cuidados;
   const badges = [badgeNode(cat)];
   if (affiliate) badges.push(badgeNode(PUBLICIDADE_META));
@@ -249,7 +276,7 @@ function buildTree({ layout, category, affiliate, pinTitle, pinSubtitle, photoDa
       'div',
       { style: { width: WIDTH, height: HEIGHT, display: 'flex', flexDirection: 'column', background: GREEN, fontFamily: 'Nunito' } },
       [
-        h('img', { src: photoDataUri, width: WIDTH, height: PHOTO_HEIGHT_A }),
+        photoNode({ src: photoDataUri, width: WIDTH, height: PHOTO_HEIGHT_A, credit }),
         h(
           'div',
           {
@@ -296,7 +323,7 @@ function buildTree({ layout, category, affiliate, pinTitle, pinSubtitle, photoDa
           subtitleNode({ text: pinSubtitle, color: '#1C2620' }),
         ].filter(Boolean)
       ),
-      h('img', { src: photoDataUri, width: WIDTH, height: HEIGHT - topPanelHeightB - FOOTER_HEIGHT_B }),
+      photoNode({ src: photoDataUri, width: WIDTH, height: HEIGHT - topPanelHeightB - FOOTER_HEIGHT_B, credit }),
       h(
         'div',
         { style: { height: FOOTER_HEIGHT_B, background: GREEN, display: 'flex', alignItems: 'center', padding: `0 ${CONTENT_PADDING_X}px` } },
@@ -387,6 +414,7 @@ async function processPost(file, { fonts, logoDataUri }) {
     topPanelHeightB,
     logoDataUri,
     fontSize,
+    credit: data.heroImageCredit,
   });
 
   const svg = await satori(tree, { width: WIDTH, height: HEIGHT, fonts });
