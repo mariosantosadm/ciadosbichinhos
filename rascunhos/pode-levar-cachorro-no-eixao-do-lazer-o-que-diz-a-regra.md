@@ -3,7 +3,7 @@ Rascunho do /preparar de 03/12/2026 para o post de sex 04/12/2026. Passou pelo r
 Base: itens 1 a 5 confirmados pelo Mário em 03/12/2026 (DER-DF e SINJ-DF via Claude in Chrome) + Decreto 19.988 conferido em 18/11/2026.
 Correções do revisor aplicadas: "não fala de animais" limitado ao texto consultado (Anexo II não lido); "continua valendo" trocado por "a referência é" (Lei 7.870 suspensa, o post não afirma qual vale); rodapé com as duas datas; regra geral resumida com link para o post do Parque (evita bloco duplicado); frase de fumaça/papel corrigida; afirmações sobre o Eixão (asfalto, bicicletas) deixadas genéricas.
 PENDENTE: foto (heroImage e heroImageAlt vazios; evitar pessoa identificável em destaque).
-Opcional (decisão do Mário): acrescentar dica sobre chuva/trovão de dezembro ou sinais de calor excessivo.
+Acrescentada em 03/12, a pedido do Mário: dica sobre sinais de calor excessivo (sem diagnóstico, linkando o post do cão ofegante).
 -->
 ---
 title: "Pode levar cachorro no Eixão do Lazer? O que diz a regra"
@@ -61,6 +61,7 @@ A norma também proíbe usar as faixas de rolamento das vias ao lado do Eixão (
 Estas não são regras do Eixão. São cuidados de tutor que costumam deixar o passeio mais tranquilo:
 
 - **Cuidado com o asfalto quente.** Asfalto ao sol pode esquentar bastante perto do meio-dia. Antes de sair, encoste o dorso da mão no chão: se você não aguentar segurar alguns segundos, as patas dele também podem sofrer. Em geral, o começo da manhã é o horário mais fresco. Tem mais detalhes no post sobre [passeio com cachorro idoso no calor](/blog/passeio-com-cachorro-idoso-no-calor-horario-ritmo-e-piso/).
+- **Fique de olho nos sinais de calor demais.** Em geral, ofegar muito intenso, babar muito, andar mais devagar, parar e procurar sombra ou deitar no chão indicam que é hora de parar. Leve o cão para a sombra, ofereça água e encerre o passeio. Se ele não melhorar no fresco, ou se aparecerem gengiva muito vermelha, vômito, desorientação ou fraqueza, procure o veterinário imediatamente. Tem mais sobre isso no post [cachorro idoso ofegante no calor](/blog/cachorro-idoso-ofegante-no-calor-quando-e-normal-e-quando-preocupa/).
 - **Leve água.** Um pote dobrável ou uma garrafinha com bico resolve. Veja também o guia de [como manter seu pet hidratado no calor extremo](/blog/como-manter-seu-pet-hidratado-no-calor-extremo/).
 - **Guia curta.** Em área de lazer, costuma haver bicicletas, patins, corredores e crianças. Com a guia curta, o cão fica perto de você e é menos provável que alguém tropece ou leve um susto.
 - **Multidão pede atenção.** Em dia cheio, alguns cães ficam agitados ou inseguros. Rabo entre as pernas, corpo encolhido e tentativa de se esconder atrás de você costumam indicar que é hora de dar uma pausa ou ir embora.
