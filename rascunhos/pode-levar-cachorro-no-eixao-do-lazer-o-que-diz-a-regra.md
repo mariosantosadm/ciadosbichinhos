@@ -2,7 +2,7 @@
 Rascunho do /preparar de 03/12/2026 para o post de sex 04/12/2026. Passou pelo redator e pelo revisor-tecnico.
 Base: itens 1 a 5 confirmados pelo Mário em 03/12/2026 (DER-DF e SINJ-DF via Claude in Chrome) + Decreto 19.988 conferido em 18/11/2026.
 Correções do revisor aplicadas: "não fala de animais" limitado ao texto consultado (Anexo II não lido); "continua valendo" trocado por "a referência é" (Lei 7.870 suspensa, o post não afirma qual vale); rodapé com as duas datas; regra geral resumida com link para o post do Parque (evita bloco duplicado); frase de fumaça/papel corrigida; afirmações sobre o Eixão (asfalto, bicicletas) deixadas genéricas.
-Foto: Tony Oliveira/Agência Brasília (enviada pelo Mário em 03/12; crédito no campo heroImageCredit, mostrado sob a foto e no pin). Arquivo: public/images/blog/eixao-do-lazer-caes-na-guia.webp.
+Foto: Tony Winston/Agência Brasília (trocada pelo Mário em 03/12 por uma sem rostos; crédito no campo heroImageCredit, mostrado sob a foto e no pin). Arquivo: public/images/blog/eixao-do-lazer-cachorro-na-guia.webp.
 Acrescentada em 03/12, a pedido do Mário: dica sobre sinais de calor excessivo (sem diagnóstico, linkando o post do cão ofegante).
 -->
 ---
@@ -13,10 +13,10 @@ category: cachorro
 species: cachorro
 pilar: passear
 tags: ["brasília", "distrito federal", "eixão do lazer", "passeio com cachorro", "der-df", "focinheira", "decreto 19.988"]
-heroImage: "/images/blog/eixao-do-lazer-caes-na-guia.webp"
-heroImageAlt: "Um homem e três mulheres caminham pelo asfalto do Eixão do Lazer com três cães na guia: um cão grande de pelo branco e fofo, um cão pequeno preto e um cão peludo preto e branco; ao fundo, muita gente, barracas coloridas e árvores, sob céu azul"
-heroImagePosition: "5% 65%"
-heroImageCredit: "Tony Oliveira/Agência Brasília"
+heroImage: "/images/blog/eixao-do-lazer-cachorro-na-guia.webp"
+heroImageAlt: "Eixão do Lazer visto de trás: duas pessoas correm pelo asfalto com um cachorro pequeno branco e caramelo na guia azul; à frente, a via fechada para carros cheia de gente a pé e de bicicleta, com barracas e árvores na lateral"
+heroImagePosition: "center 75%"
+heroImageCredit: "Tony Winston/Agência Brasília"
 pinTitle: "Cachorro no Eixão do Lazer"
 pinSubtitle: "O que diz a regra no DF"
 pinBoard: comportamento
