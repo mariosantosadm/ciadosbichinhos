@@ -1,10 +1,3 @@
-<!--
-Rascunho do /preparar de 03/12/2026 para o post de sex 04/12/2026. Passou pelo redator e pelo revisor-tecnico.
-Base: itens 1 a 5 confirmados pelo Mário em 03/12/2026 (DER-DF e SINJ-DF via Claude in Chrome) + Decreto 19.988 conferido em 18/11/2026.
-Correções do revisor aplicadas: "não fala de animais" limitado ao texto consultado (Anexo II não lido); "continua valendo" trocado por "a referência é" (Lei 7.870 suspensa, o post não afirma qual vale); rodapé com as duas datas; regra geral resumida com link para o post do Parque (evita bloco duplicado); frase de fumaça/papel corrigida; afirmações sobre o Eixão (asfalto, bicicletas) deixadas genéricas.
-Foto: Tony Winston/Agência Brasília (trocada pelo Mário em 03/12 por uma sem rostos; crédito no campo heroImageCredit, mostrado sob a foto e no pin). Arquivo: public/images/blog/eixao-do-lazer-cachorro-na-guia.webp.
-Acrescentada em 03/12, a pedido do Mário: dica sobre sinais de calor excessivo (sem diagnóstico, linkando o post do cão ofegante).
--->
 ---
 title: "Pode levar cachorro no Eixão do Lazer? O que diz a regra"
 description: "Pode levar cachorro no Eixão do Lazer? O texto da norma não cita animais; a referência é a regra geral do DF: coleira e guia, focinheira e fezes recolhidas."
@@ -20,6 +13,8 @@ heroImageCredit: "Tony Winston/Agência Brasília"
 pinTitle: "Cachorro no Eixão do Lazer"
 pinSubtitle: "O que diz a regra no DF"
 pinBoard: comportamento
+pinterestTitle: "Cachorro no Eixão do Lazer, em Brasília: o que diz a regra"
+pinterestDescription: "Vai passear com o cachorro no Eixão do Lazer, em Brasília? No texto que consultamos, a norma do DER-DF para o Eixão não cita animais. A referência é a regra geral do DF para cão em lugar público: coleira e guia, focinheira nos casos previstos e fezes recolhidas. Veja também dicas para o passeio no calor e com cão idoso."
 affiliate: false
 ---
 
