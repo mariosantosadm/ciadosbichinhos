@@ -22,12 +22,16 @@ const OUT_DIR = path.join(ROOT, 'relatorios/dados');
 const SITE_DOMAIN = 'ciadosbichinhos.com.br';
 // Página de post: /blog/<slug>/ — exclui a lista /blog/ em si.
 const IS_POST_URL = /\/blog\/[^/]+\/$/;
+// Quantas consultas trazer no ranking geral (era 10 até 06/12/2026; com 10, o top cobria só ~9% das impressões).
+const TOP_QUERIES = 50;
 const GSC_SITE_URL = process.env.GSC_SITE_URL || `sc-domain:${SITE_DOMAIN}`;
 
 // Termos que marcam uma busca como local (Brasília/DF). Sintaxe RE2 do Search Console.
 // Ficaram de fora termos ambíguos num blog pet, como "guará" (lobo-guará).
 const LOCAL_QUERY_REGEX =
-  'bras[ií]lia|distrito federal|\\bdf\\b|asa (sul|norte)|lago (sul|norte)|[aá]guas claras|taguatinga|plano piloto|ceil[aâ]ndia|vicente pires|park way';
+  'bras[ií]lia|distrito federal|\\bdf\\b|\\bgdf\\b|asa (sul|norte)|lago (sul|norte)|[aá]guas claras|taguatinga|plano piloto|ceil[aâ]ndia|vicente pires|park way|' +
+  // Lugares e serviços locais que os posts cobrem e que aparecem sem "Brasília" na busca (incluídos em 06/12/2026).
+  'parque da cidade|[aá]gua mineral|parque nacional|metr[ôo]|eix[ãa]o|parano[aá]|parc[ãa]o|sepan|hvep|agenda df';
 
 // ---------- datas ----------
 
@@ -130,15 +134,28 @@ async function fetchSearchConsole() {
     { filters: [{ dimension: 'query', operator: 'includingRegex', expression: LOCAL_QUERY_REGEX }] },
   ];
 
-  const [totalsCurrent, totalsPrev, pages, queries, localCurrent, localPrev, localQueries] = await Promise.all([
+  const [totalsCurrent, totalsPrev, pages, queries, localCurrent, localPrev, localQueries, pageQueries] = await Promise.all([
     query(gscCurrentStart, gscCurrentEnd, []),
     query(gscPrevStart, gscPrevEnd, []),
     query(gscCurrentStart, gscCurrentEnd, ['page'], 1000),
-    query(gscCurrentStart, gscCurrentEnd, ['query'], 10),
+    query(gscCurrentStart, gscCurrentEnd, ['query'], TOP_QUERIES),
     query(gscCurrentStart, gscCurrentEnd, [], 1, localFilter),
     query(gscPrevStart, gscPrevEnd, [], 1, localFilter),
     query(gscCurrentStart, gscCurrentEnd, ['query'], 20, localFilter),
+    query(gscCurrentStart, gscCurrentEnd, ['page', 'query'], 1000),
   ]);
+
+  // Consultas por página: as 3 consultas com mais impressões de cada página (mostra de onde vem cada clique).
+  const porPagina = new Map();
+  for (const r of pageQueries.rows || []) {
+    const [pagina, consulta] = r.keys;
+    if (!porPagina.has(pagina)) porPagina.set(pagina, []);
+    porPagina.get(pagina).push({ consulta, clicks: r.clicks, impressions: r.impressions, position: r.position });
+  }
+  const consultasPorPagina = [...porPagina.entries()].map(([pagina, cs]) => ({
+    pagina,
+    consultas: cs.sort((a, b) => b.impressions - a.impressions).slice(0, 3),
+  }));
 
   const paginas = (pages.rows || []).map((r) => ({
     pagina: r.keys[0],
@@ -161,6 +178,7 @@ async function fetchSearchConsole() {
       ctr: r.ctr,
       position: r.position,
     })),
+    consultas_por_pagina: consultasPorPagina,
     buscas_locais: {
       regex: LOCAL_QUERY_REGEX,
       totais: { atual: totalsFrom(localCurrent), anterior: totalsFrom(localPrev) },
@@ -501,12 +519,26 @@ function buildResumoMarkdown(date, full) {
       { key: 'impressions', label: 'Impressões' },
       { key: 'position', label: 'Posição' },
     ]));
-    lines.push('', '### Top 10 consultas', tableRows(d.top_consultas.map(posicao), [
+    lines.push('', `### Top ${TOP_QUERIES} consultas`, tableRows(d.top_consultas.map(posicao), [
       { key: 'consulta', label: 'Consulta' },
       { key: 'clicks', label: 'Cliques' },
       { key: 'impressions', label: 'Impressões' },
       { key: 'position', label: 'Posição' },
     ]));
+    if (d.consultas_por_pagina?.length) {
+      lines.push('', '### Consultas por página (até 3 por página, por impressões)');
+      const linhas = [];
+      for (const pg of d.consultas_por_pagina) {
+        for (const c of pg.consultas) linhas.push({ pagina: pg.pagina.replace(/^https?:\/\/[^/]+/, ''), ...c, position: c.position.toFixed(1) });
+      }
+      lines.push(tableRows(linhas, [
+        { key: 'pagina', label: 'Página' },
+        { key: 'consulta', label: 'Consulta' },
+        { key: 'clicks', label: 'Cliques' },
+        { key: 'impressions', label: 'Impressões' },
+        { key: 'position', label: 'Posição' },
+      ]));
+    }
     const loc = d.buscas_locais;
     lines.push('', '### Buscas locais (Brasília/DF)');
     lines.push(`- Impressões: ${loc.totais.atual.impressions} (anterior: ${loc.totais.anterior.impressions}, ${pct(loc.totais.atual.impressions, loc.totais.anterior.impressions)})`);
