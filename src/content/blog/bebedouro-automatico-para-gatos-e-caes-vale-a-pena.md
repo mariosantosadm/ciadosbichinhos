@@ -16,7 +16,7 @@ affiliate: true
 
 ## Resposta rápida
 
-O bebedouro automático (também chamado de fonte de água) mantém a água em movimento e, em geral, filtrada. Muitos tutores gostam dele porque **alguns gatos e cães parecem preferir água corrente**, mas isso varia de animal para animal e **não há garantia** de que o seu vá beber mais. Vale a pena se você aceita **limpar com frequência** e trocar o filtro, e se quer testar uma alternativa ao pote comum.
+O bebedouro automático (também chamado de fonte de água) mantém a água em movimento e, em geral, filtrada. Muitos tutores gostam dele porque **alguns gatos e cães parecem preferir água corrente**, mas isso varia de animal para animal e **não há garantia** de que o seu vá beber mais. Vale a pena se você aceita **limpar com frequência** e trocar o filtro, e se quer testar uma alternativa ao pote comum. Mais abaixo, mostramos [os dois modelos que analisamos](#os-dois-modelos-o-que-o-anúncio-informa) e o que conferir antes de comprar.
 
 ## Para quem pode fazer sentido
 

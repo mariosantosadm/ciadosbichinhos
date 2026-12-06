@@ -40,7 +40,7 @@ Raças braquicefálicas — focinho curto, como pug, buldogue francês, buldogue
 - Mais de um ponto de água pela casa, especialmente se o pet passa o dia sozinho
 - Evitar passeio e exercício entre 11h e 16h, o pico de calor do dia
 - Nunca deixar o pet em carro fechado, nem "só um minutinho" — a temperatura interna sobe muito rápido e pode ser fatal
-- Gatos que bebem pouca água costumam aceitar melhor fontes de água corrente (bebedouro tipo fonte) do que tigela parada
+- Gatos que bebem pouca água costumam aceitar melhor fontes de água corrente ([bebedouro tipo fonte](/blog/bebedouro-automatico-para-gatos-e-caes-vale-a-pena/)) do que tigela parada
 
 ## Primeiros socorros leves, antes de virar emergência
 

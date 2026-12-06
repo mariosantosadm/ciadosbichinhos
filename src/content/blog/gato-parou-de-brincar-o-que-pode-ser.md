@@ -25,7 +25,7 @@ Pra um gato, brincar é treino de caça: ele persegue, espreita, salta e "captur
 - **Estresse e mudanças**: mudança de casa, novo morador, outro pet, obra, barulho ou alteração na rotina podem deixar o gato mais retraído.
 - **Dor ou desconforto**: gatos escondem dor muito bem. Problemas nas articulações, nos dentes ou na barriga podem tirar a vontade de correr e pular.
 - **Idade**: com o passar dos anos, o gato naturalmente fica mais calmo e dorme mais. Em idosos, também pode haver rigidez nas articulações.
-- **Peso acima do ideal**: gato com sobrepeso tende a se cansar rápido e a evitar brincadeiras mais agitadas.
+- **Peso acima do ideal**: gato com sobrepeso tende a se cansar rápido e a evitar brincadeiras mais agitadas. Se o seu gato é castrado, vale ver também [o que olhar no rótulo da ração para gatos castrados](/blog/melhor-racao-para-gatos-castrados-comparativo/).
 - **Problemas de saúde**: algumas doenças deixam o gato mais apático. Só o veterinário consegue investigar a causa.
 
 ## O que observar
