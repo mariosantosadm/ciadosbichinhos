@@ -10,6 +10,7 @@
 - 2026-12-05 — Pauta local que não fechar a verificação é trocada, nunca publicada sem confirmar — cada pauta local tem uma substituta definida (em 09 e 11/12, a castração).
 - 2026-11-24 — Sem fonte oficial, a pauta muda de recorte em vez de citar terceiros (adoção virou o panorama dos serviços do GDF) — ONG citada pelo nome fica fora.
 - 2026-12-06 — O comparativo de cama ortopédica é um post novo, com afiliado — post informativo não vira post de afiliado: cria-se o comparativo à parte e linka-se.
+- 2026-12-06 — Mário manteve "segunda é sempre pet idoso", mesmo dando ~33% (acima dos 30% da base) — não trocar segunda por local sem nova decisão.
 
 ## Texto
 - 2026-11 — Além de dose e diagnóstico, nada de calmante, floral, feromônio ou "induzir vômito em casa".
@@ -24,6 +25,7 @@
 - 2026-12-02 — Posts até 02/12 ficam fora dos feeds (já foram pinados à mão) — não incluí-los.
 - 2026-12-03 — O título do Rich Pin vem do `og:title` sem o sufixo " | Cia dos Bichinhos" — não reintroduzir o sufixo.
 - 2026-12-06 — Pin de reforço (bebedouro, ração) aprovado — permitido com arte e texto novos, sem duplicar pin existente.
+- 2026-12-06 — Mário manteve os pins de posts locais saindo pelo feed — não tirar post local do feed do Pinterest.
 
 ## Local
 - 2026-12-01 — A Lei 7.870/2026 está suspensa por liminar — citar a lei que a fonte oficial cita, dizer que o novo código está suspenso, sem afirmar qual vale; conferir no SINJ-DF a cada pauta que toque lei distrital.
