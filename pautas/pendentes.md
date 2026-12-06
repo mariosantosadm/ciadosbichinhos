@@ -29,7 +29,7 @@ Revisado em 07/11 pelo `pesquisador-seo` (datas e sazonalidade) e pelo `redator`
 
 **Lei 7.870/2026 (conferida pelo Mário no SINJ-DF em 01/12):** existe (06/05/2026, DODF 84 de 11/05/2026), institui o Código de Direitos e Bem-estar Animal do DF e, no art. 194, IV, revoga a Lei 4.060/2007; mas consta como **suspensa por liminar** (ADIs 0730828-58.2026.8.07.0000 e 0725974-21.2026.8.07.0000, TJDFT, 13/07/2026). Alcance das liminares não conferido. Nas pautas de 11/12 (guia e coleira), 18/12 (Cria) e 23/12 (fogos), conferir no SINJ-DF se a 7.870 revoga também essas leis e escrever do mesmo jeito do post de 02/12: citar a lei que a fonte oficial cita e informar que o novo código está suspenso, sem afirmar qual vale.
 
-As linhas marcadas (21/12 a 01/01) foram sugeridas em 28/11 pelo `pesquisador-seo` e ajustadas pelo `redator`; aguardam o "aprovado" do Mário.
+As pautas de 21/12 a 01/01 foram aprovadas pelo Mário em 06/12/2026 e reorganizadas no mesmo dia (ver histórico de 06/12): 21/12 presente de Natal e 23/12 cama ortopédica comparativo, os dois com afiliado (links do Mário; sem links, saem sem afiliado ou trocam de lugar com 01/01); antes de 21/12, testar se o clique em "Ver na Amazon" chega ao GA4.
 
 **Série de serviços públicos (o restante, datas a definir no /semana):** vacinação antirrábica (campanha anual da SES-DF), com fonte oficial e data de verificação, linkando o panorama de 25/11. HVEP, castração e Cria foram agendados para 14, 16 e 18/12.
 
