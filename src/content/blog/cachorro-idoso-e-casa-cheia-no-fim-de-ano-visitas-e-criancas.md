@@ -1,10 +1,3 @@
-<!--
-Rascunho do /preparar de 06/12/2026 para o post de seg 07/12/2026. Passou pelo redator e pelo revisor-tecnico.
-Título ajustado para 61 caracteres ("rotina" foi para o pinSubtitle).
-Correções do revisor aplicadas: "isso é normal" → "costuma ser normal" + mudança repentina → veterinário; chocolate/xilitol: "ligue na hora para o veterinário ou uma clínica de emergência" (igual aos posts linkados); cortes de redundância (seção "O que observar" virou uma frase na seção do veterinário; "Barulho e luzes" virou item do refúgio; item repetido de chocolate tirado); tapetes antiderrapantes "se usa".
-Depois de 28/12: trocar a frase sobre fogos por link para o post de fogos.
-Foto: Pexels 19027990, enviada pelo Mário em 06/12 (horizontal, cão deitado na cama, combina com o "cantinho de refúgio").
--->
 ---
 title: "Cachorro idoso e casa cheia no fim de ano: visitas e crianças"
 description: "Casa cheia no fim de ano com cachorro idoso: veja como manter a rotina, criar um cantinho de refúgio e orientar visitas e crianças para ele ficar tranquilo."
@@ -19,6 +12,8 @@ heroImagePosition: "65% 50%"
 pinTitle: "Cachorro idoso e casa cheia"
 pinSubtitle: "Visitas, crianças e rotina no fim de ano"
 pinBoard: comportamento
+pinterestTitle: "Cachorro idoso e casa cheia no fim de ano: visitas e crianças"
+pinterestDescription: "Casa cheia nas festas pode pesar mais para o cachorro idoso. Veja como montar um cantinho de refúgio, manter a rotina de comida, passeio e sono, orientar visitas e crianças e perceber os sinais de que ele precisa de uma pausa."
 affiliate: false
 ---
 
