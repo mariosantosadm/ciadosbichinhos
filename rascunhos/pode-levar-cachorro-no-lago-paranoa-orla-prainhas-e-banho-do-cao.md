@@ -2,7 +2,7 @@
 Rascunho do /preparar de 10/12/2026 para o post de sex 11/12/2026. Passou pelo redator e pelo revisor-tecnico.
 Base: leitura do Mário via Claude in Chrome em 10/12/2026 (SINJ-DF, CBMDF, Caesb). Post honesto: não há norma específica para a orla.
 Correções do revisor aplicadas: ligação Portaria 2/2006 → 28/2005 (revogada) → 55/2005 com o texto completo; "água doce" → água fresca/limpa; Caesb sem juízo de valor ("própria para banho" em vez de "liberado"); Dom Bosco com fonte e ressalva (igual ao post dos parques); guarda-vidas no passado (página de jul/2025); decreto 39.555 "zonas de uso preferencial"; "trechos públicos da orla".
-PENDENTE: foto (heroImage e heroImageAlt vazios).
+Foto: Pexels 15859773, enviada pelo Mário em 10/12 (horizontal, filhote na guia na beira de um lago).
 -->
 ---
 title: "Pode levar cachorro no Lago Paranoá? O que diz a regra"
@@ -12,8 +12,9 @@ category: cachorro
 species: cachorro
 pilar: passear
 tags: ["brasília", "distrito federal", "lago paranoá", "orla", "prainha", "passeio com cachorro", "cachorro na água", "decreto 19.988"]
-heroImage: ""
-heroImageAlt: ""
+heroImage: "https://images.pexels.com/photos/15859773/pexels-photo-15859773.jpeg"
+heroImageAlt: "Filhote de pelo dourado sentado na margem de pedrinhas de um lago, de coleira preta e guia, olhando para a água calma ao sol, com folhas secas no chão"
+heroImagePosition: "40% 50%"
 pinTitle: "Cachorro no Lago Paranoá"
 pinSubtitle: "Orla, prainhas e o banho do cão"
 pinBoard: comportamento
