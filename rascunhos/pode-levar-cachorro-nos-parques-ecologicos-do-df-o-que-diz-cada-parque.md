@@ -2,7 +2,7 @@
 Rascunho do /preparar de 10/12/2026 (pauta de 09/12, atrasada: o Mário estava doente). Passou pelo redator e pelo revisor-tecnico.
 Base: itens confirmados em 10/12/2026 (leitura do Mário via Claude in Chrome no SINJ-DF e em ibram.df.gov.br) + Decreto 19.988 (18/11) + situação da Lei 7.870 (03/12).
 Título encurtado para 62 caracteres (slug mantido). Dom Bosco e Águas Claras sem afirmação. Correções do revisor aplicadas: "área de uso público" só para Asa Sul e Sucupira; "deixa cada parque decidir" → "prevê norma específica feita pelo Brasília Ambiental"; regra geral sem afirmar que vale (ressalva da Lei 7.870 igual ao post do Eixão); tirado "as normas não explicam o motivo" e "longe das áreas de preservação".
-PENDENTE: foto (heroImage e heroImageAlt vazios; se for da Agência Brasília, preencher heroImageCredit).
+Foto: Pexels 7296955, enviada pelo Mário em 10/12 (horizontal, corgi na grama).
 -->
 ---
 title: "Pode levar cachorro nos parques ecológicos do DF? Veja a regra"
@@ -12,8 +12,9 @@ category: cachorro
 species: cachorro
 pilar: passear
 tags: ["brasília", "distrito federal", "parques ecológicos", "brasília ambiental", "passeio com cachorro", "fauna silvestre", "instrução 151/2014"]
-heroImage: ""
-heroImageAlt: ""
+heroImage: "https://images.pexels.com/photos/7296955/pexels-photo-7296955.jpeg"
+heroImageAlt: "Cachorro corgi caramelo e branco, de peitoral preto, deitado na grama de um parque ao sol, com a língua para fora e uma bola azul ao lado, desfocada"
+heroImagePosition: "center 60%"
 pinTitle: "Cachorro nos parques do DF"
 pinSubtitle: "Onde pode, onde não pode e as regras"
 pinBoard: comportamento
