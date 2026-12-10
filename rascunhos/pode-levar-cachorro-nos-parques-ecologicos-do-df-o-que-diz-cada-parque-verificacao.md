@@ -1,14 +1,21 @@
-# Verificação — Pode levar cachorro nos parques ecológicos do DF? O que diz cada parque
+# Verificação — Pode levar cachorro nos parques ecológicos do DF? (post atrasado de 09/12; preparação 10/12/2026)
 
-Pauta de qua 09/12, atrasada (Mário doente); preparação em 10/12/2026. Só item confirmado entra no texto. O site do Brasília Ambiental não abre nesta sessão; a leitura é do Mário (Claude in Chrome) ou por telefone.
+Leitura do Mário via Claude in Chrome em 10/12/2026, no site do Brasília Ambiental (ibram.df.gov.br) e no SINJ-DF (texto das normas). Só item confirmado entra no texto.
 
-| # | Item | Onde | Situação |
-|---|---|---|---|
-| 1 | O Brasília Ambiental (Ibram) tem norma geral sobre animais domésticos nos parques que administra (portaria, instrução normativa, regimento)? Texto e data | site do Brasília Ambiental (brasiliaambiental.df.gov.br), SINJ-DF | a confirmar |
-| 2 | Quais 3 a 4 parques entram no post (candidatos: Olhos d'Água, Dom Bosco, Águas Claras, Areal) | escolha do Mário | a confirmar |
-| 3 | Para cada parque: cão entra? em que área? guia, focinheira, horário? | página do parque no site do Ibram, plano de manejo publicado, placas ou administração do parque | a confirmar |
-| 4 | Dom Bosco: a proibição de cães (contestada em ação popular de 2023) continua suspensa? há ato novo do Ibram? | site do Ibram / SINJ-DF; notícia só como pista | a confirmar |
-| 5 | Areal: o plano de manejo vigente limita cães a uma zona? | plano de manejo (Administração de Arniqueira / Ibram) | a confirmar |
-| 6 | Regra geral de cão em lugar público (Decreto 19.988/1998: coleira e guia, focinheira nos casos previstos, recolher fezes) | já confirmado em 18/11/2026 no SINJ-DF (post do Parque da Cidade); Lei 7.870/2026 suspensa por liminar (03/12/2026) | confirmado |
+| # | Item | Situação |
+|---|---|---|
+| 1 | Norma geral: Instrução nº 151, de 04/08/2014 (DODF 28/08/2014), Regimento Interno dos Parques do DF, art. 12: não podem ser introduzidas espécies exóticas, "exceto [...] animais domésticos, que serão objeto de regulamentação específica de cada parque". Art. 7º (redação da Instrução 310/2018): regulamentação por ato da presidência do órgão. Não há regra geral de guia, focinheira ou horário | confirmado em 10/12/2026 — SINJ-DF |
+| 2 | Olhos d'Água: IN nº 15, de 06/07/2022 (plano de manejo), art. 3º, II: "é proibida a entrada com animais domésticos no Parque" | confirmado em 10/12/2026 — SINJ-DF |
+| 3 | Areal: IN nº 8, de 08/03/2022, art. 3º, II e art. 15, VII: animais domésticos permitidos exclusivamente na Zona de Infraestrutura (módulo 3); art. 7º, V: proibidos na Zona de Preservação. Sem exigência de guia/focinheira no texto. Horário diverge entre IN e página (não usar) | confirmado em 10/12/2026 — SINJ-DF |
+| 4 | Bernardo Sayão: IN 24, de 21/10/2025, art. 4º, I: veda entrada, circulação e soltura de animais domésticos (inclui cães e gatos), salvo a serviço ou com autorização expressa | confirmado em 10/12/2026 — SINJ-DF |
+| 5 | Tororó: IN 30, de 16/12/2025, art. 5º, I: mesma vedação | confirmado em 10/12/2026 — SINJ-DF |
+| 6 | Cortado: IN 14, de 22/04/2026: veda "acessar com animais domésticos, como pássaros, cães, gatos, hamster e outros" | confirmado em 10/12/2026 — SINJ-DF |
+| 7 | Sucupira: IN 27, de 09/12/2025, art. 6º, VI: permite com tutor, "coleira, guia e focinheira", só na área de uso público | confirmado em 10/12/2026 — SINJ-DF |
+| 8 | Asa Sul: IN 7, de 03/03/2026, arts. 8º e 9º, VI: permite com guia, coleira e focinheira, só na área de uso público; proíbe no parquinho, banheiros e sede (exceto cão-guia); exige recolher dejetos | confirmado em 10/12/2026 — SINJ-DF |
+| 9 | Riacho Fundo: Instrução 194, de 30/07/2026, arts. 5º e 6º: passeio com coleira e guia; focinheira para cão de grande porte ou de raça de guarda/ataque; fezes recolhidas | confirmado em 10/12/2026 — SINJ-DF |
+| 10 | Dom Bosco: o site do órgão não diz nada; o Decreto 17.430/1996 (Monumento Natural) proíbe entrar com animais domésticos, mas não se verificou se vale hoje; houve disputa judicial (2015/2016) | não confirmado — fica fora do post (no máximo: "regra não confirmada; consulte dombosco@ibram.df.gov.br") |
+| 11 | Águas Claras: nenhuma regra sobre cães encontrada nas páginas do órgão nem em regulamento interno | confirmado como "sem regra publicada encontrada em 10/12/2026" — não afirmar que pode |
+| 12 | Página "Perguntas e respostas sobre animais em ambientes urbanos" (atualizada 08/12/2026): "tanto para animais domésticos como silvestres existem restrições para transitar em parques" | confirmado em 10/12/2026 — ibram.df.gov.br |
+| 13 | Regra geral de cão em lugar público (Decreto 19.988/1998) | confirmado em 18/11/2026 — SINJ-DF; Lei 7.870/2026 suspensa (03/12/2026) |
 
-Parque sem confirmação sai do texto. Se o Ibram não tiver norma geral, o post diz isso ("cada parque tem regra própria, segundo o Brasília Ambiental em DD/MM"). Se nada fechar hoje, a substituta é a castração (verificação só on-line).
+Escolha dos parques: o Mário deixou a leitura trazer os parques com regra clara (10/12).
