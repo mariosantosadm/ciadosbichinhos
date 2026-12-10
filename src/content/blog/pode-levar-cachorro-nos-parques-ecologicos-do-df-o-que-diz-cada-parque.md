@@ -1,9 +1,3 @@
-<!--
-Rascunho do /preparar de 10/12/2026 (pauta de 09/12, atrasada: o Mário estava doente). Passou pelo redator e pelo revisor-tecnico.
-Base: itens confirmados em 10/12/2026 (leitura do Mário via Claude in Chrome no SINJ-DF e em ibram.df.gov.br) + Decreto 19.988 (18/11) + situação da Lei 7.870 (03/12).
-Título encurtado para 62 caracteres (slug mantido). Águas Claras (permite com coleira) e Dom Bosco (proibido) entraram em 10/12 pela matéria do Brasília Ambiental de 2016, com o ano no texto. Correções do revisor aplicadas: "área de uso público" só para Asa Sul e Sucupira; "deixa cada parque decidir" → "prevê norma específica feita pelo Brasília Ambiental"; regra geral sem afirmar que vale (ressalva da Lei 7.870 igual ao post do Eixão); tirado "as normas não explicam o motivo" e "longe das áreas de preservação".
-Foto: Pexels 7296955, enviada pelo Mário em 10/12 (horizontal, corgi na grama).
--->
 ---
 title: "Pode levar cachorro nos parques ecológicos do DF? Veja a regra"
 description: "Pode levar cachorro nos parques ecológicos do DF? Depende: cada parque tem sua norma. Veja onde é proibido, onde pode e com quais regras, parque por parque."
@@ -18,6 +12,8 @@ heroImagePosition: "center 60%"
 pinTitle: "Cachorro nos parques do DF"
 pinSubtitle: "Onde pode, onde não pode e as regras"
 pinBoard: comportamento
+pinterestTitle: "Pode levar cachorro nos parques ecológicos do DF? Veja a regra de cada parque"
+pinterestDescription: "Não existe uma regra única para cachorro nos parques ecológicos do DF: o regimento prevê uma norma específica para cada parque, feita pelo Brasília Ambiental. Olhos d'Água, Bernardo Sayão, Tororó e Cortado proíbem a entrada com cães. Asa Sul, Sucupira e Riacho Fundo permitem, com coleira, guia e outras regras, e o Areal aceita só em uma área. Veja o resumo parque por parque e confirme antes de sair."
 affiliate: false
 ---
 
