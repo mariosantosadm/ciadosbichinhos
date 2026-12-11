@@ -1,9 +1,3 @@
-<!--
-Rascunho do /preparar de 10/12/2026 para o post de sex 11/12/2026. Passou pelo redator e pelo revisor-tecnico.
-Base: leitura do Mário via Claude in Chrome em 10/12/2026 (SINJ-DF, CBMDF, Caesb). Post honesto: não há norma específica para a orla.
-Correções do revisor aplicadas: ligação Portaria 2/2006 → 28/2005 (revogada) → 55/2005 com o texto completo; "água doce" → água fresca/limpa; Caesb sem juízo de valor ("própria para banho" em vez de "liberado"); Dom Bosco com fonte e ressalva (igual ao post dos parques); guarda-vidas no passado (página de jul/2025); decreto 39.555 "zonas de uso preferencial"; "trechos públicos da orla".
-Foto: Pexels 15859773, enviada pelo Mário em 10/12 (horizontal, filhote na guia na beira de um lago).
--->
 ---
 title: "Pode levar cachorro no Lago Paranoá? O que diz a regra"
 description: "Pode levar cachorro no Lago Paranoá? Não achamos regra específica para a orla e as prainhas. Veja a regra geral do DF, os parques da orla e o banho do cão."
@@ -18,6 +12,8 @@ heroImagePosition: "40% 50%"
 pinTitle: "Cachorro no Lago Paranoá"
 pinSubtitle: "Orla, prainhas e o banho do cão"
 pinBoard: comportamento
+pinterestTitle: "Cachorro no Lago Paranoá, em Brasília: orla, prainhas e o banho do cão"
+pinterestDescription: "Vai levar o cachorro ao Lago Paranoá, em Brasília? Não encontramos norma específica para cães na orla e nas prainhas. Nos trechos públicos, a referência é a regra geral do DF: coleira, guia, focinheira nos casos previstos e fezes recolhidas. Veja o que encontramos sobre os parques à beira do lago e o que consultar antes do banho do cão."
 affiliate: false
 ---
 
