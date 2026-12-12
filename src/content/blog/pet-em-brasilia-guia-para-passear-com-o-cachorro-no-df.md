@@ -40,6 +40,12 @@ As regras mudam de um parque para outro, então confira antes de ir.
 
 **Água Mineral: não pode.** As regras de visitação da Área de Visitação Água Mineral, no Parque Nacional de Brasília, proíbem entrar com animais domésticos. O protocolo não explica o motivo, mas um parque nacional protege a fauna silvestre, então o mais tranquilo é deixar esse passeio para um dia sem o cachorro. Quem usa cão-guia deve consultar a administração do parque antes. Os detalhes estão em [pode levar cachorro na Água Mineral?](/blog/pode-levar-cachorro-na-agua-mineral-veja-a-regra-do-parque/) (verificado em 20/11/2026).
 
+**Eixão do Lazer: a norma não fala de cães.** No texto da norma do DER-DF que consultamos não há regra própria para cachorro, então a referência é a regra geral do DF (coleira, guia e fezes recolhidas). Veja em [pode levar cachorro no Eixão do Lazer?](/blog/pode-levar-cachorro-no-eixao-do-lazer-o-que-diz-a-regra/) (verificado em 03/12/2026).
+
+**Parques ecológicos: depende do parque.** Alguns proíbem a entrada com cães, outros permitem com coleira, guia e outras regras, e há os que liberam só uma área. A tabela parque por parque está em [cachorro nos parques ecológicos do DF](/blog/pode-levar-cachorro-nos-parques-ecologicos-do-df-o-que-diz-cada-parque/) (verificado em 10/12/2026).
+
+**Lago Paranoá: sem regra específica para a orla.** Não encontramos norma sobre cães na orla e nas prainhas; nos trechos públicos vale a regra geral do DF, e antes do banho do cão vale consultar o mapa de balneabilidade da Caesb. Detalhes em [pode levar cachorro no Lago Paranoá?](/blog/pode-levar-cachorro-no-lago-paranoa-orla-prainhas-e-banho-do-cao/) (verificado em 10/12/2026).
+
 ## Indo de metrô ou ônibus
 
 No transporte público coletivo do DF, pets de **até 12 kg** viajam de **coleira e guia**, sem caixa de transporte. A regra vale para metrô e ônibus. O embarque é proibido nos horários de pico, **das 6h às 9h e das 16h30 às 19h40**. No máximo **dois animais**: no metrô, dois por carro; no ônibus, dois por veículo, e cão de guarda ou ataque só embarca de focinheira. No ônibus há uma exceção de horário para algumas linhas, e o post explica qual. Veja em [pode levar cachorro e gato no metrô e no ônibus do DF?](/blog/pode-levar-cachorro-e-gato-no-metro-e-no-onibus-do-df/) (verificado em 15/11/2026).
@@ -55,6 +61,8 @@ O GDF oferece alguns serviços gratuitos para cães e gatos, a maioria pela Secr
 
 Como conseguir vaga e o que levar está em [serviços gratuitos para pets no DF](/blog/servicos-gratuitos-para-pets-no-df-o-que-o-gdf-oferece/) (verificado em 24/11/2026).
 
+Viu maus-tratos ou achou um animal abandonado? Os canais de denúncia e quem atende cada caso estão em [maus-tratos ou animal abandonado no DF: a quem recorrer](/blog/maus-tratos-ou-animal-abandonado-no-df-a-quem-recorrer/) (verificado em 01/12/2026).
+
 ## Antes de sair
 
 Estas não são regras. São cuidados de tutor que costumam deixar o passeio mais tranquilo:
@@ -65,4 +73,4 @@ Estas não são regras. São cuidados de tutor que costumam deixar o passeio mai
 - **Guia curta perto de gente.** Crianças, ciclistas, corredores e quem não gosta de cachorro agradecem. Veja também nosso guia de [etiqueta pet em espaços públicos](/blog/etiqueta-pet-como-se-comportar-em-espacos-publicos-com-seu-cao/).
 - **Planeje a volta.** Se for de metrô ou ônibus, confira se o horário de volta não cai no pico, quando o pet não pode embarcar.
 
-*Este guia resume posts já publicados, com informações conferidas entre 15/11 e 24/11/2026 nas fontes citadas em cada post linkado (a data de cada item está indicada ao lado). Regras podem mudar: na dúvida, confirme com o órgão responsável antes de sair.*
+*Este guia resume posts já publicados, com informações conferidas entre 15/11 e 10/12/2026 nas fontes citadas em cada post linkado (a data de cada item está indicada ao lado). Regras podem mudar: na dúvida, confirme com o órgão responsável antes de sair.*

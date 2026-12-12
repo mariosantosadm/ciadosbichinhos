@@ -76,3 +76,5 @@ Para outros alertas, leia [sinais de que seu pet está doente](/blog/sinais-de-q
 ## Resumindo
 
 O ronronar costuma ser um som de bem-estar, mas também pode ser um pedido ou uma forma de lidar com o desconforto. Observe o contexto, o corpo e a rotina do seu gato e, se algo parecer fora do normal, converse com um veterinário.
+
+Gosta de curiosidades sobre gatos? Veja também [o que os gatos enxergam que a gente não vê](/blog/o-que-os-gatos-enxergam-que-a-gente-nao-ve/) e [se gato preto dá mau-olhado](/blog/gato-preto-da-mau-olhado-a-verdade-por-tras-da-supersticao/).

@@ -47,4 +47,4 @@ Não há nada pra "corrigir" no comportamento em si — é saudável e esperado.
 
 Se o comportamento vier acompanhado de outros sinais de estresse (isolamento, mudança de apetite, agressividade, xixi fora da caixa) ou virar algo compulsivo que interfere na rotina do gato, vale conversar com o veterinário ou um comportamentalista — pode ser a ponta de um quadro de ansiedade maior, que vale tratar na raiz.
 
-Se esse tema te interessa, vale ler também sobre [como saber se seu gato está estressado](/blog/como-saber-se-meu-gato-esta-estressado-sinais-de-comportamento/).
+Se esse tema te interessa, vale ler também sobre [como saber se seu gato está estressado](/blog/como-saber-se-meu-gato-esta-estressado-sinais-de-comportamento/). E, para outros mitos e curiosidades felinas, veja [gato sabe quando vai morrer? entenda o mito](/blog/gato-sabe-quando-vai-morrer-entenda-o-mito/) e [o que os gatos enxergam que a gente não vê](/blog/o-que-os-gatos-enxergam-que-a-gente-nao-ve/).
