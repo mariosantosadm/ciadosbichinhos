@@ -1,6 +1,6 @@
 ---
-title: "Cachorro comeu bala ou chiclete sem açúcar: o perigo do xilitol"
-description: "Cachorro comeu bala ou chiclete sem açúcar? O xilitol é tóxico para cães e pode causar queda de açúcar no sangue e problemas no fígado. Veja o que fazer."
+title: "Cachorro pode comer bala? O perigo do xilitol e do chiclete"
+description: "Cachorro pode comer bala? Não. Balas e chicletes sem açúcar podem ter xilitol, adoçante tóxico para cães até em pouca quantidade. Saiba o que fazer na hora."
 pubDate: 2026-10-31
 category: alimentacao
 alsoIn: ["cuidados"]
