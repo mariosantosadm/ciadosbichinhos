@@ -1,0 +1,1292 @@
+{
+  "gerado_em": "2026-12-12T11:23:09.037Z",
+  "indexacao": {
+    "status": "ok",
+    "dados": {
+      "total": 66,
+      "indexadas": 65,
+      "posts_total": 54,
+      "posts_indexados": 53,
+      "por_situacao": {
+        "Enviada e indexada": 65,
+        "Rastreada, mas não indexada no momento": 1
+      },
+      "urls": [
+        {
+          "url": "https://ciadosbichinhos.com.br/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-11T01:40:26Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-04T02:59:29Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/ansiedade-de-separacao-em-caes-como-identificar-e-ajudar/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-10-30T19:15:43Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/bebedouro-automatico-para-gatos-e-caes-vale-a-pena/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-10-26T16:13:39Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/black-friday-pet-o-que-vale-a-pena-comprar-e-o-que-nao/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-05T16:25:40Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/cachorro-com-dor-de-barriga-sinais-para-observar/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-16T00:13:03Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/cachorro-come-grama-e-vomita-devo-me-preocupar/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-11T16:15:34Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/cachorro-comeu-bala-ou-chiclete-sem-acucar-o-perigo-do-xilitol/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-06T11:16:01Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/cachorro-idoso-e-casa-cheia-no-fim-de-ano-visitas-e-criancas/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-08T09:38:55Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/cachorro-idoso-ofegante-no-calor-quando-e-normal-e-quando-preocupa/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-01T04:56:49Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/cachorro-lambendo-demais-as-patas-possiveis-causas/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-16T12:51:21Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/cachorro-pode-comer-banana-beneficios-e-cuidados/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-01T10:43:44Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/cachorro-pode-comer-chocolate-entenda-o-perigo/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-10T11:50:25Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/cachorro-pode-comer-maca-beneficios-e-cuidados/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-16T10:21:21Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/cachorro-pode-comer-ovo-beneficios-e-cuidados/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-16T12:55:50Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/cama-ortopedica-para-cachorro-idoso-guia-de-escolha/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-10T15:53:12Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/casa-adaptada-para-cachorro-idoso-piso-escada-sofa-e-cama/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-16T20:07:12Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/com-quantos-anos-o-cachorro-fica-idoso-veja-por-porte-e-calcule-a-idade/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-10T08:34:23Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/como-apresentar-um-gato-novo-pra-outro-gato-em-casa/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-11T09:10:26Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/como-escolher-o-brinquedo-certo-pro-temperamento-do-seu-pet/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-10-30T11:12:04Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/como-manter-seu-pet-hidratado-no-calor-extremo/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-16T18:18:20Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/como-saber-se-meu-gato-esta-estressado-sinais-de-comportamento/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-13T13:16:36Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/dia-mundial-dos-animais-5-atitudes-simples-que-mudam-a-vida-de-um-pet/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-06T08:12:39Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/enriquecimento-ambiental-como-evitar-o-tedio-do-pet-sozinho-em-casa/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-06T02:18:25Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/etiqueta-pet-como-se-comportar-em-espacos-publicos-com-seu-cao/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-15T19:21:23Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/fantasia-no-pet-e-seguro-vestir-o-cachorro-ou-o-gato/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-27T16:12:28Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/gato-dorme-muito-quantas-horas-por-dia-e-normal/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-01T06:11:49Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/gato-nao-usa-a-caixa-de-areia-possiveis-motivos/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-06T17:33:05Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/gato-parou-de-brincar-o-que-pode-ser/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-15T16:51:22Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/gato-pode-comer-atum-riscos-e-quantidade-certa/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-11T06:40:25Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/gato-pode-comer-chocolate-branco-entenda-o-risco/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-01T14:56:50Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/gato-preto-da-mau-olhado-a-verdade-por-tras-da-supersticao/",
+          "indexada": false,
+          "veredito": "NEUTRAL",
+          "situacao": "Rastreada, mas não indexada no momento",
+          "ultimo_rastreamento": "2026-11-06T13:08:03Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/gato-ronrona-o-que-esse-som-quer-dizer/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-06T11:18:05Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/gato-sabe-quando-vai-morrer-entenda-o-mito/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-06T12:31:01Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/gato-se-escondendo-quando-e-normal-e-quando-preocupa/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-16T15:21:21Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/gato-se-lambendo-demais-quando-vira-problema/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-05T09:48:18Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/maus-tratos-ou-animal-abandonado-no-df-a-quem-recorrer/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-03T21:29:26Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/melhor-racao-para-gatos-castrados-comparativo/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-17T06:15:26Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/meu-cachorro-come-grama-e-normal/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-19T04:29:56Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/o-que-os-gatos-enxergam-que-a-gente-nao-ve/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-06T14:07:06Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/parque-da-cidade-com-cachorro-o-que-pode-e-o-que-nao-pode/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-19T08:38:57Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/passeio-com-cachorro-idoso-no-calor-horario-ritmo-e-piso/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-11T11:40:25Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/pet-em-brasilia-guia-para-passear-com-o-cachorro-no-df/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-27T13:42:24Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/plantas-toxicas-para-caes-o-que-evitar-no-passeio/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-17T11:15:25Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/pode-levar-cachorro-e-gato-no-metro-e-no-onibus-do-df/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-15T21:51:24Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/pode-levar-cachorro-na-agua-mineral-veja-a-regra-do-parque/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-08T23:31:30Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/pode-levar-cachorro-no-eixao-do-lazer-o-que-diz-a-regra/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-06T14:07:06Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/pode-levar-cachorro-no-lago-paranoa-orla-prainhas-e-banho-do-cao/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-12T01:12:48Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/pode-levar-cachorro-nos-parques-ecologicos-do-df-o-que-diz-cada-parque/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-10T23:10:26Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/por-que-gatos-amassam-antes-de-deitar/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-16T05:21:22Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/produtos-de-higiene-pet-mais-sustentaveis-o-que-considerar/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-03T08:03:25Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/quantas-caixas-de-areia-um-gato-precisa/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-15T09:21:38Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/servicos-gratuitos-para-pets-no-df-o-que-o-gdf-oferece/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-08T19:31:22Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/sinais-de-artrite-em-cachorro-idoso-quando-procurar-o-vet/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-15T06:51:21Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/sinais-de-que-seu-pet-esta-doente/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-06T14:07:06Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/blog/viagem-de-fim-de-ano-levar-ou-deixar-o-cachorro-idoso/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-03T23:59:25Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/calculadora-idade-pet/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-08T18:45:44Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/categoria/alimentacao/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-06T10:01:01Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/categoria/cachorro/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-04T09:59:25Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/categoria/comportamento/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-08T08:23:54Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/categoria/cuidados/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-11T04:10:25Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/categoria/gato/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-11T13:42:33Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/contato/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-06T15:01:01Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/disclosure/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-06T13:46:01Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/privacidade/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-11-27T23:42:28Z"
+        },
+        {
+          "url": "https://ciadosbichinhos.com.br/sobre/",
+          "indexada": true,
+          "veredito": "PASS",
+          "situacao": "Enviada e indexada",
+          "ultimo_rastreamento": "2026-12-08T18:14:55Z"
+        }
+      ]
+    }
+  },
+  "indexacao_anterior": {
+    "data": "2026-12-05",
+    "total": 63,
+    "indexadas": 60,
+    "posts_total": 51,
+    "posts_indexados": 48
+  },
+  "search_console": {
+    "status": "ok",
+    "dados": {
+      "janela": {
+        "atual": [
+          "2026-12-03",
+          "2026-12-09"
+        ],
+        "anterior": [
+          "2026-11-26",
+          "2026-12-02"
+        ]
+      },
+      "atraso_dados_dias": 3,
+      "totais": {
+        "atual": {
+          "clicks": 1,
+          "impressions": 244,
+          "ctr": 0.004098360655737705,
+          "position": 24.475409836065573
+        },
+        "anterior": {
+          "clicks": 4,
+          "impressions": 164,
+          "ctr": 0.024390243902439025,
+          "position": 22.402439024390244
+        }
+      },
+      "paginas_com_impressao": [
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/servicos-gratuitos-para-pets-no-df-o-que-o-gdf-oferece/",
+          "clicks": 1,
+          "impressions": 88,
+          "ctr": 0.011363636363636364,
+          "position": 11.215909090909092
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 20
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/ansiedade-de-separacao-em-caes-como-identificar-e-ajudar/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 91
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/bebedouro-automatico-para-gatos-e-caes-vale-a-pena/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/cachorro-comeu-bala-ou-chiclete-sem-acucar-o-perigo-do-xilitol/",
+          "clicks": 0,
+          "impressions": 44,
+          "ctr": 0,
+          "position": 6.75
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/cachorro-idoso-ofegante-no-calor-quando-e-normal-e-quando-preocupa/",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 29.857142857142858
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/cachorro-pode-comer-banana-beneficios-e-cuidados/",
+          "clicks": 0,
+          "impressions": 32,
+          "ctr": 0,
+          "position": 84.8125
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/cachorro-pode-comer-ovo-beneficios-e-cuidados/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 2
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/gato-pode-comer-chocolate-branco-entenda-o-risco/",
+          "clicks": 0,
+          "impressions": 7,
+          "ctr": 0,
+          "position": 50.142857142857146
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/gato-preto-da-mau-olhado-a-verdade-por-tras-da-supersticao/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 6.333333333333333
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/gato-sabe-quando-vai-morrer-entenda-o-mito/",
+          "clicks": 0,
+          "impressions": 20,
+          "ctr": 0,
+          "position": 26.85
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/gato-se-escondendo-quando-e-normal-e-quando-preocupa/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/maus-tratos-ou-animal-abandonado-no-df-a-quem-recorrer/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 48.333333333333336
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/parque-da-cidade-com-cachorro-o-que-pode-e-o-que-nao-pode/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 10
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/pet-em-brasilia-guia-para-passear-com-o-cachorro-no-df/",
+          "clicks": 0,
+          "impressions": 11,
+          "ctr": 0,
+          "position": 5.2727272727272725
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/pode-levar-cachorro-na-agua-mineral-veja-a-regra-do-parque/",
+          "clicks": 0,
+          "impressions": 8,
+          "ctr": 0,
+          "position": 3.875
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/sinais-de-que-seu-pet-esta-doente/",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 32.75
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/viagem-de-fim-de-ano-levar-ou-deixar-o-cachorro-idoso/",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 3.2
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/categoria/cuidados/",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 58.333333333333336
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/contato/",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 46
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/disclosure/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 56.5
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/sobre/",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 10
+        }
+      ],
+      "posts_com_impressao": 17,
+      "top_consultas": [
+        {
+          "consulta": "atendimento veterinário gratuito",
+          "clicks": 0,
+          "impressions": 5,
+          "ctr": 0,
+          "position": 11.2
+        },
+        {
+          "consulta": "banana e bom pra cachorro",
+          "clicks": 0,
+          "impressions": 3,
+          "ctr": 0,
+          "position": 62
+        },
+        {
+          "consulta": "banana faz bem para cachorro",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 64
+        },
+        {
+          "consulta": "banana para cachorro",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 89
+        },
+        {
+          "consulta": "banana pode dar para cachorro",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 94
+        },
+        {
+          "consulta": "banana é bom para cachorro",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 62
+        },
+        {
+          "consulta": "cachorro come banana",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 88
+        },
+        {
+          "consulta": "cachorro filhote pode comer banana",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 95
+        },
+        {
+          "consulta": "cachorro ofegante",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 42
+        },
+        {
+          "consulta": "cachorro ofegante à noite",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 72.5
+        },
+        {
+          "consulta": "cachorro pode banana",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 87
+        },
+        {
+          "consulta": "cachorro pode comer bala",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 9.75
+        },
+        {
+          "consulta": "cachorro pode comer bala de goma",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "consulta": "cachorro pode comer bala?",
+          "clicks": 0,
+          "impressions": 4,
+          "ctr": 0,
+          "position": 9.5
+        },
+        {
+          "consulta": "cachorro pode comer banana",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 97
+        },
+        {
+          "consulta": "cachorro pode comer banana da terra",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 94
+        },
+        {
+          "consulta": "cachorro pode comer banana da terra cozida",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 89.5
+        },
+        {
+          "consulta": "cachorro pode comer banana prata",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 91
+        },
+        {
+          "consulta": "cachorro pode comer casca de banana",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 99
+        },
+        {
+          "consulta": "cachorro rouco",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 83
+        },
+        {
+          "consulta": "cachorros podem comer banana",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 92
+        },
+        {
+          "consulta": "caes podem comer banana",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 95
+        },
+        {
+          "consulta": "can cats have white chocolate",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 93
+        },
+        {
+          "consulta": "cirurgia para cachorro gratuita",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 8
+        },
+        {
+          "consulta": "cobasi afiliados",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 56.5
+        },
+        {
+          "consulta": "comportamento do gato quando vai morrer",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 32.5
+        },
+        {
+          "consulta": "criadf",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        },
+        {
+          "consulta": "cão pode comer banana",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 99
+        },
+        {
+          "consulta": "dentista para cachorro gratuito",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 11
+        },
+        {
+          "consulta": "documentos exigidos",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 4
+        },
+        {
+          "consulta": "fisioterapia para cães gratuita",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 73
+        },
+        {
+          "consulta": "gato pode comer bolo de chocolate",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 64
+        },
+        {
+          "consulta": "gato sabe quando alguém vai morrer",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 33
+        },
+        {
+          "consulta": "gatos podem comer chocolate",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 91
+        },
+        {
+          "consulta": "gatos sentem quando o dono vai morrer",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 46
+        },
+        {
+          "consulta": "google cachorro pode comer banana",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 85
+        },
+        {
+          "consulta": "hospital veterinário gratuito df",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 31
+        },
+        {
+          "consulta": "il gatto capisce quando sta per morire",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 83
+        },
+        {
+          "consulta": "onde denunciar cachorro bravo solto na rua",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 92
+        },
+        {
+          "consulta": "os caes podem comer banana",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 91
+        },
+        {
+          "consulta": "os gatos pressentem a morte",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 76
+        },
+        {
+          "consulta": "pet shop cia dos bichos",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 46
+        },
+        {
+          "consulta": "pode dar banana para cachorro",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 99
+        },
+        {
+          "consulta": "pode dar banana para cachorro filhote",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 88
+        },
+        {
+          "consulta": "pode dar banana para cachorro shih tzu",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 98
+        },
+        {
+          "consulta": "pode dar banana para cachorros",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 94
+        },
+        {
+          "consulta": "pode dar banana pra cachorro",
+          "clicks": 0,
+          "impressions": 2,
+          "ctr": 0,
+          "position": 90.5
+        },
+        {
+          "consulta": "pode dar chocolate para gato",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 86
+        },
+        {
+          "consulta": "raio x para gato gratuito",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 41
+        },
+        {
+          "consulta": "tem veterinário de graça?",
+          "clicks": 0,
+          "impressions": 1,
+          "ctr": 0,
+          "position": 9
+        }
+      ],
+      "consultas_por_pagina": [
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/cachorro-comeu-bala-ou-chiclete-sem-acucar-o-perigo-do-xilitol/",
+          "consultas": [
+            {
+              "consulta": "cachorro pode comer bala",
+              "clicks": 0,
+              "impressions": 4,
+              "position": 9.75
+            },
+            {
+              "consulta": "cachorro pode comer bala?",
+              "clicks": 0,
+              "impressions": 4,
+              "position": 9.5
+            },
+            {
+              "consulta": "cachorro pode comer bala de goma",
+              "clicks": 0,
+              "impressions": 1,
+              "position": 11
+            }
+          ]
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/cachorro-idoso-ofegante-no-calor-quando-e-normal-e-quando-preocupa/",
+          "consultas": [
+            {
+              "consulta": "cachorro ofegante à noite",
+              "clicks": 0,
+              "impressions": 2,
+              "position": 72.5
+            },
+            {
+              "consulta": "cachorro ofegante",
+              "clicks": 0,
+              "impressions": 1,
+              "position": 42
+            }
+          ]
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/cachorro-pode-comer-banana-beneficios-e-cuidados/",
+          "consultas": [
+            {
+              "consulta": "banana e bom pra cachorro",
+              "clicks": 0,
+              "impressions": 3,
+              "position": 62
+            },
+            {
+              "consulta": "cachorro pode comer banana",
+              "clicks": 0,
+              "impressions": 2,
+              "position": 97
+            },
+            {
+              "consulta": "cachorro pode comer banana da terra cozida",
+              "clicks": 0,
+              "impressions": 2,
+              "position": 89.5
+            }
+          ]
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/gato-pode-comer-chocolate-branco-entenda-o-risco/",
+          "consultas": [
+            {
+              "consulta": "can cats have white chocolate",
+              "clicks": 0,
+              "impressions": 1,
+              "position": 93
+            },
+            {
+              "consulta": "gato pode comer bolo de chocolate",
+              "clicks": 0,
+              "impressions": 1,
+              "position": 64
+            },
+            {
+              "consulta": "gatos podem comer chocolate",
+              "clicks": 0,
+              "impressions": 1,
+              "position": 91
+            }
+          ]
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/gato-sabe-quando-vai-morrer-entenda-o-mito/",
+          "consultas": [
+            {
+              "consulta": "comportamento do gato quando vai morrer",
+              "clicks": 0,
+              "impressions": 2,
+              "position": 32.5
+            },
+            {
+              "consulta": "gato sabe quando alguém vai morrer",
+              "clicks": 0,
+              "impressions": 2,
+              "position": 33
+            },
+            {
+              "consulta": "os gatos pressentem a morte",
+              "clicks": 0,
+              "impressions": 2,
+              "position": 76
+            }
+          ]
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/maus-tratos-ou-animal-abandonado-no-df-a-quem-recorrer/",
+          "consultas": [
+            {
+              "consulta": "onde denunciar cachorro bravo solto na rua",
+              "clicks": 0,
+              "impressions": 1,
+              "position": 92
+            }
+          ]
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/blog/servicos-gratuitos-para-pets-no-df-o-que-o-gdf-oferece/",
+          "consultas": [
+            {
+              "consulta": "atendimento veterinário gratuito",
+              "clicks": 0,
+              "impressions": 5,
+              "position": 11.2
+            },
+            {
+              "consulta": "vacina antirrábica gratuita df",
+              "clicks": 0,
+              "impressions": 3,
+              "position": 10
+            },
+            {
+              "consulta": "veterinário consulta grátis",
+              "clicks": 0,
+              "impressions": 2,
+              "position": 10
+            }
+          ]
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/categoria/cuidados/",
+          "consultas": [
+            {
+              "consulta": "cachorro rouco",
+              "clicks": 0,
+              "impressions": 1,
+              "position": 83
+            }
+          ]
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/contato/",
+          "consultas": [
+            {
+              "consulta": "pet shop cia dos bichos",
+              "clicks": 0,
+              "impressions": 1,
+              "position": 46
+            }
+          ]
+        },
+        {
+          "pagina": "https://ciadosbichinhos.com.br/disclosure/",
+          "consultas": [
+            {
+              "consulta": "cobasi afiliados",
+              "clicks": 0,
+              "impressions": 2,
+              "position": 56.5
+            }
+          ]
+        }
+      ],
+      "buscas_locais": {
+        "regex": "bras[ií]lia|distrito federal|\\bdf\\b|\\bgdf\\b|asa (sul|norte)|lago (sul|norte)|[aá]guas claras|taguatinga|plano piloto|ceil[aâ]ndia|vicente pires|park way|parque da cidade|[aá]gua mineral|parque nacional|metr[ôo]|eix[ãa]o|parano[aá]|parc[ãa]o|sepan|hvep|agenda df",
+        "totais": {
+          "atual": {
+            "clicks": 0,
+            "impressions": 5,
+            "ctr": 0,
+            "position": 14.2
+          },
+          "anterior": {
+            "clicks": 0,
+            "impressions": 0,
+            "ctr": 0,
+            "position": 0
+          }
+        },
+        "consultas": [
+          {
+            "consulta": "hospital veterinário gratuito df",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 31
+          },
+          {
+            "consulta": "vacina antirrábica gratuita df",
+            "clicks": 0,
+            "impressions": 3,
+            "position": 10
+          },
+          {
+            "consulta": "veterinário ceilândia gratuito",
+            "clicks": 0,
+            "impressions": 1,
+            "position": 10
+          }
+        ]
+      }
+    }
+  },
+  "ga4": {
+    "status": "ok",
+    "dados": {
+      "janela": {
+        "atual": [
+          "2026-12-05",
+          "2026-12-11"
+        ],
+        "anterior": [
+          "2026-11-28",
+          "2026-12-04"
+        ]
+      },
+      "totais": {
+        "atual": {
+          "usuarios": 0,
+          "sessoes": 0
+        },
+        "anterior": {
+          "usuarios": 4,
+          "sessoes": 5
+        }
+      },
+      "cliques_afiliado_por_pagina": []
+    }
+  },
+  "cloudflare": {
+    "status": "ok",
+    "dados": {
+      "janela": {
+        "atual": [
+          "2026-12-05",
+          "2026-12-11"
+        ],
+        "anterior": [
+          "2026-11-28",
+          "2026-12-04"
+        ]
+      },
+      "visitas": {
+        "atual": 1,
+        "anterior": 10
+      },
+      "top_paginas": [
+        {
+          "pagina": "/",
+          "visitas": 1
+        }
+      ]
+    }
+  }
+}
