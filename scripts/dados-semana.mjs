@@ -138,7 +138,7 @@ async function fetchSearchConsole() {
     query(gscCurrentStart, gscCurrentEnd, []),
     query(gscPrevStart, gscPrevEnd, []),
     query(gscCurrentStart, gscCurrentEnd, ['page'], 1000),
-    query(gscCurrentStart, gscCurrentEnd, ['query'], TOP_QUERIES),
+    query(gscCurrentStart, gscCurrentEnd, ['query'], 1000),
     query(gscCurrentStart, gscCurrentEnd, [], 1, localFilter),
     query(gscPrevStart, gscPrevEnd, [], 1, localFilter),
     query(gscCurrentStart, gscCurrentEnd, ['query'], 20, localFilter),
@@ -171,7 +171,8 @@ async function fetchSearchConsole() {
     totais: { atual: totalsFrom(totalsCurrent), anterior: totalsFrom(totalsPrev) },
     paginas_com_impressao: paginas,
     posts_com_impressao: paginas.filter((p) => IS_POST_URL.test(p.pagina)).length,
-    top_consultas: (queries.rows || []).map((r) => ({
+    // A API ordena por cliques; com quase nenhum clique a ordem fica arbitrária. Ordena por impressões e corta no top.
+    top_consultas: [...(queries.rows || [])].sort((a, b) => b.impressions - a.impressions).slice(0, TOP_QUERIES).map((r) => ({
       consulta: r.keys[0],
       clicks: r.clicks,
       impressions: r.impressions,
