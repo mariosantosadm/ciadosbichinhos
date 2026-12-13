@@ -2,11 +2,9 @@
 Rascunho do /preparar de 13/12/2026 para o post de seg 14/12/2026. NÃO publicado.
 Correções do revisor aplicadas: "obrigatórios" → "pedidos" na abertura da ficha; comprovante do agendamento fora da lista de documentos exigidos; data do HVEP Móvel (página de 03/12, consultada em 13/12); título "Presencial, com senha" + nota de que a fila também vai considerar gravidade.
 Após a conferência do Mário (Chrome, 13/12): documentos são exigência ("é cobrado"); fila por gravidade e microchip passaram para o futuro (a notícia fala em previsão).
-Para decisão do Mário:
-1. CadÚnico 60%, fila por gravidade e microchip vêm só da notícia da Agência Brasília (18/11); a página do serviço (06/11) ainda cita Anclivepa-SP. Manter atribuindo à notícia (como está) ou cortar?
-2. Frase "O CadÚnico é o Cadastro Único do governo federal..." (conhecimento geral): manter ou cortar?
-3. Depois de publicar: atualizar o post servicos-gratuitos-para-pets-no-df-o-que-o-gdf-oferece (nova gestão, link para este, reconferir endereço QNF 14 e horário).
-Falta: confirmação do Mário dos itens 1–7 da verificação (abrir as 4 páginas); foto definida em 13/12 (Pexels 6235021, sem rostos); textos do pin (social-media, após "aprovado").
+Decidido pelo Mário em 13/12: (a) manter CadÚnico 60%, fila por gravidade e microchip atribuídos à notícia da Agência Brasília de 18/11 (os dois últimos como previstos); a frase explicando o CadÚnico fica (conhecimento geral, ajuda o leitor).
+Depois de publicar (só com "aprovado"): atualizar servicos-gratuitos-para-pets-no-df-o-que-o-gdf-oferece (nova gestão, link para este, reconferir endereço QNF 14 e horário).
+Verificação: itens 1–7 confirmados pelo Mário em 13/12 (Chrome). Foto: Pexels 6235021 (sem rostos). Falta: textos do pin (social-media, após "aprovado").
 -->
 ---
 title: "HVEP para cachorro idoso: como conseguir atendimento gratuito"

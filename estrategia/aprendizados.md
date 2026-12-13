@@ -32,6 +32,7 @@
 - 2026-12-01 — A Lei 7.870/2026 está suspensa por liminar — citar a lei que a fonte oficial cita, dizer que o novo código está suspenso, sem afirmar qual vale; conferir no SINJ-DF a cada pauta que toque lei distrital.
 - 2026-12-02 — Canal de denúncia só como a página oficial apresenta (ex.: o 190 da PM no post de maus-tratos, conforme a Sepan).
 - 2026-12-05 — HVEP sob nova gestão desde 01/12 — reler as páginas da Sepan na véspera; regra (ex.: CadÚnico) só se estiver na página oficial.
+- 2026-12-13 — Notícia da Agência Brasília (portal oficial do GDF) vale como fonte quando a página do serviço está desatualizada: atribuir no texto ("segundo notícia de DD/MM"), avisar que a página pode estar desatualizada e escrever no futuro o que a notícia dá como previsto.
 - 2026-12-10 — Regra do Asa Sul ou regra geral não valem para Águas Claras e Dom Bosco: cada parque tem norma própria (IN 151/2014); resolveu uma matéria de 2016 do Brasília Ambiental — "ver gente com cachorro" não confirma regra; não estender a regra de um parque a outro; fonte oficial antiga entra com o ano no texto e "confirme".
 - 2026-12-10 — Caesb citada no post do Paranoá sem afirmar qualidade da água — órgão oficial entra como referência, sem o post concluir o que a fonte não diz.
 
