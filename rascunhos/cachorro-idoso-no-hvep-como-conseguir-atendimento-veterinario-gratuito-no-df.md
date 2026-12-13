@@ -5,7 +5,7 @@ Para decisão do Mário:
 1. CadÚnico 60%, fila por gravidade e microchip vêm só da notícia da Agência Brasília (18/11); a página do serviço (06/11) ainda cita Anclivepa-SP. Manter atribuindo à notícia (como está) ou cortar?
 2. Frase "O CadÚnico é o Cadastro Único do governo federal..." (conhecimento geral): manter ou cortar?
 3. Depois de publicar: atualizar o post servicos-gratuitos-para-pets-no-df-o-que-o-gdf-oferece (nova gestão, link para este, reconferir endereço QNF 14 e horário).
-Falta: confirmação do Mário dos itens 1–7 da verificação (abrir as 4 páginas); foto sem rostos + heroImageAlt (+ heroImageCredit se for Agência Brasília); textos do pin (social-media, após "aprovado").
+Falta: confirmação do Mário dos itens 1–7 da verificação (abrir as 4 páginas); foto definida em 13/12 (Pexels 6235021, sem rostos); textos do pin (social-media, após "aprovado").
 -->
 ---
 title: "HVEP para cachorro idoso: como conseguir atendimento gratuito"
@@ -15,8 +15,9 @@ category: cachorro
 species: cachorro
 pilar: cuidar
 tags: ["cachorro idoso", "hvep", "veterinário gratuito", "atendimento veterinário público", "brasília", "distrito federal", "sepan", "cadúnico"]
-heroImage: ""
-heroImageAlt: ""
+heroImage: "https://images.pexels.com/photos/6235021/pexels-photo-6235021.jpeg"
+heroImageAlt: "Cachorro idoso de pelo preto e caramelo, com o focinho grisalho, deitado numa mesa branca de atendimento enquanto mãos de luvas seguram com cuidado a pata dianteira dele"
+heroImagePosition: "55% 50%"
 pinTitle: "Cachorro idoso no HVEP"
 pinSubtitle: "Como conseguir atendimento gratuito no DF"
 pinBoard: saude-e-seguranca
