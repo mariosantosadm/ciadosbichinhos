@@ -1,6 +1,7 @@
 <!--
 Rascunho do /preparar de 13/12/2026 para o post de seg 14/12/2026. NÃO publicado.
-Correções do revisor aplicadas: "obrigatórios" → "pedidos" na abertura da ficha; comprovante do agendamento fora da lista de documentos exigidos; data do HVEP Móvel (página de 03/12, consultada em 13/12); título "Presencial, com senha" + nota de que a fila considera gravidade.
+Correções do revisor aplicadas: "obrigatórios" → "pedidos" na abertura da ficha; comprovante do agendamento fora da lista de documentos exigidos; data do HVEP Móvel (página de 03/12, consultada em 13/12); título "Presencial, com senha" + nota de que a fila também vai considerar gravidade.
+Após a conferência do Mário (Chrome, 13/12): documentos são exigência ("é cobrado"); fila por gravidade e microchip passaram para o futuro (a notícia fala em previsão).
 Para decisão do Mário:
 1. CadÚnico 60%, fila por gravidade e microchip vêm só da notícia da Agência Brasília (18/11); a página do serviço (06/11) ainda cita Anclivepa-SP. Manter atribuindo à notícia (como está) ou cortar?
 2. Frase "O CadÚnico é o Cadastro Único do governo federal..." (conhecimento geral): manter ou cortar?
@@ -32,11 +33,11 @@ Se você quer a visão geral de tudo o que o governo oferece, como castração, 
 
 ## O que mudou no HVEP em dezembro
 
-Segundo notícia da Agência Brasília de 18/11/2026, o HVEP passou a ter nova gestão em 01/12/2026. Agora é uma parceria da Secretaria Extraordinária de Proteção Animal (Sepan-DF) com a Associação Catarinense de Gestão Hospitalar, Conhecimento e Assistência Social (CHC), escolhida por chamamento público. Pela notícia, três coisas mudam para o tutor:
+Segundo notícia da Agência Brasília de 18/11/2026, o HVEP passou a ter nova gestão em 01/12/2026. Agora é uma parceria da Secretaria Extraordinária de Proteção Animal (Sepan-DF) com a Associação Catarinense de Gestão Hospitalar, Conhecimento e Assistência Social (CHC), escolhida por chamamento público. A notícia traz três pontos que interessam ao tutor:
 
 - **Reserva para o CadÚnico:** no mínimo 60% das vagas, no HVEP e na unidade móvel, ficam reservadas para tutores inscritos no CadÚnico. O CadÚnico é o Cadastro Único do governo federal, usado para programas sociais. Se você está inscrito, pergunte na abertura da ficha como a reserva se aplica ao seu caso. A página do serviço continua dizendo que o atendimento é aberto a cães e gatos de qualquer idade, raça ou porte.
-- **Fila por chegada e gravidade:** o sistema de filas leva em conta a ordem de chegada e também a gravidade de cada caso. Chegar cedo ajuda, mas um caso mais grave pode ser atendido antes.
-- **Microchip na triagem:** a triagem confere se o animal tem microchip. Se ele não tiver, o microchip é implantado.
+- **Fila por chegada e gravidade (previsto):** a notícia anuncia um sistema de filas que vai considerar a ordem de chegada e também a gravidade de cada caso. Quando estiver funcionando, chegar cedo continua ajudando, mas um caso mais grave poderá ser atendido antes.
+- **Microchip na triagem (previsto):** segundo a notícia, a triagem vai verificar se o animal tem microchip e implantar se ele não tiver.
 
 Um detalhe: quando conferimos, a página do Serviço Veterinário Público, atualizada em 06/11, ainda citava a parceria anterior. Ela pode estar desatualizada nesse ponto.
 
@@ -68,7 +69,7 @@ São 24 vagas de clínica médica, 10 de clínica cirúrgica e 4 de ortopedia. A
 
 **Presencial, com senha (47 vagas por dia)**
 
-São 26 vagas de clínica médica, 15 de cirúrgica e 6 de ortopedia. As senhas são distribuídas a partir das 7h30, até acabarem, e a própria Sepan recomenda chegar com antecedência. Lembre que, com a nova gestão, a fila também considera a gravidade do caso.
+São 26 vagas de clínica médica, 15 de cirúrgica e 6 de ortopedia. As senhas são distribuídas a partir das 7h30, até acabarem, e a própria Sepan recomenda chegar com antecedência. A nova gestão anunciou que a fila também vai considerar a gravidade do caso.
 
 **Para o cão idoso, em geral:**
 
@@ -78,7 +79,7 @@ São 26 vagas de clínica médica, 15 de cirúrgica e 6 de ortopedia. As senhas 
 
 ## O que levar para a consulta
 
-**Documentos (pedidos na abertura da ficha)**
+**Documentos (exigidos na abertura da ficha)**
 
 - Documento de identificação com foto. O responsável precisa ter mais de 18 anos.
 - Comprovante de residência.
