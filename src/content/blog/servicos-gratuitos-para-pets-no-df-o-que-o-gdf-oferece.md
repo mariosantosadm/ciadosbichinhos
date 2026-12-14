@@ -2,6 +2,7 @@
 title: "Serviços gratuitos para pets no DF: o que o GDF oferece"
 description: "Castração, atendimento no HVEP e vacina antirrábica de graça, além do cadastro Cria: veja o que o GDF oferece para cães e gatos no DF e como ter acesso."
 pubDate: 2026-11-25
+updatedDate: 2026-12-14
 category: cuidados
 species: ambos
 pilar: cuidar
@@ -47,14 +48,16 @@ Página oficial: [Serviços de castração gratuita (Sepan-DF)](https://agenciab
 
 O HVEP oferece atendimento veterinário gratuito só para cães e gatos, de qualquer idade, raça ou porte. São consultas, inclusive com especialistas em dermatologia, cardiologia, oftalmologia e oncologia, além de cirurgias, exames laboratoriais e de imagem e internação, tudo sem custo. A gestão é da Sepan-DF, em parceria com uma entidade.
 
-- **Onde fica:** QNF 14, Parque do Cortado, Taguatinga Norte, ao lado do Sesi.
-- **Quando:** de segunda a sexta, das 7h30 às 15h, para consultas e retornos, com prioridade para emergências.
+**Nova gestão desde 01/12/2026.** Segundo notícia da Agência Brasília de 18/11/2026, o HVEP passou a ser administrado pela Sepan-DF em parceria com a Associação Catarinense de Gestão Hospitalar, Conhecimento e Assistência Social (CHC). Pela notícia, no mínimo 60% das vagas, no HVEP e na unidade móvel, ficam reservadas para tutores inscritos no CadÚnico. A notícia também anuncia uma fila que vai considerar a gravidade do caso, além da ordem de chegada. Se você tem um cão idoso, veja o passo a passo em [HVEP para cachorro idoso: como conseguir atendimento gratuito](/blog/cachorro-idoso-no-hvep-como-conseguir-atendimento-veterinario-gratuito-no-df/).
+
+- **Onde fica:** QNF 14, Parque do Cortado, Taguatinga Norte, ao lado do Sesi (conferido em 24/11/2026, antes da troca de gestão).
+- **Quando:** de segunda a sexta, das 7h30 às 15h, para consultas e retornos, com prioridade para emergências (conferido em 24/11/2026).
 - **Como conseguir atendimento:** pelo Agenda DF (é preciso ter cadastro no Participa DF). As vagas são liberadas todo dia e costumam acabar rápido. Também dá para ir sem agendar: o atendimento é por ordem de chegada, com senhas a partir das 7h30.
 - **O que levar:** o responsável precisa ter mais de 18 anos. Documento com foto é obrigatório. Leve também comprovante de residência: a página do serviço diz que ele é pedido na abertura da ficha (as perguntas frequentes falam em "se possível").
 
 Se for levar o pet de metrô ou ônibus até Taguatinga, confira antes [as regras para levar cachorro e gato no metrô e no ônibus do DF](/blog/pode-levar-cachorro-e-gato-no-metro-e-no-onibus-do-df/).
 
-O **HVEP Móvel** é um trailer que fica dois meses em cada Região Administrativa. Ele faz atendimentos de baixa complexidade, como consulta geral, curativos simples, medicações, coleta de sangue para exames e orientações. O atendimento é presencial, por ordem de chegada, com senhas entre 7h30 e 12h. Casos de cirurgia, exame de imagem ou internação são encaminhados para a unidade de Taguatinga. Como o trailer muda de lugar, veja na página oficial onde ele está agora.
+O **HVEP Móvel** é um trailer que fica dois meses em cada Região Administrativa. Ele faz atendimentos de baixa complexidade, como consulta geral, curativos simples, medicações, coleta de sangue para exames e orientações. O atendimento é presencial, por ordem de chegada, com senhas entre 7h30 e 12h. Casos de cirurgia, exame de imagem ou internação são encaminhados para a unidade de Taguatinga. Como o trailer muda de lugar, veja na página oficial onde ele está agora: em 13/12/2026, ela dizia que o trailer estava "em transferência".
 
 Páginas oficiais: [Serviço Veterinário Público](https://agenciabrasilia.df.gov.br/web/sepan/servico-veterinario-publico) e [HVEP Móvel](https://agenciabrasilia.df.gov.br/web/sepan/hvep-movel).
 
@@ -103,4 +106,4 @@ Segundo as perguntas frequentes da própria Secretaria, a Sepan não faz resgate
 
 E, com tudo em dia, que tal um passeio? Veja [o que pode e o que não pode no Parque da Cidade com cachorro](/blog/parque-da-cidade-com-cachorro-o-que-pode-e-o-que-nao-pode/).
 
-*Informações conferidas em 24/11/2026 nas páginas oficiais da Secretaria Extraordinária de Proteção Animal (Sepan-DF). Vagas, regras e datas mudam com frequência: confira sempre a página oficial antes de ir.*
+*Informações conferidas em 24/11/2026 nas páginas oficiais da Secretaria Extraordinária de Proteção Animal (Sepan-DF); a parte do HVEP foi atualizada em 13/12/2026 (páginas da Sepan e notícia da Agência Brasília de 18/11/2026). Vagas, regras e datas mudam com frequência: confira sempre a página oficial antes de ir.*
