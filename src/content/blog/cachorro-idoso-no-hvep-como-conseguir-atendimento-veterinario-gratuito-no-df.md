@@ -1,11 +1,3 @@
-<!--
-Rascunho do /preparar de 13/12/2026 para o post de seg 14/12/2026. NÃO publicado.
-Correções do revisor aplicadas: "obrigatórios" → "pedidos" na abertura da ficha; comprovante do agendamento fora da lista de documentos exigidos; data do HVEP Móvel (página de 03/12, consultada em 13/12); título "Presencial, com senha" + nota de que a fila também vai considerar gravidade.
-Após a conferência do Mário (Chrome, 13/12): documentos são exigência ("é cobrado"); fila por gravidade e microchip passaram para o futuro (a notícia fala em previsão).
-Decidido pelo Mário em 13/12: (a) manter CadÚnico 60%, fila por gravidade e microchip atribuídos à notícia da Agência Brasília de 18/11 (os dois últimos como previstos); a frase explicando o CadÚnico fica (conhecimento geral, ajuda o leitor).
-Depois de publicar (só com "aprovado"): atualizar servicos-gratuitos-para-pets-no-df-o-que-o-gdf-oferece (nova gestão, link para este, reconferir endereço QNF 14 e horário).
-Verificação: itens 1–7 confirmados pelo Mário em 13/12 (Chrome). Foto: Pexels 6235021 (sem rostos). Falta: textos do pin (social-media, após "aprovado").
--->
 ---
 title: "HVEP para cachorro idoso: como conseguir atendimento gratuito"
 description: "Cachorro idoso precisa de veterinário de graça no DF? Veja como conseguir vaga no HVEP após a troca de gestão, o que levar e quando ir direto à emergência."
@@ -20,6 +12,8 @@ heroImagePosition: "55% 50%"
 pinTitle: "Cachorro idoso no HVEP"
 pinSubtitle: "Como conseguir atendimento gratuito no DF"
 pinBoard: saude-e-seguranca
+pinterestTitle: "Cachorro idoso no HVEP: como conseguir atendimento veterinário gratuito no DF"
+pinterestDescription: "O HVEP, serviço veterinário público do DF, atende cães e gatos de graça, de qualquer idade. Veja como conseguir vaga pelo Agenda DF ou com senha presencial em Taguatinga, o que levar na consulta, como deixar a espera mais confortável para o cão idoso e quando ir direto a uma emergência veterinária."
 affiliate: false
 ---
 
