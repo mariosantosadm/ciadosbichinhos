@@ -405,6 +405,83 @@ async function fetchCloudflare() {
   };
 }
 
+// ---------- Pinterest (API v5, conta do Mário) ----------
+// PINTEREST_ACCESS_TOKEN vem do passo "Renovar token do Pinterest" do workflow
+// (scripts/pinterest-token.mjs). Os números do Pinterest chegam com atraso de 1-2 dias.
+
+async function fetchPinterest() {
+  const token = process.env.PINTEREST_ACCESS_TOKEN;
+  const METRICS = ['IMPRESSION', 'SAVE', 'PIN_CLICK', 'OUTBOUND_CLICK', 'ENGAGEMENT'];
+
+  async function pFetch(pathAndQuery) {
+    const res = await fetch(`https://api.pinterest.com/v5${pathAndQuery}`, {
+      headers: { Authorization: `Bearer ${token}` },
+    });
+    if (!res.ok) throw new Error(`HTTP ${res.status} em ${pathAndQuery.split('?')[0]}: ${(await res.text()).slice(0, 300)}`);
+    return res.json();
+  }
+
+  async function totals(start, end) {
+    const q = new URLSearchParams({ start_date: start, end_date: end, metric_types: METRICS.join(',') });
+    const data = await pFetch(`/user_account/analytics?${q}`);
+    const s = data?.all?.summary_metrics || data?.ALL?.summary_metrics || {};
+    return {
+      impressoes: s.IMPRESSION ?? 0,
+      salvamentos: s.SAVE ?? 0,
+      cliques_no_pin: s.PIN_CLICK ?? 0,
+      cliques_para_o_site: s.OUTBOUND_CLICK ?? 0,
+      engajamento: s.ENGAGEMENT ?? 0,
+    };
+  }
+
+  const [atual, anterior] = await Promise.all([totals(recentStart, recentEnd), totals(prevStart, prevEnd)]);
+
+  let top_pins = [];
+  let top_pins_erro;
+  try {
+    const q = new URLSearchParams({
+      start_date: recentStart,
+      end_date: recentEnd,
+      sort_by: 'IMPRESSION',
+      num_of_pins: '25',
+      metric_types: METRICS.join(','),
+    });
+    const data = await pFetch(`/user_account/analytics/top_pins?${q}`);
+    const pins = (data.pins || []).slice(0, 15);
+    top_pins = await Promise.all(
+      pins.map(async (p) => {
+        let titulo = '';
+        let link = '';
+        try {
+          const info = await pFetch(`/pins/${p.pin_id}`);
+          titulo = info.title || '';
+          link = info.link || '';
+        } catch {
+          /* sem detalhe do pin */
+        }
+        const m = p.metrics || {};
+        return {
+          pin_id: p.pin_id,
+          titulo,
+          link: link.replace(/^https?:\/\/(www\.)?ciadosbichinhos\.com\.br/, ''),
+          impressoes: m.IMPRESSION ?? 0,
+          salvamentos: m.SAVE ?? 0,
+          cliques_para_o_site: m.OUTBOUND_CLICK ?? 0,
+        };
+      })
+    );
+  } catch (err) {
+    top_pins_erro = err.message;
+  }
+
+  return {
+    janela: { atual: [recentStart, recentEnd], anterior: [prevStart, prevEnd] },
+    totais: { atual, anterior },
+    top_pins,
+    ...(top_pins_erro ? { top_pins_erro } : {}),
+  };
+}
+
 // ---------- orquestração ----------
 
 async function collectSource(requiredVars, fetchFn, extraCheck) {
@@ -583,6 +660,30 @@ function buildResumoMarkdown(date, full) {
     ]));
   }
 
+  // Pinterest
+  lines.push('', '## Pinterest (API)');
+  const pin = full.pinterest;
+  if (pin.status !== 'ok') {
+    lines.push(statusLine(pin));
+  } else {
+    const d = pin.dados;
+    const a = d.totais.atual;
+    const b = d.totais.anterior;
+    lines.push(`- Janela atual: ${d.janela.atual[0]} a ${d.janela.atual[1]} (o Pinterest atualiza com 1-2 dias de atraso)`);
+    lines.push(`- Impressões: ${a.impressoes} (anterior: ${b.impressoes}, ${pct(a.impressoes, b.impressoes)})`);
+    lines.push(`- Salvamentos: ${a.salvamentos} (anterior: ${b.salvamentos}, ${pct(a.salvamentos, b.salvamentos)})`);
+    lines.push(`- Cliques no pin: ${a.cliques_no_pin} (anterior: ${b.cliques_no_pin})`);
+    lines.push(`- Cliques para o site: ${a.cliques_para_o_site} (anterior: ${b.cliques_para_o_site}, ${pct(a.cliques_para_o_site, b.cliques_para_o_site)})`);
+    lines.push('', '### Pins com mais impressões na semana', tableRows(d.top_pins, [
+      { key: 'titulo', label: 'Pin' },
+      { key: 'link', label: 'Link' },
+      { key: 'impressoes', label: 'Impressões' },
+      { key: 'salvamentos', label: 'Salvamentos' },
+      { key: 'cliques_para_o_site', label: 'Cliques p/ site' },
+    ]));
+    if (d.top_pins_erro) lines.push('', `_Top pins indisponível: ${d.top_pins_erro}_`);
+  }
+
   lines.push('', '---', `_Gerado em ${full.gerado_em}_`);
   return lines.join('\n') + '\n';
 }
@@ -597,6 +698,7 @@ async function main() {
   const gsc = await collectSource(['GOOGLE_SERVICE_ACCOUNT_KEY_FILE'], fetchSearchConsole, keyFileCheck);
   const ga4 = await collectSource(['GOOGLE_SERVICE_ACCOUNT_KEY_FILE', 'GA4_PROPERTY_ID'], fetchGA4, keyFileCheck);
   const cloudflare = await collectSource(['CLOUDFLARE_API_TOKEN', 'CLOUDFLARE_ZONE_ID'], fetchCloudflare);
+  const pinterest = await collectSource(['PINTEREST_ACCESS_TOKEN'], fetchPinterest);
 
   const full = {
     gerado_em: new Date().toISOString(),
@@ -605,6 +707,7 @@ async function main() {
     search_console: gsc,
     ga4,
     cloudflare,
+    pinterest,
   };
 
   const jsonPath = path.join(OUT_DIR, `${TODAY}.json`);
@@ -614,7 +717,7 @@ async function main() {
 
   const statusLabel = (s) => (s.status === 'ok' ? 'ok' : s.status);
   console.log(
-    `[dados-semana] Indexação: ${statusLabel(indexacao)} | Search Console: ${statusLabel(gsc)} | GA4: ${statusLabel(ga4)} | Cloudflare: ${statusLabel(cloudflare)}`
+    `[dados-semana] Indexação: ${statusLabel(indexacao)} | Search Console: ${statusLabel(gsc)} | GA4: ${statusLabel(ga4)} | Cloudflare: ${statusLabel(cloudflare)} | Pinterest: ${statusLabel(pinterest)}`
   );
   console.log(`[dados-semana] Salvo em ${path.relative(ROOT, jsonPath)} e ${path.relative(ROOT, resumoPath)}`);
 }

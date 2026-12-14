@@ -21,7 +21,7 @@ Esse resumo traz a indexação no Google (situação de cada URL do sitemap, com
 
 ## Dados complementares (só se o Mário colar)
 
-Pinterest Analytics e relatório de Associados Amazon não são coletados pelo script — use-os **somente** se o Mário colar diretamente na conversa. Sem esses dados colados, não afirme nada sobre desempenho no Pinterest ou vendas de afiliado.
+O Pinterest é coletado pela API na seção "Pinterest (API)" do resumo, quando o status for ok (impressões, salvamentos, cliques para o site e top pins da semana; os números chegam com 1-2 dias de atraso). Se o status não for ok, use o Pinterest só se o Mário colar os dados. O relatório de Associados Amazon não é coletado pelo script — use **somente** se o Mário colar. Sem esses dados, não afirme nada sobre desempenho no Pinterest ou vendas de afiliado.
 
 ## O que observar
 

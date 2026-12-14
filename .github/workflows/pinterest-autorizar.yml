@@ -1,0 +1,37 @@
+name: Pinterest — autorizar (uma vez)
+
+# Rodar só quando for (re)conectar o Pinterest: cole o "code" que aparece no
+# endereço depois de autorizar o app. O refresh token vai direto para o secret
+# PINTEREST_REFRESH_TOKEN, sem aparecer em lugar nenhum.
+on:
+  workflow_dispatch:
+    inputs:
+      code:
+        description: 'Valor de code= do endereço depois de autorizar (vale poucos minutos)'
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  autorizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Trocar code por tokens e salvar o refresh token
+        env:
+          PINTEREST_APP_ID: ${{ secrets.PINTEREST_APP_ID }}
+          PINTEREST_APP_SECRET: ${{ secrets.PINTEREST_APP_SECRET }}
+          PINTEREST_AUTH_CODE: ${{ inputs.code }}
+          GH_TOKEN: ${{ secrets.GH_PAT_SECRETS }}
+        run: |
+          node scripts/pinterest-token.mjs code
+          echo "::add-mask::$(cat "$RUNNER_TEMP/pinterest-access-token")"
+          test -s "$RUNNER_TEMP/pinterest-refresh-token" || { echo "Pinterest não devolveu refresh token"; exit 1; }
+          echo "::add-mask::$(cat "$RUNNER_TEMP/pinterest-refresh-token")"
+          gh secret set PINTEREST_REFRESH_TOKEN --repo "$GITHUB_REPOSITORY" < "$RUNNER_TEMP/pinterest-refresh-token"
+          rm -f "$RUNNER_TEMP"/pinterest-*-token
+          echo "Refresh token salvo no secret PINTEREST_REFRESH_TOKEN."
