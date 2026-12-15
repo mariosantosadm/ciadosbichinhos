@@ -2,8 +2,10 @@
 Rascunho do /preparar de 15/12/2026 para o post de qua 16/12/2026. NÃO publicado.
 Título encurtado pelo redator (com ", passo a passo" passava de 65): "Castração gratuita no DF: como agendar pelo Agenda DF" (53). Slug mantido.
 Correções do revisor aplicadas: "disputadas" → "limitadas"; "não encontramos anúncio das vagas de janeiro" (2x); comprovante impresso atribuído à notícia de 24/11; "a página de orientações não diz a partir de que idade" (evita contradição com o post de serviços gratuitos, que cita "acima de 7 anos" das perguntas frequentes); avaliação veterinária só para idosos.
-Para decisão do Mário: (1) se as perguntas frequentes da Sepan confirmarem "idoso acima de 7 anos" e custo extra para braquicefálicos, incluir citando a página? (2) depois de publicar, linkar este post no panorama de serviços gratuitos (edição de post publicado, só com "aprovado").
-Falta: confirmação do Mário dos itens 1–11 da verificação; foto (sem rostos) + heroImageAlt; textos do pin (social-media, após "aprovado").
+Verificação: itens 1–11 confirmados pelo Mário em 15/12 (Chrome). Perguntas frequentes da Sepan deram 404, então "idoso acima de 7 anos" e braquicefálicos ficam de fora (decisão encerrada).
+Foto: Pexels 6234608 (escolhida entre 5 opções do Mário; sem rostos).
+Depois de publicar (só com "aprovado"): linkar este post no panorama de serviços gratuitos.
+Falta: textos do pin (social-media, após "aprovado").
 -->
 ---
 title: "Castração gratuita no DF: como agendar pelo Agenda DF"
@@ -13,8 +15,9 @@ category: cuidados
 species: ambos
 pilar: cuidar
 tags: ["castração gratuita", "agenda df", "sepan", "brasília", "distrito federal", "castra df", "gdf na sua porta", "cachorro", "gato", "serviços gratuitos"]
-heroImage: ""
-heroImageAlt: ""
+heroImage: "https://images.pexels.com/photos/6234608/pexels-photo-6234608.jpeg"
+heroImageAlt: "Lulu-da-pomerânia de pelo laranja e língua de fora deitado sobre uma mesa de atendimento, com uma pessoa de jaleco branco ao fundo e um braço apoiando o cão, sem rostos visíveis"
+heroImagePosition: "46% 50%"
 pinTitle: "Castração gratuita no DF"
 pinSubtitle: "Passo a passo para agendar pelo Agenda DF"
 pinBoard: saude-e-seguranca
