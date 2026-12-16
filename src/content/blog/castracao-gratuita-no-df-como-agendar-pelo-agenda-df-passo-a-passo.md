@@ -1,12 +1,3 @@
-<!--
-Rascunho do /preparar de 15/12/2026 para o post de qua 16/12/2026. NÃO publicado.
-Título encurtado pelo redator (com ", passo a passo" passava de 65): "Castração gratuita no DF: como agendar pelo Agenda DF" (53). Slug mantido.
-Correções do revisor aplicadas: "disputadas" → "limitadas"; "não encontramos anúncio das vagas de janeiro" (2x); comprovante impresso atribuído à notícia de 24/11; "a página de orientações não diz a partir de que idade" (evita contradição com o post de serviços gratuitos, que cita "acima de 7 anos" das perguntas frequentes); avaliação veterinária só para idosos.
-Verificação: itens 1–11 confirmados pelo Mário em 15/12 (Chrome). Perguntas frequentes da Sepan deram 404, então "idoso acima de 7 anos" e braquicefálicos ficam de fora (decisão encerrada).
-Foto: Pexels 6234608 (escolhida entre 5 opções do Mário; sem rostos).
-Depois de publicar (só com "aprovado"): linkar este post no panorama de serviços gratuitos.
-Falta: textos do pin (social-media, após "aprovado").
--->
 ---
 title: "Castração gratuita no DF: como agendar pelo Agenda DF"
 description: "Veja como conseguir castração gratuita no DF pelo Agenda DF: o que deixar pronto, quem pode, o que é grátis, o que levar no dia e como não perder a vaga."
@@ -21,6 +12,8 @@ heroImagePosition: "46% 50%"
 pinTitle: "Castração gratuita no DF"
 pinSubtitle: "Passo a passo para agendar pelo Agenda DF"
 pinBoard: saude-e-seguranca
+pinterestTitle: "Castração gratuita no DF: passo a passo para agendar pelo Agenda DF"
+pinterestDescription: "Veja como agendar a castração gratuita de cães e gatos no DF pelo Agenda DF, com conta gov.br ou Participa DF: o que deixar pronto antes da abertura das vagas, quem pode participar, o que é gratuito, o que levar no dia da cirurgia e como não perder a vaga. Inclui a alternativa presencial do GDF na Sua Porta. Informações conferidas em 15/12/2026."
 affiliate: false
 ---
 
