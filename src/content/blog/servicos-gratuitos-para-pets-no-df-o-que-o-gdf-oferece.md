@@ -42,6 +42,8 @@ Há três formas de conseguir a castração:
 - **Campanhas presenciais do "GDF na Sua Porta"**, com inscrição presencial nos locais divulgados pela Sejus-DF e pela Sepan. A lista de contemplados sai no site da Sepan.
 - **Grandes plantéis**: protetores independentes, ONGs, OSCs e órgãos do DF com pelo menos 10 animais pedem por formulário no site da Sepan. O pedido passa por análise técnica e, quando necessário, por vistoria.
 
+Para o passo a passo do agendamento on-line (o que deixar pronto antes, o que fazer no dia da abertura e como não perder a vaga), veja [castração gratuita no DF: como agendar pelo Agenda DF](/blog/castracao-gratuita-no-df-como-agendar-pelo-agenda-df-passo-a-passo/).
+
 Página oficial: [Serviços de castração gratuita (Sepan-DF)](https://agenciabrasilia.df.gov.br/web/sepan/servicos-de-castracao-gratuita).
 
 ## Serviço Veterinário Público (HVEP) e HVEP Móvel
