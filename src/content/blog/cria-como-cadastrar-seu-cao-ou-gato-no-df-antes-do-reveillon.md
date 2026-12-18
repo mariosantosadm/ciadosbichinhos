@@ -1,11 +1,3 @@
-<!--
-Rascunho do /preparar de 18/12/2026 para o post de sex 18/12/2026. NÃO publicado.
-Correções do revisor aplicadas: link do panorama sem sugerir que o Cria é gratuito; RIDE por extenso (como na página); Passo 5 reduzido às rotas de fuga (cômodo, passeio e "fique por perto" saíram para não canibalizar o post de 28/12 sobre medo de fogos); bullet do veterinário encurtado.
-Mantido (fato já confirmado pelo Mário em 15/12): castração gratuita inclui microchipagem, com data.
-Fora do post por falta de fonte aberta: gratuidade do cadastro, obrigatoriedade (Lei 7.765/SINJ), microchip obrigatório, SinPatinhas, link direto do portal cria.df.gov.br.
-Verificação: itens 1–4 confirmados pelo Mário em 18/12 (Chrome); portal cria.df.gov.br abre, link incluído.
-Falta: foto (sem rostos) + heroImageAlt; textos do pin (social-media, após "aprovado"). Depois do post de 28/12, linkar daqui para ele.
--->
 ---
 title: "Cria: como cadastrar seu cão ou gato no DF antes do Réveillon"
 description: "Passo a passo para cadastrar seu cão ou gato no Cria, do GDF, antes da virada do ano, e o que fazer no sistema e na vizinhança se ele fugir no Réveillon."
@@ -14,11 +6,14 @@ category: cuidados
 species: ambos
 pilar: cuidar
 tags: ["cria", "cadastro de identificação animal", "sepan", "brasília", "distrito federal", "réveillon", "fogos", "animal perdido", "cachorro", "gato"]
-heroImage: ""
-heroImageAlt: ""
+heroImage: "https://images.pexels.com/photos/36679054/pexels-photo-36679054.jpeg"
+heroImageAlt: "Labrador de pelo claro deitado num piso branco, de coleira preta presa a uma guia, olhando para o lado com atenção"
+heroImagePosition: "40% 50%"
 pinTitle: "Cria: cadastre seu pet no DF"
 pinSubtitle: "Passo a passo antes do Réveillon e o que fazer se ele fugir"
 pinBoard: saude-e-seguranca
+pinterestTitle: "Cria: como cadastrar seu cão ou gato no DF antes do Réveillon"
+pinterestDescription: "Passo a passo para cadastrar seu cão ou gato no Cria, a plataforma do GDF para o cadastro oficial de cães e gatos no DF e na RIDE: criar a conta, confirmar o e-mail e cadastrar cada animal com fotos, características e dados do microchip, se ele tiver. Veja também o que fazer no sistema e na vizinhança se o pet fugir com o barulho dos fogos. Informações conferidas em 18/12/2026."
 affiliate: false
 ---
 
