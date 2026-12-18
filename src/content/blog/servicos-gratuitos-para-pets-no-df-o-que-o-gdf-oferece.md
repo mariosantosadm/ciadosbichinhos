@@ -73,6 +73,8 @@ Na plataforma, dá para:
 - registrar o **animal perdido** e receber um alerta por e-mail se ele for encontrado ou identificado em algum órgão público;
 - consultar a **vitrine de adoção**, com busca por filtros, e manifestar interesse por um animal pela própria plataforma.
 
+Para o passo a passo do cadastro (criar a conta, confirmar o e-mail, cadastrar cada animal e o que fazer se ele fugir), veja [Cria: como cadastrar seu cão ou gato no DF antes do Réveillon](/blog/cria-como-cadastrar-seu-cao-ou-gato-no-df-antes-do-reveillon/).
+
 Páginas oficiais: [Cadastro de Identificação Animal – Cria](https://agenciabrasilia.df.gov.br/web/sepan/cadastro-de-identificacao-animal-cria) e o portal [cria.df.gov.br](https://cria.df.gov.br/).
 
 ## Vacina antirrábica
