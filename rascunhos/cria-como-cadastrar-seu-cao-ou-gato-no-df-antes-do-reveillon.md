@@ -3,7 +3,8 @@ Rascunho do /preparar de 18/12/2026 para o post de sex 18/12/2026. NÃO publicad
 Correções do revisor aplicadas: link do panorama sem sugerir que o Cria é gratuito; RIDE por extenso (como na página); Passo 5 reduzido às rotas de fuga (cômodo, passeio e "fique por perto" saíram para não canibalizar o post de 28/12 sobre medo de fogos); bullet do veterinário encurtado.
 Mantido (fato já confirmado pelo Mário em 15/12): castração gratuita inclui microchipagem, com data.
 Fora do post por falta de fonte aberta: gratuidade do cadastro, obrigatoriedade (Lei 7.765/SINJ), microchip obrigatório, SinPatinhas, link direto do portal cria.df.gov.br.
-Falta: confirmação do Mário dos itens 1–4 da verificação; foto (sem rostos) + heroImageAlt; textos do pin (social-media, após "aprovado"). Depois do post de 28/12, linkar daqui para ele.
+Verificação: itens 1–4 confirmados pelo Mário em 18/12 (Chrome); portal cria.df.gov.br abre, link incluído.
+Falta: foto (sem rostos) + heroImageAlt; textos do pin (social-media, após "aprovado"). Depois do post de 28/12, linkar daqui para ele.
 -->
 ---
 title: "Cria: como cadastrar seu cão ou gato no DF antes do Réveillon"
@@ -37,7 +38,7 @@ Se ele sumir, cada informação que você já tem organizada ajuda: fotos recent
 
 ## Passo 1: crie sua conta e confirme o e-mail
 
-O cadastro é feito só on-line, pelo portal oficial indicado na [página do Cria](https://agenciabrasilia.df.gov.br/web/sepan/cadastro-de-identificacao-animal-cria).
+O cadastro é feito só on-line, no portal oficial [cria.df.gov.br](https://cria.df.gov.br/). As regras estão na [página do Cria na Sepan-DF](https://agenciabrasilia.df.gov.br/web/sepan/cadastro-de-identificacao-animal-cria).
 
 1. **Preencha os dados do responsável.** Depois disso, segundo a página, o sistema manda um e-mail automático.
 2. **Clique no link de confirmação que chegou no e-mail.** A página diz que essa etapa é obrigatória para validar o cadastro e liberar o acesso. Sem ela, você não chega à parte dos animais.
