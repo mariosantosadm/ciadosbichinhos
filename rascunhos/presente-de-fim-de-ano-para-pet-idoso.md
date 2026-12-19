@@ -1,23 +1,23 @@
 <!--
 Rascunho do /preparar de 19/12/2026 para o post de seg 21/12/2026 (afiliado). NÃO publicado.
-Slug: presente-de-natal-para-pet-idoso. Título com "cão e gato" (a base aponta "presente para gato idoso" como lacuna).
+Slug: presente-de-fim-de-ano-para-pet-idoso (tema trocado de Natal para fim de ano em 19/12 pelo Mário: com o CEP dele, só a escada chegava antes do Natal). Título (64 caracteres) com "cão e gato" (a base aponta "presente para gato idoso" como lacuna).
 Aplicado: caixa do peitoral (A5) retirada — o curador descartou (títulos falam em artrite/reabilitação, notas baixas); a frase do peitoral fica, sem link. "quem entende" → "do veterinário".
 Revisor: sem correção obrigatória (saúde, afiliado, slugs, frontmatter, 59/157 caracteres ok).
 Decidido pelo Mário em 19/12: manter a caixa de areia (Critério 4 + [CAIXA A4]); em 04/01 e 18/01, linkar este post em vez de repetir. Escada: mantida com uma linha de critério (pode tirar a caixa A2 no /post, se o Mário preferir).
 Falta: links do SiteStripe + trechos dos anúncios (prompt do Chrome em estrategia/afiliados-natal-2026-12-21.md) até dom 20/12; resultado do teste do GA4; foto; textos do pin (social-media, após "aprovado"). Sem links até 20/12: affiliate: false (tirar aviso, marcadores e tag "afiliado").
 -->
 ---
-title: "Presente de Natal para cão e gato idoso: o que ajuda de verdade"
-description: "Presente de Natal para cão ou gato idoso: veja critérios que ajudam no dia a dia (conforto, faro, rotina, água e caixa de areia) e ideias que não se compram."
+title: "Presente de fim de ano para cão e gato idoso: o que ajuda mesmo"
+description: "Presente de fim de ano para cão ou gato idoso: critérios que ajudam no dia a dia (conforto, faro, rotina, água e caixa de areia) e ideias que não se compram."
 pubDate: 2026-12-21
 category: cuidados
 alsoIn: ["cachorro", "gato"]
 species: ambos
 pilar: cuidar
-tags: ["presente de natal pet", "cachorro idoso", "gato idoso", "natal", "conforto", "rotina", "afiliado"]
+tags: ["presente de fim de ano pet", "presente de natal pet", "cachorro idoso", "gato idoso", "fim de ano", "conforto", "rotina", "afiliado"]
 heroImage: ""
 heroImageAlt: ""
-pinTitle: "Presente de Natal para pet idoso"
+pinTitle: "Presente de fim de ano para pet idoso"
 pinSubtitle: "Cão e gato: o que ajuda de verdade no dia a dia"
 pinBoard: cuidados-e-higiene
 affiliate: true
@@ -28,6 +28,8 @@ affiliate: true
 ## Resposta rápida
 
 O presente que mais costuma ajudar um cão ou um gato idoso é aquele que deixa o dia a dia dele mais fácil: algo que **poupa esforço**, **ocupa a cabeça sem cansar o corpo** ou **facilita o acesso à água e à caixa de areia**. Antes de escolher, vale olhar a rotina dele e perguntar "onde ele tem mais dificuldade hoje?". E alguns dos presentes que mais fazem diferença nem se compram: tempo, um passeio curto no ritmo dele e uma rotina previsível.
+
+> **Prazo de entrega:** confira a data no anúncio antes de comprar. Ela muda conforme o seu CEP, e alguns produtos podem chegar só depois do Natal. Por isso pensamos nesta lista como presente de fim de ano, não só da noite de Natal.
 
 ## Por que o presente muda quando o pet envelhece
 
