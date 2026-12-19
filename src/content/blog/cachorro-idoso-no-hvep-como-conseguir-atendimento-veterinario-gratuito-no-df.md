@@ -21,7 +21,7 @@ affiliate: false
 
 O HVEP, o Serviço Veterinário Público do DF, atende cães e gatos de graça, de qualquer idade, raça ou porte. Cachorro idoso também entra. Dá para conseguir vaga de dois jeitos: agendando on-line pelo Agenda DF, com vagas liberadas todo dia à meia-noite, ou indo pessoalmente a Taguatinga, com senhas a partir das 7h30 até acabarem. Leve documento com foto, comprovante de residência e anotações sobre o que mudou no seu cão. Se for emergência, não espere vaga: procure uma clínica veterinária de emergência.
 
-Se você quer a visão geral de tudo o que o governo oferece, como castração, Cria e vacina antirrábica, veja [os serviços gratuitos para pets no DF](/blog/servicos-gratuitos-para-pets-no-df-o-que-o-gdf-oferece/). Aqui o foco é outro: o passo a passo para levar o cachorro idoso ao HVEP.
+Se você quer a visão geral de tudo o que o governo oferece, como castração, Cria e vacina antirrábica, veja [os serviços gratuitos para pets no DF](/blog/servicos-gratuitos-para-pets-no-df-o-que-o-gdf-oferece/). Aqui o foco é outro: o passo a passo para levar o cachorro idoso ao HVEP. Para os outros serviços, veja também [como agendar a castração gratuita](/blog/castracao-gratuita-no-df-como-agendar-pelo-agenda-df-passo-a-passo/) e [como cadastrar seu pet no Cria](/blog/cria-como-cadastrar-seu-cao-ou-gato-no-df-antes-do-reveillon/).
 
 ## O que mudou no HVEP em dezembro
 

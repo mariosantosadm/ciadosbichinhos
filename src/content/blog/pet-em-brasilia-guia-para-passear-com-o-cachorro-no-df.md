@@ -54,9 +54,9 @@ No transporte público coletivo do DF, pets de **até 12 kg** viajam de **coleir
 
 O GDF oferece alguns serviços gratuitos para cães e gatos, a maioria pela Secretaria Extraordinária de Proteção Animal (Sepan-DF):
 
-- **Castração gratuita**, com microchip e hemograma incluídos, mediante vaga;
-- **Atendimento veterinário no HVEP**, em Taguatinga, e no HVEP Móvel;
-- **Cria**, o cadastro oficial de cães e gatos do GDF;
+- **Castração gratuita**, com microchip e hemograma incluídos, mediante vaga ([como agendar pelo Agenda DF](/blog/castracao-gratuita-no-df-como-agendar-pelo-agenda-df-passo-a-passo/));
+- **Atendimento veterinário no HVEP**, em Taguatinga, e no HVEP Móvel ([passo a passo para o cachorro idoso](/blog/cachorro-idoso-no-hvep-como-conseguir-atendimento-veterinario-gratuito-no-df/));
+- **Cria**, o cadastro oficial de cães e gatos do GDF ([como cadastrar seu pet](/blog/cria-como-cadastrar-seu-cao-ou-gato-no-df-antes-do-reveillon/));
 - **Vacina antirrábica**, em campanhas da Secretaria de Saúde.
 
 Como conseguir vaga e o que levar está em [serviços gratuitos para pets no DF](/blog/servicos-gratuitos-para-pets-no-df-o-que-o-gdf-oferece/) (verificado em 24/11/2026).

@@ -40,7 +40,7 @@ Se for dar, segue esse roteiro:
 - Frequência: no máximo 1 a 2 vezes por semana, nunca todo dia.
 - Trate como petisco, não como refeição — a base da alimentação continua sendo a ração completa e balanceada pra idade e porte dele.
 
-Se o seu gato é castrado, veja [como escolher a ração para gato castrado](/blog/melhor-racao-para-gatos-castrados-comparativo/).
+Se o seu gato é castrado, veja [como escolher a ração para gato castrado](/blog/melhor-racao-para-gatos-castrados-comparativo/). E, nesta época de doces, confira [gato pode comer chocolate branco?](/blog/gato-pode-comer-chocolate-branco-entenda-o-risco/).
 
 ## Quando procurar o veterinário
 

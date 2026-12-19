@@ -21,7 +21,7 @@ affiliate: false
 
 A castração gratuita de cães e gatos no DF é agendada pelo Agenda DF, com conta gov.br ou Participa DF. Segundo a Sepan, as vagas abrem uma vez por mês, geralmente nas últimas quartas e quintas-feiras, para cirurgias no mês seguinte. As vagas são limitadas, então quem deixa a conta e os documentos prontos antes sai na frente. Quando conferimos, em 15/12/2026, não encontramos anúncio das vagas de janeiro.
 
-Se você quer a visão geral de tudo o que o GDF oferece para pets, como HVEP, Cria e vacina antirrábica, veja [os serviços gratuitos para pets no DF](/blog/servicos-gratuitos-para-pets-no-df-o-que-o-gdf-oferece/). Aqui o foco é só um: o passo a passo para conseguir a vaga de castração e não perdê-la.
+Se você quer a visão geral de tudo o que o GDF oferece para pets, como HVEP, Cria e vacina antirrábica, veja [os serviços gratuitos para pets no DF](/blog/servicos-gratuitos-para-pets-no-df-o-que-o-gdf-oferece/). Aqui o foco é só um: o passo a passo para conseguir a vaga de castração e não perdê-la. Depois da cirurgia, com o microchip aplicado, vale cadastrar o pet no Cria: veja [como cadastrar seu cão ou gato no Cria](/blog/cria-como-cadastrar-seu-cao-ou-gato-no-df-antes-do-reveillon/).
 
 ## Como funciona o programa
 

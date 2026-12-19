@@ -71,7 +71,7 @@ Como os sinais de hipoglicemia podem evoluir rápido, não é seguro esperar par
 - Cuidado com bolsas, mochilas e necessaires, lugares comuns para guardar chicletes e balas.
 - Descarte embalagens e restos em lixeiras com tampa, já que cães costumam fuçar o lixo.
 
-Já falamos sobre outro alimento que parece inofensivo mas é perigoso para os cães em [cachorro pode comer chocolate? Entenda o perigo](/blog/cachorro-pode-comer-chocolate-entenda-o-perigo/).
+Já falamos sobre outro alimento que parece inofensivo mas é perigoso para os cães em [cachorro pode comer chocolate? Entenda o perigo](/blog/cachorro-pode-comer-chocolate-entenda-o-perigo/). Se você também tem gato, veja [gato pode comer chocolate branco?](/blog/gato-pode-comer-chocolate-branco-entenda-o-risco/).
 
 ## Quando procurar o veterinário
 
