@@ -3,6 +3,7 @@ Rascunho do /preparar de 19/12/2026 para o post de seg 21/12/2026 (afiliado). N�
 Slug: presente-de-fim-de-ano-para-pet-idoso (tema trocado de Natal para fim de ano em 19/12 pelo Mário: com o CEP dele, só a escada chegava antes do Natal). Título (64 caracteres) com "cão e gato" (a base aponta "presente para gato idoso" como lacuna).
 Aplicado: caixa do peitoral (A5) retirada — o curador descartou (títulos falam em artrite/reabilitação, notas baixas); a frase do peitoral fica, sem link. "quem entende" → "do veterinário".
 Revisor: sem correção obrigatória (saúde, afiliado, slugs, frontmatter, 59/157 caracteres ok).
+Decidido pelo Mário em 19/12 (2): entrega não importa mais (tema fim de ano); 5 caixas: A2 escada Tubline, A1 tapete de farejar PET ARENA, A6 tapete de lamber Pet Games (labirinto), A3 fonte (link que ele já tem), A4 caixa Pet Games. A5 (peitoral) fora. Sem fotos da Amazon nas caixas (as caixas do blog são nome + botão).
 Decidido pelo Mário em 19/12: manter a caixa de areia (Critério 4 + [CAIXA A4]); em 04/01 e 18/01, linkar este post em vez de repetir. Escada: mantida com uma linha de critério (pode tirar a caixa A2 no /post, se o Mário preferir).
 Falta: links do SiteStripe + trechos dos anúncios (prompt do Chrome em estrategia/afiliados-natal-2026-12-21.md) até dom 20/12; resultado do teste do GA4; foto; textos do pin (social-media, após "aprovado"). Sem links até 20/12: affiliate: false (tirar aviso, marcadores e tag "afiliado").
 -->
@@ -57,9 +58,9 @@ Se for dar uma escadinha para o sofá ou a cama, olhe se o degrau é baixo, se a
 
 [CAIXA A2 – escada]
 
-## Critério 2: faro, para o cachorro
+## Critério 2: faro e lamber, para o cachorro
 
-Farejar costuma ser uma das atividades que o cão idoso continua gostando, e cansa mais a cabeça do que o corpo. Por isso um **tapete de farejar** pode ser um bom presente: você espalha os grãos da ração de sempre entre as tiras e ele procura no tempo dele.
+Farejar e lamber costumam ser atividades que o cão idoso continua gostando, e cansam mais a cabeça do que o corpo. Por isso dois tipos de brinquedo de comida podem ser bons presentes: o **tapete de farejar**, em que você espalha os grãos da ração de sempre entre as tiras e ele procura no tempo dele, e o **tapete de lamber**, em que você espalha uma camada fina da comida que ele já come (por exemplo, ração úmida ou ração amolecida em água) e ele lambe no ritmo dele.
 
 O que observar na escolha:
 
@@ -67,10 +68,13 @@ O que observar na escolha:
 - **Base que não escorrega** no piso.
 - **Tiras firmes e bem costuradas**, que não soltem pedaço com facilidade.
 - **Fácil de lavar**, porque resto de comida acumula.
+- **No tapete de lamber, o tamanho do produto** (há versões pequenas e grandes) e um material firme, sem pedaços que soltem.
 
-No uso, vale ficar por perto, principalmente nas primeiras vezes. Se ele começar a mastigar as tiras em vez de farejar, guarde o tapete e ofereça de novo outro dia, sempre com supervisão. Use parte da porção do dia, não comida a mais.
+No uso, vale ficar por perto, principalmente nas primeiras vezes. Se ele começar a mastigar as tiras ou o tapete em vez de farejar ou lamber, guarde o brinquedo e ofereça de novo outro dia, sempre com supervisão. Use parte da porção do dia, não comida a mais.
 
 [CAIXA A1 – tapete de farejar]
+
+[CAIXA A6 – tapete de lamber (labirinto)]
 
 ## Critério 3: água fácil para o gato
 

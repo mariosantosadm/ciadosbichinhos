@@ -66,3 +66,19 @@ Em cada um: (a) data de entrega no seu endereço; (b) "Enviado por / Vendido por
 - Como as entregas são depois de 25/12, uma linha no topo ou perto das caixas avisando que **"o prazo de entrega varia; confira a data na página antes de comprar"** resolve, sem citar data.
 - Toda característica na nota da caixa sai do trecho do anúncio que o Mário colar. Nada de "mais vendido", "o melhor" ou preço.
 - Regra de quantidade mantida: pelo menos 3 das 4 caixas com link; sem links até dom 20/12, `affiliate: false`.
+
+
+## Decisão de 19/12/2026 (Mário): entrega não importa, tema fim de ano
+
+Ranking conferido nas capturas do Mário (Mais vendidos, 19/12): fonte para gato em 3º/4º (amarela, reservatório transparente); tapete de lamber Pet Games Labirinto em 1º de brinquedos para cães; tapete de farejar, escada e caixa de areia **sem sinal de venda** (não aparecem nas listas capturadas). O post não afirma "mais vendido" em nenhuma caixa.
+
+Lista final (5 caixas):
+| Caixa | Produto | Link a abrir | O que o Mário manda |
+|---|---|---|---|
+| A2 | Escada Tubline | https://www.amazon.com.br/dp/B07MVNRVC6 | link curto + carga máxima (kg), altura e degraus, antiderrapante |
+| A1 | Tapete de farejar PET ARENA | https://www.amazon.com.br/dp/B08D6Q93C4 | link curto + medidas (cm), lavável, base antiderrapante |
+| A6 | Tapete de lamber Pet Games Labirinto (1º em brinquedos para cães) | achar em Mais vendidos > Cachorros > Brinquedos | link curto + título exato, tamanho (cm), material, lavável |
+| A3 | Fonte de água (amarela, reservatório transparente) | link que o Mário já tem: link.amazon/B0b2fuap3 | nada novo (confirmar que continua à venda) |
+| A4 | Caixa de areia Pet Games Caixona | https://www.amazon.com.br/dp/B0BKLTZQHM | link curto + altura da entrada em cm; sem altura, a caixa sai |
+
+Fotos: as caixas do blog são nome do produto + botão (sem imagem); não copiar fotos da Amazon.
