@@ -3,7 +3,7 @@ Rascunho do /preparar de 19/12/2026 para o post de seg 21/12/2026 (afiliado). N�
 Slug: presente-de-natal-para-pet-idoso. Título com "cão e gato" (a base aponta "presente para gato idoso" como lacuna).
 Aplicado: caixa do peitoral (A5) retirada — o curador descartou (títulos falam em artrite/reabilitação, notas baixas); a frase do peitoral fica, sem link. "quem entende" → "do veterinário".
 Revisor: sem correção obrigatória (saúde, afiliado, slugs, frontmatter, 59/157 caracteres ok).
-Para decisão do Mário: (1) caixa de areia (Critério 4 + [CAIXA A4]) concorre com o comparativo de 18/01 e a casa adaptada do gato de 04/01 — revisor recomenda cortar a caixa e encurtar o critério; curador mantinha. (2) escada [CAIXA A2]: tirar, ou manter com uma linha de critério (degrau baixo, antiderrapante, estável).
+Decidido pelo Mário em 19/12: manter a caixa de areia (Critério 4 + [CAIXA A4]); em 04/01 e 18/01, linkar este post em vez de repetir. Escada: mantida com uma linha de critério (pode tirar a caixa A2 no /post, se o Mário preferir).
 Falta: links do SiteStripe + trechos dos anúncios (prompt do Chrome em estrategia/afiliados-natal-2026-12-21.md) até dom 20/12; resultado do teste do GA4; foto; textos do pin (social-media, após "aprovado"). Sem links até 20/12: affiliate: false (tirar aviso, marcadores e tag "afiliado").
 -->
 ---
@@ -50,6 +50,8 @@ Essas anotações também servem para a conversa com o veterinário, se alguma c
 ## Critério 1: conforto sem esforço
 
 Para muitos pets idosos, o maior presente é não precisar pular nem escorregar. Cama e acesso ao sofá já têm guias próprios aqui no blog: para a cama, veja o [guia de cama ortopédica para cachorro idoso](/blog/cama-ortopedica-para-cachorro-idoso-guia-de-escolha/); para rampa, escadinha e piso, veja [casa adaptada para cachorro idoso](/blog/casa-adaptada-para-cachorro-idoso-piso-escada-sofa-e-cama/); e, para o que vale ou não comprar em data de promoção, o post da [Black Friday pet](/blog/black-friday-pet-o-que-vale-a-pena-comprar-e-o-que-nao/).
+
+Se for dar uma escadinha para o sofá ou a cama, olhe se o degrau é baixo, se a superfície é antiderrapante, se ela fica firme no lugar e se a carga máxima informada é maior que o peso do seu pet.
 
 [CAIXA A2 – escada]
 
