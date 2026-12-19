@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-19T10:37:29.864Z",
+  "gerado_em": "2026-12-19T15:28:57.197Z",
   "indexacao": {
     "status": "ok",
     "dados": {
@@ -268,7 +268,7 @@
           "indexada": true,
           "veredito": "PASS",
           "situacao": "Enviada e indexada",
-          "ultimo_rastreamento": "2026-12-06T12:31:01Z"
+          "ultimo_rastreamento": "2026-12-19T10:42:56Z"
         },
         {
           "url": "https://ciadosbichinhos.com.br/blog/gato-se-escondendo-quando-e-normal-e-quando-preocupa/",
@@ -352,7 +352,7 @@
           "indexada": true,
           "veredito": "PASS",
           "situacao": "Enviada e indexada",
-          "ultimo_rastreamento": "2026-12-15T11:03:40Z"
+          "ultimo_rastreamento": "2026-12-19T11:57:56Z"
         },
         {
           "url": "https://ciadosbichinhos.com.br/blog/pode-levar-cachorro-no-eixao-do-lazer-o-que-diz-a-regra/",
@@ -373,7 +373,7 @@
           "indexada": true,
           "veredito": "PASS",
           "situacao": "Enviada e indexada",
-          "ultimo_rastreamento": "2026-12-10T23:10:26Z"
+          "ultimo_rastreamento": "2026-12-19T13:12:56Z"
         },
         {
           "url": "https://ciadosbichinhos.com.br/blog/por-que-gatos-amassam-antes-de-deitar/",
