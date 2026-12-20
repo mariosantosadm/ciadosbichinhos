@@ -5,7 +5,7 @@ Aplicado: caixa do peitoral (A5) retirada — o curador descartou (títulos fala
 Revisor: sem correção obrigatória (saúde, afiliado, slugs, frontmatter, 59/157 caracteres ok).
 Decidido pelo Mário em 19/12 (2): entrega não importa mais (tema fim de ano); 5 caixas: A2 escada Tubline, A1 tapete de farejar PET ARENA, A6 tapete de lamber Pet Games (labirinto), A3 fonte (link que ele já tem), A4 caixa Pet Games. A5 (peitoral) fora. Sem fotos da Amazon nas caixas (as caixas do blog são nome + botão).
 Decidido pelo Mário em 19/12: manter a caixa de areia (Critério 4 + [CAIXA A4]); em 04/01 e 18/01, linkar este post em vez de repetir. Escada: mantida com uma linha de critério (pode tirar a caixa A2 no /post, se o Mário preferir).
-Falta: links do SiteStripe + trechos dos anúncios (prompt do Chrome em estrategia/afiliados-natal-2026-12-21.md) até dom 20/12; resultado do teste do GA4; foto; textos do pin (social-media, após "aprovado"). Sem links até 20/12: affiliate: false (tirar aviso, marcadores e tag "afiliado").
+Links recebidos em 20/12 (5 caixas montadas, sem imagem, sem preço; tag ciadosbichinh-20 não conferida aqui). Pendente: foto do topo; altura da entrada da caixa de areia e carga máxima da escada (o texto só manda conferir no anúncio); textos do pin (social-media, após "aprovado"). Antes — que faltava: links do SiteStripe + trechos dos anúncios (prompt do Chrome em estrategia/afiliados-natal-2026-12-21.md) até dom 20/12; resultado do teste do GA4; foto; textos do pin (social-media, após "aprovado"). Sem links até 20/12: affiliate: false (tirar aviso, marcadores e tag "afiliado").
 -->
 ---
 title: "Presente de fim de ano para cão e gato idoso: o que ajuda mesmo"
@@ -56,7 +56,16 @@ Para muitos pets idosos, o maior presente é não precisar pular nem escorregar.
 
 Se for dar uma escadinha para o sofá ou a cama, olhe se o degrau é baixo, se a superfície é antiderrapante, se ela fica firme no lugar e se a carga máxima informada é maior que o peso do seu pet.
 
-[CAIXA A2 – escada]
+<aside class="affiliate-box" aria-label="Recomendação de produto patrocinada">
+<span class="badge badge-publicidade affiliate-box__badge">Publicidade</span>
+<div class="affiliate-box__content">
+<div class="affiliate-box__info">
+<p class="affiliate-box__product">Escada Rampa One para Cães, Tubline</p>
+<a class="btn btn-accent affiliate-box__cta" href="https://link.amazon/B06tVcBdk" target="_blank" rel="sponsored nofollow noopener" data-affiliate="true" data-product="fim-de-ano-escada-sofa" data-post="presente-de-fim-de-ano-para-pet-idoso">Ver na Amazon</a>
+</div>
+</div>
+<p class="affiliate-box__disclosure">Este é um link de afiliado: se você comprar por ele, o Cia dos Bichinhos pode ganhar uma comissão, sem custo extra pra você. Saiba mais na nossa <a href="/disclosure/">página de disclosure</a>.</p>
+</aside>
 
 ## Critério 2: faro e lamber, para o cachorro
 
@@ -72,9 +81,27 @@ O que observar na escolha:
 
 No uso, vale ficar por perto, principalmente nas primeiras vezes. Se ele começar a mastigar as tiras ou o tapete em vez de farejar ou lamber, guarde o brinquedo e ofereça de novo outro dia, sempre com supervisão. Use parte da porção do dia, não comida a mais.
 
-[CAIXA A1 – tapete de farejar]
+<aside class="affiliate-box" aria-label="Recomendação de produto patrocinada">
+<span class="badge badge-publicidade affiliate-box__badge">Publicidade</span>
+<div class="affiliate-box__content">
+<div class="affiliate-box__info">
+<p class="affiliate-box__product">Tapete de Snuffle para cães, PET ARENA</p>
+<a class="btn btn-accent affiliate-box__cta" href="https://link.amazon/B004afO74" target="_blank" rel="sponsored nofollow noopener" data-affiliate="true" data-product="fim-de-ano-tapete-farejar" data-post="presente-de-fim-de-ano-para-pet-idoso">Ver na Amazon</a>
+</div>
+</div>
+<p class="affiliate-box__disclosure">Este é um link de afiliado: se você comprar por ele, o Cia dos Bichinhos pode ganhar uma comissão, sem custo extra pra você. Saiba mais na nossa <a href="/disclosure/">página de disclosure</a>.</p>
+</aside>
 
-[CAIXA A6 – tapete de lamber (labirinto)]
+<aside class="affiliate-box" aria-label="Recomendação de produto patrocinada">
+<span class="badge badge-publicidade affiliate-box__badge">Publicidade</span>
+<div class="affiliate-box__content">
+<div class="affiliate-box__info">
+<p class="affiliate-box__product">Pet Games Labirinto Verde-Água P – Tapete para lamber e comedouro para cães</p>
+<a class="btn btn-accent affiliate-box__cta" href="https://link.amazon/B05ioOT1G" target="_blank" rel="sponsored nofollow noopener" data-affiliate="true" data-product="fim-de-ano-tapete-lamber" data-post="presente-de-fim-de-ano-para-pet-idoso">Ver na Amazon</a>
+</div>
+</div>
+<p class="affiliate-box__disclosure">Este é um link de afiliado: se você comprar por ele, o Cia dos Bichinhos pode ganhar uma comissão, sem custo extra pra você. Saiba mais na nossa <a href="/disclosure/">página de disclosure</a>.</p>
+</aside>
 
 ## Critério 3: água fácil para o gato
 
@@ -89,7 +116,16 @@ O que observar na escolha:
 
 Faça a troca aos poucos e mantenha o pote de sempre por perto nos primeiros dias. Explicamos os cuidados com mais detalhe em [bebedouro automático: vale a pena?](/blog/bebedouro-automatico-para-gatos-e-caes-vale-a-pena/).
 
-[CAIXA A3 – fonte de água]
+<aside class="affiliate-box" aria-label="Recomendação de produto patrocinada">
+<span class="badge badge-publicidade affiliate-box__badge">Publicidade</span>
+<div class="affiliate-box__content">
+<div class="affiliate-box__info">
+<p class="affiliate-box__product">Fonte Bebedouro Automática para Gatos e Cães, com reservatório transparente</p>
+<a class="btn btn-accent affiliate-box__cta" href="https://link.amazon/B0j8sk33Y" target="_blank" rel="sponsored nofollow noopener" data-affiliate="true" data-product="fim-de-ano-fonte-agua" data-post="presente-de-fim-de-ano-para-pet-idoso">Ver na Amazon</a>
+</div>
+</div>
+<p class="affiliate-box__disclosure">Este é um link de afiliado: se você comprar por ele, o Cia dos Bichinhos pode ganhar uma comissão, sem custo extra pra você. Saiba mais na nossa <a href="/disclosure/">página de disclosure</a>.</p>
+</aside>
 
 ## Critério 4: caixa de areia fácil de entrar
 
@@ -103,7 +139,16 @@ O que observar:
 
 Na hora da troca, coloque a caixa nova onde ele já está acostumado a ir, use a mesma areia de sempre e, se der, deixe a antiga por um tempo também. Mudar tudo de uma vez pode fazer alguns gatos estranharem a caixa. Se você está pensando em ter mais de uma, veja [quantas caixas de areia um gato precisa](/blog/quantas-caixas-de-areia-um-gato-precisa/). E, se ele já vinha fazendo xixi ou cocô fora dela, vale ler [gato não usa a caixa de areia: possíveis motivos](/blog/gato-nao-usa-a-caixa-de-areia-possiveis-motivos/) antes de achar que é só a borda.
 
-[CAIXA A4 – caixa de areia baixa]
+<aside class="affiliate-box" aria-label="Recomendação de produto patrocinada">
+<span class="badge badge-publicidade affiliate-box__badge">Publicidade</span>
+<div class="affiliate-box__content">
+<div class="affiliate-box__info">
+<p class="affiliate-box__product">Pet Games Caixona de Areia – Bandeja Higiênica para Gatos</p>
+<a class="btn btn-accent affiliate-box__cta" href="https://link.amazon/B0ge5v4Ei" target="_blank" rel="sponsored nofollow noopener" data-affiliate="true" data-product="fim-de-ano-caixa-areia" data-post="presente-de-fim-de-ano-para-pet-idoso">Ver na Amazon</a>
+</div>
+</div>
+<p class="affiliate-box__disclosure">Este é um link de afiliado: se você comprar por ele, o Cia dos Bichinhos pode ganhar uma comissão, sem custo extra pra você. Saiba mais na nossa <a href="/disclosure/">página de disclosure</a>.</p>
+</aside>
 
 ## Critério 5: o gato idoso e o seu cantinho
 
