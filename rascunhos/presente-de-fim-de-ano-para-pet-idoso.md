@@ -5,7 +5,7 @@ Aplicado: caixa do peitoral (A5) retirada — o curador descartou (títulos fala
 Revisor: sem correção obrigatória (saúde, afiliado, slugs, frontmatter, 59/157 caracteres ok).
 Decidido pelo Mário em 19/12 (2): entrega não importa mais (tema fim de ano); 5 caixas: A2 escada Tubline, A1 tapete de farejar PET ARENA, A6 tapete de lamber Pet Games (labirinto), A3 fonte (link que ele já tem), A4 caixa Pet Games. A5 (peitoral) fora. Sem fotos da Amazon nas caixas (as caixas do blog são nome + botão).
 Decidido pelo Mário em 19/12: manter a caixa de areia (Critério 4 + [CAIXA A4]); em 04/01 e 18/01, linkar este post em vez de repetir. Escada: mantida com uma linha de critério (pode tirar a caixa A2 no /post, se o Mário preferir).
-Links recebidos em 20/12 (5 caixas montadas, sem imagem, sem preço; tag ciadosbichinh-20 não conferida aqui). Foto do topo escolhida em 20/12 (Pexels 5467948, vertical 2:3, sem pessoas nem pets; posição 50% 72% para o recorte 16:9; conferir no preview do /post). Pendente: altura da entrada da caixa de areia e carga máxima da escada (o texto só manda conferir no anúncio); textos do pin (social-media, após "aprovado"). Antes — que faltava: links do SiteStripe + trechos dos anúncios (prompt do Chrome em estrategia/afiliados-natal-2026-12-21.md) até dom 20/12; resultado do teste do GA4; foto; textos do pin (social-media, após "aprovado"). Sem links até 20/12: affiliate: false (tirar aviso, marcadores e tag "afiliado").
+Links recebidos em 20/12 (5 caixas montadas, sem imagem, sem preço; tag ciadosbichinh-20 não conferida aqui). Foto do topo trocada em 20/12 para Pexels 5942620 (horizontal 3:2, cão cheirando presente, sem pessoas; combina com o critério de faro; conferir enquadramento no preview do /post). Reserva: Pexels 5467948 (caixas de presente, vertical, sem pet). Pendente: altura da entrada da caixa de areia e carga máxima da escada (o texto só manda conferir no anúncio); textos do pin (social-media, após "aprovado"). Antes — que faltava: links do SiteStripe + trechos dos anúncios (prompt do Chrome em estrategia/afiliados-natal-2026-12-21.md) até dom 20/12; resultado do teste do GA4; foto; textos do pin (social-media, após "aprovado"). Sem links até 20/12: affiliate: false (tirar aviso, marcadores e tag "afiliado").
 -->
 ---
 title: "Presente de fim de ano para cão e gato idoso: o que ajuda mesmo"
@@ -16,9 +16,9 @@ alsoIn: ["cachorro", "gato"]
 species: ambos
 pilar: cuidar
 tags: ["presente de fim de ano pet", "presente de natal pet", "cachorro idoso", "gato idoso", "fim de ano", "conforto", "rotina", "afiliado"]
-heroImage: "https://images.pexels.com/photos/5467948/pexels-photo-5467948.jpeg"
-heroImageAlt: "Três caixas de presente empilhadas, com papel listrado e laços, sobre uma mesa branca, com uma árvore de Natal iluminada desfocada ao fundo"
-heroImagePosition: "50% 72%"
+heroImage: "https://images.pexels.com/photos/5942620/pexels-photo-5942620.jpeg"
+heroImageAlt: "Cão pequeno de pelagem branca e mancha preta no rosto, com coleira cinza, cheirando uma caixa de presente de papel vermelho com folhas verdes, amarrada com barbante e um sininho vermelho, sobre uma mesa branca"
+heroImagePosition: "50% 25%"
 pinTitle: "Presente de fim de ano para pet idoso"
 pinSubtitle: "Cão e gato: o que ajuda de verdade no dia a dia"
 pinBoard: cuidados-e-higiene
