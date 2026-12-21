@@ -16,6 +16,7 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const BLOG_DIR = path.join(ROOT, 'src/content/blog');
 const OUT_DIR = path.join(ROOT, 'public/pins');
+const REFORCO_DIR = path.join(ROOT, 'pins-reforco');
 const CACHE_DIR = path.join(ROOT, 'node_modules/.cache/pins');
 const LOGO_PATH = path.join(ROOT, 'public/logo-icone-branco.svg');
 
@@ -361,6 +362,54 @@ function layoutFor(slug) {
   return hash[0] % 2 === 0 ? 'A' : 'B';
 }
 
+/** Monta e grava um pin (PNG 1000x1500). Usado pelo pin principal de cada post e pelos pins de reforço. */
+async function renderPin({ slugOut, layout, category, affiliate, title, subtitle, imageUrl, position, credit, fonts, logoDataUri }) {
+  const fontSize = fitTitleFontSize(title, WIDTH - CONTENT_PADDING_X * 2);
+
+  let topPanelHeightB;
+  let photoBoxHeight;
+  if (layout === 'A') {
+    photoBoxHeight = PHOTO_HEIGHT_A;
+  } else {
+    topPanelHeightB = computeTopPanelHeightB(title, subtitle, fontSize);
+    photoBoxHeight = Math.max(300, HEIGHT - topPanelHeightB - FOOTER_HEIGHT_B);
+  }
+
+  let photoDataUri;
+  try {
+    let croppedBuffer;
+    if (PLACEHOLDER) {
+      croppedBuffer = await placeholderBuffer(WIDTH, photoBoxHeight);
+    } else {
+      const rawImage = await downloadImage(imageUrl);
+      croppedBuffer = await cropToBox(rawImage, WIDTH, photoBoxHeight, position || 'center');
+    }
+    photoDataUri = `data:image/png;base64,${croppedBuffer.toString('base64')}`;
+  } catch (err) {
+    console.warn(`[pins] ${slugOut}: falha ao obter/processar a imagem (${err.message}), pulando.`);
+    return false;
+  }
+
+  const tree = buildTree({
+    layout,
+    category,
+    affiliate: !!affiliate,
+    pinTitle: title,
+    pinSubtitle: subtitle,
+    photoDataUri,
+    topPanelHeightB,
+    logoDataUri,
+    fontSize,
+    credit,
+  });
+
+  const svg = await satori(tree, { width: WIDTH, height: HEIGHT, fonts });
+  const png = await sharp(Buffer.from(svg)).png().toBuffer();
+  await mkdir(OUT_DIR, { recursive: true });
+  await writeFile(path.join(OUT_DIR, `${slugOut}.png`), png);
+  return true;
+}
+
 async function processPost(file, { fonts, logoDataUri }) {
   const slug = path.basename(file, '.md');
   const raw = await readFile(path.join(BLOG_DIR, file), 'utf8');
@@ -375,53 +424,70 @@ async function processPost(file, { fonts, logoDataUri }) {
     return false;
   }
 
-  const layout = layoutFor(slug);
-  const { title: pinTitle, subtitle: pinSubtitle } = deriveTitleSubtitle(data.title, data.pinTitle, data.pinSubtitle);
-  const position = data.heroImagePosition || 'center';
-  const fontSize = fitTitleFontSize(pinTitle, WIDTH - CONTENT_PADDING_X * 2);
-
-  let topPanelHeightB;
-  let photoBoxHeight;
-  if (layout === 'A') {
-    photoBoxHeight = PHOTO_HEIGHT_A;
-  } else {
-    topPanelHeightB = computeTopPanelHeightB(pinTitle, pinSubtitle, fontSize);
-    photoBoxHeight = Math.max(300, HEIGHT - topPanelHeightB - FOOTER_HEIGHT_B);
-  }
-
-  let photoDataUri;
-  try {
-    let croppedBuffer;
-    if (PLACEHOLDER) {
-      croppedBuffer = await placeholderBuffer(WIDTH, photoBoxHeight);
-    } else {
-      const rawImage = await downloadImage(data.heroImage);
-      croppedBuffer = await cropToBox(rawImage, WIDTH, photoBoxHeight, position);
-    }
-    photoDataUri = `data:image/png;base64,${croppedBuffer.toString('base64')}`;
-  } catch (err) {
-    console.warn(`[pins] ${slug}: falha ao obter/processar heroImage (${err.message}), pulando.`);
-    return false;
-  }
-
-  const tree = buildTree({
-    layout,
+  const { title, subtitle } = deriveTitleSubtitle(data.title, data.pinTitle, data.pinSubtitle);
+  return renderPin({
+    slugOut: slug,
+    layout: layoutFor(slug),
     category: data.category,
-    affiliate: !!data.affiliate,
-    pinTitle,
-    pinSubtitle,
-    photoDataUri,
-    topPanelHeightB,
-    logoDataUri,
-    fontSize,
+    affiliate: data.affiliate,
+    title,
+    subtitle,
+    imageUrl: data.heroImage,
+    position: data.heroImagePosition,
     credit: data.heroImageCredit,
+    fonts,
+    logoDataUri,
   });
+}
 
-  const svg = await satori(tree, { width: WIDTH, height: HEIGHT, fonts });
-  const png = await sharp(Buffer.from(svg)).png().toBuffer();
-  await mkdir(OUT_DIR, { recursive: true });
-  await writeFile(path.join(OUT_DIR, `${slug}.png`), png);
-  return true;
+/** Pins de reforço: pins-reforco/<slug-do-post>.json, lista de { id, title, subtitle, image, position?, layout? }.
+ *  Gera public/pins/<slug>-<id>.png com arte e texto novos. NÃO entram no feed RSS (o feed só usa o pin principal):
+ *  são para o Mário publicar à mão em outros dias, sem duplicar o pin do feed. */
+async function processReforcos({ fonts, logoDataUri }) {
+  if (!existsSync(REFORCO_DIR)) return { generated: 0, skipped: 0 };
+  let generated = 0;
+  let skipped = 0;
+  const files = (await readdir(REFORCO_DIR)).filter((f) => f.endsWith('.json'));
+  for (const file of files) {
+    const slug = path.basename(file, '.json');
+    try {
+      const postFile = path.join(BLOG_DIR, `${slug}.md`);
+      if (!existsSync(postFile)) {
+        console.warn(`[pins] reforço ${slug}: post não existe, pulando.`);
+        skipped++;
+        continue;
+      }
+      const post = parseFrontmatter(await readFile(postFile, 'utf8')) || {};
+      const items = JSON.parse(await readFile(path.join(REFORCO_DIR, file), 'utf8'));
+      const mainLayout = layoutFor(slug);
+      for (const item of items) {
+        if (!item.id || !item.title || !item.image) {
+          console.warn(`[pins] reforço ${slug}: item sem id, title ou image, pulando.`);
+          skipped++;
+          continue;
+        }
+        const ok = await renderPin({
+          slugOut: `${slug}-${item.id}`,
+          layout: item.layout || (mainLayout === 'A' ? 'B' : 'A'),
+          category: post.category,
+          affiliate: post.affiliate,
+          title: item.title,
+          subtitle: item.subtitle ?? '',
+          imageUrl: item.image,
+          position: item.position,
+          credit: item.credit,
+          fonts,
+          logoDataUri,
+        });
+        if (ok) generated++;
+        else skipped++;
+      }
+    } catch (err) {
+      console.warn(`[pins] reforço ${file}: erro inesperado (${err.message}), pulando.`);
+      skipped++;
+    }
+  }
+  return { generated, skipped };
 }
 
 // ---------- main ----------
@@ -451,6 +517,11 @@ async function main() {
   }
 
   console.log(`[pins] Concluído: ${generated} gerado(s), ${skipped} pulado(s) de ${files.length} post(s).`);
+
+  const reforcos = await processReforcos({ fonts, logoDataUri });
+  if (reforcos.generated || reforcos.skipped) {
+    console.log(`[pins] Reforços: ${reforcos.generated} gerado(s), ${reforcos.skipped} pulado(s).`);
+  }
 }
 
 main()
