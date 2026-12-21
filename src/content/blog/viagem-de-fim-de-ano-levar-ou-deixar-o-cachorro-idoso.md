@@ -92,6 +92,8 @@ Mesmo que a pessoa conheça bem o seu cachorro, deixe anotado:
 
 Alguns cães sentem bastante a ausência da família. Se o seu já costuma ficar muito aflito quando fica sozinho, vale ler sobre [ansiedade de separação em cães: como identificar e ajudar](/blog/ansiedade-de-separacao-em-caes-como-identificar-e-ajudar/) e conversar com o veterinário antes da viagem.
 
+Para deixar um presente que ocupe a cabeça dele sem cansar o corpo, veja [presentes de fim de ano para cão e gato idoso](/blog/presente-de-fim-de-ano-para-pet-idoso/).
+
 ## E os fogos da virada?
 
 A virada costuma vir com fogos, e muitos cães se assustam. Indo junto ou ficando em casa, garanta que ele tenha um canto abrigado, que portas e portões estejam fechados e que alguém de confiança esteja com ele nesse horário. Se ele costuma ficar muito assustado, converse com o veterinário com antecedência.

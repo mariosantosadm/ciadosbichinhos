@@ -62,6 +62,8 @@ Pular no sofá ou na cama do tutor e depois pular de volta pode ser um impacto q
 
 Para escolher a cama em si (tipo de espuma, firmeza, tamanho e bordas), veja nosso [guia de cama ortopédica para cachorro idoso](/blog/cama-ortopedica-para-cachorro-idoso-guia-de-escolha/).
 
+Se quiser dar uma escada ou rampa de presente, veja os cuidados na escolha em [presentes de fim de ano para cão e gato idoso](/blog/presente-de-fim-de-ano-para-pet-idoso/).
+
 ## Água, comida e caminhos
 
 Os pequenos trajetos do dia a dia também podem ficar mais fáceis:

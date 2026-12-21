@@ -87,6 +87,8 @@ Cão idoso que fica mais lento ou mais duro para andar no passeio, mesmo em dias
 
 Para os cuidados com água e calor no dia a dia, veja também [como manter seu pet hidratado no calor extremo](/blog/como-manter-seu-pet-hidratado-no-calor-extremo/).
 
+Em dias muito quentes, brincadeiras de faro dentro de casa são uma opção: veja ideias em [presentes de fim de ano para cão e gato idoso](/blog/presente-de-fim-de-ano-para-pet-idoso/).
+
 ## Quando procurar o veterinário
 
 Se o seu cachorro idoso passou a se cansar muito rápido nos passeios, demora para se recuperar, manca ou parece ter dor ao andar, vale conversar com o veterinário. Ele pode avaliar o que está acontecendo e orientar quanto e como seu cão pode se exercitar com segurança. Nunca é bom presumir que é "só a idade".

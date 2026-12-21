@@ -115,6 +115,8 @@ A casa esvaziar de uma vez, ou a família sair para festas e deixar o cachorro s
 
 Fogos de artifício merecem um cuidado à parte, e vamos falar deles num post próprio mais perto da virada.
 
+Depois da festa, um presente pensado para a rotina dele também ajuda: veja [presentes de fim de ano para cão e gato idoso](/blog/presente-de-fim-de-ano-para-pet-idoso/).
+
 ## Quando procurar o veterinário
 
 Nos dias de festa, fique de olho no apetite e na água, no xixi e no cocô, no sono e no jeito de andar. Algum cansaço depois de um dia agitado pode ser esperado. Mas procure o veterinário se o cachorro:

@@ -104,6 +104,8 @@ Em ambos os casos, o que mais pesa é a **limpeza e a adaptação do seu pet**, 
 
 Em dias quentes, veja também nossas dicas de [hidratação dos pets no calor](/blog/como-manter-seu-pet-hidratado-no-calor-extremo/).
 
+Para gatos idosos, uma fonte de água também pode ser um presente: veja [presentes de fim de ano para cão e gato idoso](/blog/presente-de-fim-de-ano-para-pet-idoso/).
+
 ## Quando procurar o veterinário
 
 O bebedouro não resolve problemas de saúde. Procure atendimento se você notar:
