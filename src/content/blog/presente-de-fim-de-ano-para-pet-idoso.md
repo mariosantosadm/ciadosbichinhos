@@ -1,12 +1,3 @@
-<!--
-Rascunho do /preparar de 19/12/2026 para o post de seg 21/12/2026 (afiliado). NÃO publicado.
-Slug: presente-de-fim-de-ano-para-pet-idoso (tema trocado de Natal para fim de ano em 19/12 pelo Mário: com o CEP dele, só a escada chegava antes do Natal). Título (64 caracteres) com "cão e gato" (a base aponta "presente para gato idoso" como lacuna).
-Aplicado: caixa do peitoral (A5) retirada — o curador descartou (títulos falam em artrite/reabilitação, notas baixas); a frase do peitoral fica, sem link. "quem entende" → "do veterinário".
-Revisão final de 20/12 aplicada (linhas "confira no anúncio" sem repetição, "podem se beneficiar", sem "versões pequenas e grandes", escada ou rampa, altura da caixa não conferida). Antes — Revisor: sem correção obrigatória (saúde, afiliado, slugs, frontmatter, 59/157 caracteres ok).
-Decidido pelo Mário em 19/12 (2): entrega não importa mais (tema fim de ano); 5 caixas: A2 escada Tubline, A1 tapete de farejar PET ARENA, A6 tapete de lamber Pet Games (labirinto), A3 fonte (link que ele já tem), A4 caixa Pet Games. A5 (peitoral) fora. Sem fotos da Amazon nas caixas (as caixas do blog são nome + botão).
-Decidido pelo Mário em 19/12: manter a caixa de areia (Critério 4 + [CAIXA A4]); em 04/01 e 18/01, linkar este post em vez de repetir. Escada: mantida com uma linha de critério (pode tirar a caixa A2 no /post, se o Mário preferir).
-Mário (20/12): não há medidas dos produtos; o post só manda conferir no anúncio (linha antes de cada caixa). Tag dos 5 links: conferência é dele (Amazon bloqueada aqui). Links recebidos em 20/12 (5 caixas montadas, sem imagem, sem preço; tag ciadosbichinh-20 não conferida aqui). Foto do topo escolhida em 20/12: Pexels 6342019 (horizontal 3:2, cão caramelo ao lado de dois presentes, sem pessoas; conferir enquadramento no preview do /post). Reservas: Pexels 6342018 (mesmo cão com um presente dourado e manta), 5942620 (cão cheirando presente) e 5467948 (caixas de presente, vertical, sem pet). Descartada: 29822823 (mulher em foco). Pendente: altura da entrada da caixa de areia e carga máxima da escada (o texto só manda conferir no anúncio); textos do pin (social-media, após "aprovado"). Antes — que faltava: links do SiteStripe + trechos dos anúncios (prompt do Chrome em estrategia/afiliados-natal-2026-12-21.md) até dom 20/12; resultado do teste do GA4; foto; textos do pin (social-media, após "aprovado"). Sem links até 20/12: affiliate: false (tirar aviso, marcadores e tag "afiliado").
--->
 ---
 title: "Presente de fim de ano para cão e gato idoso: o que ajuda mesmo"
 description: "Presente de fim de ano para cão ou gato idoso: critérios que ajudam no dia a dia (conforto, faro, rotina, água e caixa de areia) e ideias que não se compram."
@@ -22,6 +13,8 @@ heroImagePosition: "60% 40%"
 pinTitle: "Presente de fim de ano para pet idoso"
 pinSubtitle: "Cão e gato: o que ajuda de verdade no dia a dia"
 pinBoard: cuidados-e-higiene
+pinterestTitle: "Presente de fim de ano para cão e gato idoso: o que ajuda no dia a dia"
+pinterestDescription: "Ideias de presente de fim de ano para cachorro idoso e gato idoso, pensadas para a rotina: conforto, faro, água fácil de alcançar e caixa de areia de entrada baixa. Tem também presentes que não se compram, como tempo e passeio no ritmo dele. Publicidade: este post tem links de afiliados."
 affiliate: true
 ---
 
