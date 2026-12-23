@@ -25,7 +25,7 @@ affiliate: true
 
 ## Resposta rápida
 
-Não existe uma única cama ortopédica certa para todo cachorro idoso. A escolha depende do tamanho do seu cão, de como ele deita e de a casa ter ou não escapes de xixi. Comparamos três camas à venda na Amazon, cada uma com um jeito diferente de resolver o conforto: um colchão plano e grosso, uma cama com laterais de apoio para a cabeça e uma cama com capa lavável, camada interna impermeável e apoio em L para cabeça e pescoço. Usamos só o que cada anúncio informa, copiado em 23/12/2026, e não testamos os produtos. Para entender cada critério em detalhe, veja o [guia de escolha da cama ortopédica](/blog/cama-ortopedica-para-cachorro-idoso-guia-de-escolha/).
+Não existe uma única cama ortopédica certa para todo cachorro idoso. A escolha depende do tamanho do seu cão, de como ele deita e de a casa ter ou não escapes de xixi. Comparamos três camas à venda na Amazon, cada uma com um jeito diferente de resolver o conforto: um colchão plano e sem borda, uma cama com laterais de apoio para a cabeça e uma cama com capa lavável, camada interna impermeável e apoio em L para cabeça e pescoço. Usamos só o que cada anúncio informa, copiado em 23/12/2026, e não testamos os produtos. Para entender cada critério em detalhe, veja o [guia de escolha da cama ortopédica](/blog/cama-ortopedica-para-cachorro-idoso-guia-de-escolha/).
 
 ## Como comparamos
 
@@ -45,9 +45,9 @@ Olhamos os mesmos pontos nos três anúncios. Quando o anúncio não informa, es
 
 ### O que o anúncio informa
 
-- **Anúncio:** "WESTERN HOME WH Cama ortopédica XXL para cães jumbo lavável", da marca Western Home. Vem em cinco tamanhos, de M a XXL.
-- **Medidas:** o anúncio dá as medidas em polegadas. No tamanho que estava aberto (47" × 29" × 4"), a ficha traz 119,4 × 73,7 × 10,2 cm (comprimento × largura × espessura).
-- **Espuma:** o título fala em espuma viscoelástica, e o texto fala em espuma de ovo de alta densidade. Segundo o texto, nos tamanhos XL a 3XL a espessura é de 10 cm, contra os 7,6 cm que o anúncio diz ser comuns.
+- **Anúncio:** "WESTERN HOME WH Cama ortopédica XXL para cães jumbo lavável", da marca Western Home. Vem em cinco tamanhos.
+- **Medidas:** o anúncio dá as medidas em polegadas. No tamanho selecionado na página (47" × 29" × 4"), a ficha traz 119,4 × 73,7 × 10,2 cm (comprimento × largura × espessura).
+- **Espuma:** o título fala em espuma viscoelástica, e o texto fala em espuma de ovo de alta densidade. Segundo o texto, nos tamanhos "XL-3XL" a espessura é de 10 cm, contra os 7,6 cm que o anúncio diz ser comuns.
 - **Capa:** removível, com zíper, lavável na máquina. O anúncio cita forro impermeável e capa superior impermeável.
 - **Base:** parte inferior antiderrapante.
 - **Bordas:** o anúncio não fala em borda ou encosto.
@@ -74,14 +74,14 @@ Olhamos os mesmos pontos nos três anúncios. Quando o anúncio não informa, es
 
 ## Cama 2: laterais elevadas, para apoiar a cabeça
 
-**Para quem faz sentido:** cães que costumam dormir com a cabeça apoiada ou que se sentem mais seguros com o corpo encaixado. As laterais ajudam a apoiar, mas não podem atrapalhar a entrada.
+**Para quem faz sentido:** cães que costumam dormir com a cabeça apoiada ou que se sentem mais seguros com o corpo encaixado. As laterais costumam oferecer apoio, mas podem atrapalhar a entrada.
 
 ### O que o anúncio informa
 
 - **Anúncio:** "Cama Resistente Cachorro Conforto Durabilidade Cães Pet Caminha Ortopedica", da marca Petting Is Caring.
 - **Medidas:** tamanho M, 75 × 50 × 15 cm.
 - **Material:** poliéster, com tecido felpudo.
-- **Laterais:** o anúncio fala em bordas elevadas que dão apoio para a cabeça e o corpo, mas não informa a altura delas.
+- **Laterais:** o anúncio fala em bordas elevadas que dão apoio para a cabeça e o corpo, mas não informa a altura delas (a ficha traz 15 cm de espessura no total).
 - **Espuma:** o título cita espuma, mas o anúncio não informa o tipo nem a densidade.
 - **Capa:** removível, com zíper, lavável na máquina conforme a etiqueta.
 - **Impermeável:** o anúncio cita camada interna impermeável.
@@ -151,7 +151,7 @@ Olhamos os mesmos pontos nos três anúncios. Quando o anúncio não informa, es
 | Capa removível e lavável | Sim, na máquina | Sim, na máquina conforme a etiqueta | Sim, só a capa |
 | Impermeável | Forro e capa superior | Camada interna | Camada interna, entre a capa e a espuma |
 | Base antiderrapante | Sim | Não informa | Sim, com grânulos de borracha |
-| Bordas ou apoio | Não cita | Bordas elevadas, altura não informada | Apoio em L para cabeça e pescoço (formato em L) |
+| Bordas ou apoio | Não cita | Bordas elevadas, altura não informada (15 cm de espessura no total) | Apoio em L para cabeça e pescoço, no formato em L (há também o redondo) |
 | Peso do cão | Não informa | Não informa | Até 40 kg (tamanho G) |
 | Nota e avaliações no anúncio | 4,4 (230) | 5,0 (4) | 4,6 (189) |
 
@@ -171,7 +171,7 @@ Procurando presente para o fim de ano? Veja também as ideias de [presente de fi
 
 ## Quando procurar o veterinário
 
-A cama ajuda no conforto do dia a dia, mas não trata nem substitui a avaliação de um veterinário. Procure o veterinário se o seu cão tiver dificuldade para levantar, mancar, chorar ao deitar ou ao se levantar, evitar se deitar, ficar mais rígido ao acordar, ou passar a ter escapes de xixi que antes não tinha. Para entender melhor esses sinais, veja [sinais de artrite em cachorro idoso e quando procurar o veterinário](/blog/sinais-de-artrite-em-cachorro-idoso-quando-procurar-o-vet/).
+A cama pode contribuir para o conforto do dia a dia, mas não trata nem substitui a avaliação de um veterinário. Procure o veterinário se o seu cão tiver dificuldade para levantar, mancar, chorar ao deitar ou ao se levantar, evitar se deitar, ficar mais rígido ao acordar, ou passar a ter escapes de xixi que antes não tinha. Para entender melhor esses sinais, veja [sinais de artrite em cachorro idoso e quando procurar o veterinário](/blog/sinais-de-artrite-em-cachorro-idoso-quando-procurar-o-vet/).
 
 *Este post tem links de afiliados e as informações dos produtos vêm dos anúncios, copiados em 23/12/2026. Preço, estoque e características podem mudar: confira sempre os dados atuais na página do produto.*
 
