@@ -1,12 +1,13 @@
 <!--
-Rascunho do /preparar de 22/12/2026 para o post de qua 23/12/2026 (afiliado). NÃO publicado. É um ESQUELETO: os marcadores [DADOS-Bn], [CAIXA Bn] e [TABELA] só se preenchem com o que o Mário colar dos anúncios (links do SiteStripe + título, medidas, espuma, capa, base, peso máximo).
-Slug: cama-ortopedica-para-cachorro-idoso-modelos-comparados. Título 55 caracteres, descrição 155.
-Produtos sugeridos (plano em estrategia/afiliados-camas-2026-12-23.md): B1 sem borda; B2 com encosto; B3 capa com forro impermeável.
-Links dos 3 produtos recebidos em 23/12 (B1 link.amazon/B0fdSzkjO, B2 B0hGGDpqo, B3 B03B99BoB; tag não conferida; Amazon bloqueia leitura automática, então o título e os dados do anúncio precisam ser colados pelo Mário). Foto do topo: Pexels 14236919 (horizontal 4:3, cão dormindo em cama de vime, sem pessoas). Falta: título e dados dos 3 anúncios (marcadores [NOME DO ANÚNCIO], [DADOS-Bn], [TABELA]); revisão do revisor-tecnico depois de preencher; textos do pin (social-media, após "aprovado"). Sem 3 links até hoje, o post sai com affiliate: false ou troca de lugar com "Gato com calor" de 01/01.
+Rascunho do /preparar de 22 e 23/12/2026 para o post de qua 23/12/2026 (afiliado). NÃO publicado.
+Dados preenchidos com o que o Mário colou das páginas da Amazon em 23/12/2026 (a Amazon bloqueia leitura automática). Sem preço. Frases de promessa dos anúncios NÃO repetidas ("alivia dor", "ampara as articulações", "melhora a qualidade do sono", "crivado de dor", "aliviando desconforto de cães com artrite").
+ATENÇÃO links: o Mário mandou dois links para "com encosto": B0hGGDpqo (mensagem de 23/12 cedo) e B0fZdM9Lz (junto da página colada). Usei B0fZdM9Lz, que é o da página colada (Petting Is Caring). Se o certo for o outro, trocar o href e os dados da cama 2.
+Foto do topo: Pexels 14236919 (cão dormindo em cama de vime), 50% 60%.
+Falta: revisão final do revisor-tecnico; tag dos links (Mário confere); textos do pin (social-media, após "aprovado").
 -->
 ---
 title: "Cama ortopédica para cachorro idoso: modelos comparados"
-description: "Comparamos três perfis de cama ortopédica para cachorro idoso: sem borda, com encosto e com capa impermeável, com critérios para escolher para o seu cão."
+description: "Comparamos três camas ortopédicas à venda na Amazon pelo que cada anúncio informa: medidas, espuma, capa, base e apoio. Veja como escolher para o seu cão."
 pubDate: 2026-12-23
 category: cuidados
 alsoIn: ["cachorro"]
@@ -24,35 +25,41 @@ affiliate: true
 
 ## Resposta rápida
 
-Não existe uma única cama ortopédica certa para todo cachorro idoso. O que muda a escolha é o perfil do seu cão: se ele tem dificuldade para se mover, se gosta de apoiar a cabeça ou se tem escapes de xixi. Aqui comparamos três perfis de cama, cada um com um modelo à venda na Amazon, usando os mesmos critérios. Para entender cada critério em detalhe, veja o [guia de escolha da cama ortopédica](/blog/cama-ortopedica-para-cachorro-idoso-guia-de-escolha/).
+Não existe uma única cama ortopédica certa para todo cachorro idoso. A escolha depende do tamanho do seu cão, de como ele deita e de a casa ter ou não escapes de xixi. Comparamos três camas à venda na Amazon, cada uma com um jeito diferente de resolver o conforto: um colchão plano e grosso, uma cama com laterais de apoio para a cabeça e uma cama com capa lavável, camada interna impermeável e apoio em L para cabeça e pescoço. Usamos só o que cada anúncio informa, copiado em 23/12/2026, e não testamos os produtos. Para entender cada critério em detalhe, veja o [guia de escolha da cama ortopédica](/blog/cama-ortopedica-para-cachorro-idoso-guia-de-escolha/).
 
 ## Como comparamos
 
-Olhamos para os mesmos pontos em todos os modelos, a partir das informações dos próprios anúncios:
+Olhamos os mesmos pontos nos três anúncios. Quando o anúncio não informa, escrevemos "não informa", e o que ele não diz o post também não diz.
 
-- **Espuma**: viscoelástica ou de alta densidade, e não fibra ou flocos, que costumam amassar rápido.
-- **Espessura e medidas em cm**: o cão precisa conseguir se esticar por inteiro.
-- **Capa removível e lavável**.
-- **Base antiderrapante**.
-- **Altura e bordas**: facilitam ou atrapalham a entrada e a saída.
-- **Peso do cão x medidas**: confira o peso máximo indicado e compare com o do seu cão.
+- **Espuma:** o tipo que o anúncio descreve (viscoelástica, de ovo, de alta densidade) e a espessura.
+- **Medidas em cm:** o cão precisa conseguir se esticar por inteiro.
+- **Capa removível e lavável.**
+- **Camada impermeável**, para quem tem escapes de xixi.
+- **Base antiderrapante.**
+- **Bordas ou apoio**, que podem ajudar na hora de deitar ou atrapalhar na entrada.
+- **Peso do cão indicado** no anúncio, quando existe.
 
-Não testamos os produtos: comparamos o que cada anúncio informa.
+## Cama 1: colchão plano, sem borda
 
-## Perfil 1: colchão sem borda, para cão com mobilidade reduzida
-
-**Para quem faz sentido:** cães que têm dificuldade para levantar ou subir degraus e precisam entrar e sair da cama sem esforço extra. Sem borda, não há degrau.
+**Para quem faz sentido:** cães que têm dificuldade para levantar ou para subir degraus. Sem borda, a entrada e a saída ficam no nível do chão.
 
 ### O que o anúncio informa
 
-[DADOS-B1: título, medidas, espuma, capa, base, peso máximo — colar do anúncio]
+- **Anúncio:** "WESTERN HOME WH Cama ortopédica XXL para cães jumbo lavável", da marca Western Home. Vem em cinco tamanhos, de M a XXL.
+- **Medidas:** o anúncio dá as medidas em polegadas. No tamanho que estava aberto (47" × 29" × 4"), a ficha traz 119,4 × 73,7 × 10,2 cm (comprimento × largura × espessura).
+- **Espuma:** o título fala em espuma viscoelástica, e o texto fala em espuma de ovo de alta densidade. Segundo o texto, nos tamanhos XL a 3XL a espessura é de 10 cm, contra os 7,6 cm que o anúncio diz ser comuns.
+- **Capa:** removível, com zíper, lavável na máquina. O anúncio cita forro impermeável e capa superior impermeável.
+- **Base:** parte inferior antiderrapante.
+- **Bordas:** o anúncio não fala em borda ou encosto.
+- **Peso do cão:** não informa. Indica raças grandes e extra grandes, e avisa que não é adequada para filhotes nem para cães que mastigam a cama.
+- **Nota no anúncio:** 4,4 de 5, com 230 avaliações.
 
 <aside class="affiliate-box" aria-label="Recomendação de produto patrocinada">
 <span class="badge badge-publicidade affiliate-box__badge">Publicidade</span>
 <div class="affiliate-box__content">
 <div class="affiliate-box__info">
-<p class="affiliate-box__product">[NOME DO ANÚNCIO B1 — colar o título]</p>
-<a class="btn btn-accent affiliate-box__cta" href="https://link.amazon/B0fdSzkjO" target="_blank" rel="sponsored nofollow noopener" data-affiliate="true" data-product="cama-sem-borda" data-post="cama-ortopedica-para-cachorro-idoso-modelos-comparados">Ver na Amazon</a>
+<p class="affiliate-box__product">WESTERN HOME WH Cama ortopédica XXL para cães jumbo lavável</p>
+<a class="btn btn-accent affiliate-box__cta" href="https://link.amazon/B0fdSzkjO" target="_blank" rel="sponsored nofollow noopener" data-affiliate="true" data-product="cama-colchao-western-home" data-post="cama-ortopedica-para-cachorro-idoso-modelos-comparados">Ver na Amazon</a>
 </div>
 </div>
 <p class="affiliate-box__disclosure">Este é um link de afiliado: se você comprar por ele, o Cia dos Bichinhos pode ganhar uma comissão, sem custo extra pra você. Saiba mais na nossa <a href="/disclosure/">página de disclosure</a>.</p>
@@ -60,22 +67,34 @@ Não testamos os produtos: comparamos o que cada anúncio informa.
 
 ### O que conferir antes de comprar
 
-- (3 a 5 itens genéricos: medida do cão esticado, nariz à ponta do rabo, mais margem; espessura suficiente para o cão não "afundar" nem sentir o chão; base antiderrapante; capa removível; peso máximo x peso do cão.)
+- **A espessura do tamanho que você escolher.** Ela varia entre os tamanhos, e o anúncio descreve a espuma de duas formas (viscoelástica no título, de ovo no texto).
+- **A medida do seu cão esticado**, do nariz à ponta do rabo, mais uma folga.
+- **O peso do cão**, já que o anúncio não traz um limite.
+- **Se o seu cão mastiga a cama.** O anúncio diz que não é indicada para esse caso.
 
-## Perfil 2: cama com encosto ou laterais baixas, para quem gosta de apoiar a cabeça
+## Cama 2: laterais elevadas, para apoiar a cabeça
 
-**Para quem faz sentido:** cães que costumam dormir com a cabeça apoiada ou que se sentem mais seguros com o corpo "encaixado". As laterais baixas ajudam a apoiar, mas não podem atrapalhar a entrada.
+**Para quem faz sentido:** cães que costumam dormir com a cabeça apoiada ou que se sentem mais seguros com o corpo encaixado. As laterais ajudam a apoiar, mas não podem atrapalhar a entrada.
 
 ### O que o anúncio informa
 
-[DADOS-B2: título, medidas, espuma, capa, base, peso máximo — colar do anúncio]
+- **Anúncio:** "Cama Resistente Cachorro Conforto Durabilidade Cães Pet Caminha Ortopedica", da marca Petting Is Caring.
+- **Medidas:** tamanho M, 75 × 50 × 15 cm.
+- **Material:** poliéster, com tecido felpudo.
+- **Laterais:** o anúncio fala em bordas elevadas que dão apoio para a cabeça e o corpo, mas não informa a altura delas.
+- **Espuma:** o título cita espuma, mas o anúncio não informa o tipo nem a densidade.
+- **Capa:** removível, com zíper, lavável na máquina conforme a etiqueta.
+- **Impermeável:** o anúncio cita camada interna impermeável.
+- **Base:** não informa se é antiderrapante.
+- **Peso do cão:** não informa. A recomendação de porte é pequeno, médio e grande.
+- **Nota no anúncio:** 5,0 de 5, com apenas 4 avaliações.
 
 <aside class="affiliate-box" aria-label="Recomendação de produto patrocinada">
 <span class="badge badge-publicidade affiliate-box__badge">Publicidade</span>
 <div class="affiliate-box__content">
 <div class="affiliate-box__info">
-<p class="affiliate-box__product">[NOME DO ANÚNCIO B2 — colar o título]</p>
-<a class="btn btn-accent affiliate-box__cta" href="https://link.amazon/B0hGGDpqo" target="_blank" rel="sponsored nofollow noopener" data-affiliate="true" data-product="cama-com-encosto" data-post="cama-ortopedica-para-cachorro-idoso-modelos-comparados">Ver na Amazon</a>
+<p class="affiliate-box__product">Cama Resistente Cachorro Conforto Durabilidade Cães Pet Caminha Ortopedica (Petting Is Caring)</p>
+<a class="btn btn-accent affiliate-box__cta" href="https://link.amazon/B0fZdM9Lz" target="_blank" rel="sponsored nofollow noopener" data-affiliate="true" data-product="cama-laterais-petting-is-caring" data-post="cama-ortopedica-para-cachorro-idoso-modelos-comparados">Ver na Amazon</a>
 </div>
 </div>
 <p class="affiliate-box__disclosure">Este é um link de afiliado: se você comprar por ele, o Cia dos Bichinhos pode ganhar uma comissão, sem custo extra pra você. Saiba mais na nossa <a href="/disclosure/">página de disclosure</a>.</p>
@@ -83,22 +102,33 @@ Não testamos os produtos: comparamos o que cada anúncio informa.
 
 ### O que conferir antes de comprar
 
-- (3 a 5 itens genéricos: altura do trecho de entrada, para o cão passar sem pular; se o encosto é firme ou só decorativo; medida interna útil, descontando a borda; capa lavável; peso máximo.)
+- **O tamanho.** O M tem 75 × 50 cm, então compare com o seu cão deitado, e veja se o anúncio traz outros tamanhos.
+- **A altura da borda** nas fotos e na ficha, para o cão passar sem pular.
+- **A espuma e a base antiderrapante**, que o anúncio não detalha.
+- **As poucas avaliações.** Com só quatro, vale ler com mais cuidado o que os compradores dizem.
 
-## Perfil 3: capa externa lavável com forro impermeável, para quem tem escapes de xixi
+## Cama 3: capa lavável, camada interna impermeável e apoio em L
 
 **Para quem faz sentido:** cães idosos que às vezes têm escapes de xixi e tutores que querem lavar a capa com frequência. Se os escapes são novos, veja a seção do veterinário mais abaixo.
 
 ### O que o anúncio informa
 
-[DADOS-B3: título, medidas, espuma, capa, base, peso máximo — colar do anúncio]
+- **Anúncio:** "Cama Ortopédica para Cachorros Grandes 90x70 Capa Removível e Lavável | Espuma de Ovo, Camada Interna Impermeável, Base Antiderrapante, Veludo Macio", da marca Looxopet.
+- **Medidas:** tamanho G, 90 × 70 cm, com 14 cm de espessura no nome do tamanho e 16 cm na ficha técnica. Há também o GG, de 106 × 76 × 18 cm.
+- **Formato:** o anúncio mostra o formato em L, com apoio macio para a cabeça e o pescoço e sem grades laterais, e o redondo.
+- **Espuma:** espuma de ovo. O anúncio avisa que, depois de abrir a embalagem, é preciso aguardar de 48 a 72 horas para a espuma voltar ao formato.
+- **Capa:** removível, com zíper. O anúncio diz para lavar apenas a capa.
+- **Impermeável:** camada interna impermeável, entre a capa e a espuma.
+- **Base:** grânulos de borracha antiderrapantes na base impermeável.
+- **Peso do cão:** no tamanho G, o anúncio indica cães de até 40 kg e com menos de 90 cm de comprimento.
+- **Nota no anúncio:** 4,6 de 5, com 189 avaliações.
 
 <aside class="affiliate-box" aria-label="Recomendação de produto patrocinada">
 <span class="badge badge-publicidade affiliate-box__badge">Publicidade</span>
 <div class="affiliate-box__content">
 <div class="affiliate-box__info">
-<p class="affiliate-box__product">[NOME DO ANÚNCIO B3 — colar o título]</p>
-<a class="btn btn-accent affiliate-box__cta" href="https://link.amazon/B03B99BoB" target="_blank" rel="sponsored nofollow noopener" data-affiliate="true" data-product="cama-capa-impermeavel" data-post="cama-ortopedica-para-cachorro-idoso-modelos-comparados">Ver na Amazon</a>
+<p class="affiliate-box__product">Cama Ortopédica para Cachorros Grandes 90x70 Capa Removível e Lavável (Looxopet)</p>
+<a class="btn btn-accent affiliate-box__cta" href="https://link.amazon/B03B99BoB" target="_blank" rel="sponsored nofollow noopener" data-affiliate="true" data-product="cama-looxopet-90x70" data-post="cama-ortopedica-para-cachorro-idoso-modelos-comparados">Ver na Amazon</a>
 </div>
 </div>
 <p class="affiliate-box__disclosure">Este é um link de afiliado: se você comprar por ele, o Cia dos Bichinhos pode ganhar uma comissão, sem custo extra pra você. Saiba mais na nossa <a href="/disclosure/">página de disclosure</a>.</p>
@@ -106,32 +136,45 @@ Não testamos os produtos: comparamos o que cada anúncio informa.
 
 ### O que conferir antes de comprar
 
-- (3 a 5 itens genéricos: se o forro impermeável cobre a espuma por inteiro; se a capa externa sai inteira para lavar; secagem da capa; se a impermeabilização deixa o tecido barulhento ou quente; peso máximo.)
+- **O formato e o tamanho que você está comprando:** o anúncio tem as opções em L e redonda, e dois tamanhos.
+- **A espessura**, que o anúncio informa de duas formas (14 e 16 cm). Veja qual vale para o tamanho escolhido.
+- **O tempo de a espuma voltar ao formato**, de 48 a 72 horas depois de abrir a embalagem.
+- **Lavar só a capa**, e não a espuma.
 
 ## Lado a lado
 
-| | Perfil 1: sem borda | Perfil 2: com encosto | Perfil 3: forro impermeável |
+| | Cama 1: colchão plano | Cama 2: laterais elevadas | Cama 3: apoio em L |
 |---|---|---|---|
-| Espuma | [TABELA: preencher do anúncio] | [TABELA: preencher do anúncio] | [TABELA: preencher do anúncio] |
-| Medidas e espessura (cm) | [TABELA: preencher do anúncio] | [TABELA: preencher do anúncio] | [TABELA: preencher do anúncio] |
-| Capa removível e lavável | [TABELA: preencher do anúncio] | [TABELA: preencher do anúncio] | [TABELA: preencher do anúncio] |
-| Base antiderrapante | [TABELA: preencher do anúncio] | [TABELA: preencher do anúncio] | [TABELA: preencher do anúncio] |
-| Altura e bordas | [TABELA: preencher do anúncio] | [TABELA: preencher do anúncio] | [TABELA: preencher do anúncio] |
-| Peso máximo indicado | [TABELA: preencher do anúncio] | [TABELA: preencher do anúncio] | [TABELA: preencher do anúncio] |
+| Marca | Western Home | Petting Is Caring | Looxopet |
+| Espuma | Viscoelástica no título; de ovo de alta densidade no texto | Tipo não informado | De ovo |
+| Medidas (C × L × espessura) | 119,4 × 73,7 × 10,2 cm (um dos cinco tamanhos) | 75 × 50 × 15 cm (tamanho M) | 90 × 70 × 14 a 16 cm (tamanho G); há o GG |
+| Capa removível e lavável | Sim, na máquina | Sim, na máquina conforme a etiqueta | Sim, só a capa |
+| Impermeável | Forro e capa superior | Camada interna | Camada interna, entre a capa e a espuma |
+| Base antiderrapante | Sim | Não informa | Sim, com grânulos de borracha |
+| Bordas ou apoio | Não cita | Bordas elevadas, altura não informada | Apoio em L para cabeça e pescoço (formato em L) |
+| Peso do cão | Não informa | Não informa | Até 40 kg (tamanho G) |
+| Nota e avaliações no anúncio | 4,4 (230) | 5,0 (4) | 4,6 (189) |
 
-Os dados vêm dos anúncios e podem mudar com atualização do produto. Confira as medidas e o material na página da Amazon antes de comprar.
+Os dados vêm dos anúncios, copiados em 23/12/2026, e podem mudar com atualização do produto. Confira as medidas e o material na página da Amazon antes de comprar.
 
 ## Qual escolher?
 
-- **Seu cão tem dificuldade para levantar ou evita degraus?** O perfil sem borda costuma fazer mais sentido, porque a entrada e a saída ficam no nível do chão.
-- **Ele dorme com a cabeça apoiada e gosta de se encaixar?** O perfil com encosto ou laterais baixas pode agradar mais, desde que a entrada continue fácil.
-- **Ele tem escapes de xixi?** O perfil com capa lavável e forro impermeável facilita a rotina de limpeza.
-- Em qualquer caso, meça o cão esticado e confira o peso máximo do anúncio. Para ajustar o resto da casa, veja [casa adaptada para cachorro idoso](/blog/casa-adaptada-para-cachorro-idoso-piso-escada-sofa-e-cama/).
+Não há uma cama "certa" para todos. O que muda a escolha:
 
-Procurando presente para o fim de ano? Veja também as ideias de [presente de fim de ano para pet idoso](/blog/presente-de-fim-de-ano-para-pet-idoso/).
+- **Seu cão tem dificuldade para levantar ou evita degraus?** Um colchão plano, como o da Cama 1, mantém a entrada no nível do chão. Confira a espessura do tamanho que você escolher.
+- **Ele gosta de apoiar a cabeça?** A Cama 2 tem bordas elevadas e a Cama 3 tem apoio em L. Nenhum dos anúncios informa a altura desse apoio, então olhe as fotos e as medidas.
+- **Ele tem escapes de xixi?** Os três anúncios citam impermeabilização, e a diferença está em onde ela fica: forro e capa superior na Cama 1, camada interna nas Camas 2 e 3. Lembre que só a capa vai para a máquina.
+- **O peso importa.** Só o anúncio da Cama 3 dá um limite (40 kg no tamanho G). Nos outros, compare as medidas e o porte indicado com o seu cão.
+- Em qualquer caso, meça o cão esticado. Para ajustar o resto da casa, veja [casa adaptada para cachorro idoso](/blog/casa-adaptada-para-cachorro-idoso-piso-escada-sofa-e-cama/).
+
+Procurando presente para o fim de ano? Veja também as ideias de [presente de fim de ano para cão e gato idoso](/blog/presente-de-fim-de-ano-para-pet-idoso/).
 
 ## Quando procurar o veterinário
 
-A cama ajuda no conforto do dia a dia, mas não trata nem substitui avaliação profissional. Procure o veterinário se o seu cão tiver dificuldade para levantar, mancar, chorar ao deitar ou ao se levantar, evitar se deitar, ficar mais rígido ao acordar, ou passar a ter escapes de xixi que antes não tinha. Para entender melhor esses sinais, veja [sinais de artrite em cachorro idoso e quando procurar o veterinário](/blog/sinais-de-artrite-em-cachorro-idoso-quando-procurar-o-vet/).
+A cama ajuda no conforto do dia a dia, mas não trata nem substitui a avaliação de um veterinário. Procure o veterinário se o seu cão tiver dificuldade para levantar, mancar, chorar ao deitar ou ao se levantar, evitar se deitar, ficar mais rígido ao acordar, ou passar a ter escapes de xixi que antes não tinha. Para entender melhor esses sinais, veja [sinais de artrite em cachorro idoso e quando procurar o veterinário](/blog/sinais-de-artrite-em-cachorro-idoso-quando-procurar-o-vet/).
 
-Este post tem links de afiliados e as informações dos produtos vêm dos anúncios, que podem mudar. Confira sempre os dados atuais na página do produto.
+*Este post tem links de afiliados e as informações dos produtos vêm dos anúncios, copiados em 23/12/2026. Preço, estoque e características podem mudar: confira sempre os dados atuais na página do produto.*
+
+---
+
+*Este artigo é informativo e não substitui a avaliação de um médico-veterinário. Na dúvida sobre o estado de saúde do seu pet, procure atendimento profissional.*
