@@ -62,6 +62,8 @@ Na hora de escolher uma cama ortopédica, alguns pontos fazem diferença real no
 - Troque a cama quando notar que a espuma perdeu a forma, ficou muito fina ou não volta ao formato original depois que o cão se levanta.
 - Combine a cama adequada com outros cuidados do dia a dia, como superfícies antiderrapantes pela casa e rotina de exercícios leves recomendada para a idade do cão.
 
+Quer ver modelos à venda lado a lado? Veja o [comparativo de camas ortopédicas para cachorro idoso](/blog/cama-ortopedica-para-cachorro-idoso-modelos-comparados/).
+
 ## Quando procurar o veterinário
 
 Uma cama ortopédica pode ajudar bastante no conforto do dia a dia, mas não substitui avaliação profissional. Se o cão demonstrar dificuldade persistente para se levantar, claudicação, resistência a subir escadas ou mudanças bruscas de comportamento relacionadas à dor, vale buscar orientação veterinária para investigar a causa. Para entender melhor os sinais de desconforto articular em cães mais velhos, vale a leitura deste [guia sobre sinais de artrite em cachorro idoso e quando procurar o veterinário](/blog/sinais-de-artrite-em-cachorro-idoso-quando-procurar-o-vet/).

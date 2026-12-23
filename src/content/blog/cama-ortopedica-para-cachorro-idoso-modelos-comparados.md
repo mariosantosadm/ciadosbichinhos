@@ -1,10 +1,3 @@
-<!--
-Rascunho do /preparar de 22 e 23/12/2026 para o post de qua 23/12/2026 (afiliado). NÃO publicado.
-Dados preenchidos com o que o Mário colou das páginas da Amazon em 23/12/2026 (a Amazon bloqueia leitura automática). Sem preço. Frases de promessa dos anúncios NÃO repetidas ("alivia dor", "ampara as articulações", "melhora a qualidade do sono", "crivado de dor", "aliviando desconforto de cães com artrite").
-Link da cama 2 confirmado pelo Mário em 23/12: B0fZdM9Lz (Petting Is Caring).
-Foto do topo: Pexels 14236919 (cão dormindo em cama de vime), 50% 60%.
-Falta: revisão final do revisor-tecnico; tag dos links (Mário confere); textos do pin (social-media, após "aprovado").
--->
 ---
 title: "Cama ortopédica para cachorro idoso: modelos comparados"
 description: "Comparamos três camas ortopédicas à venda na Amazon pelo que cada anúncio informa: medidas, espuma, capa, base e apoio. Veja como escolher para o seu cão."
@@ -19,6 +12,10 @@ heroImageAlt: "Cão de pelo caramelo e branco dormindo enrolado numa cama de vim
 heroImagePosition: "50% 60%"
 pinBoard: cuidados-e-higiene
 affiliate: true
+pinTitle: "Cama ortopédica para cão idoso"
+pinSubtitle: "3 modelos comparados pelo anúncio"
+pinterestTitle: "Cama ortopédica para cachorro idoso: 3 modelos comparados lado a lado"
+pinterestDescription: "Comparamos três camas ortopédicas à venda na Amazon pelo que cada anúncio informa: medidas, espuma, capa lavável, camada impermeável, base e apoio para a cabeça. Veja o que conferir para o seu cão idoso, sem testar nem prometer resultado. Publicidade: este post tem links de afiliados."
 ---
 
 > **Publicidade:** este artigo tem links de afiliados. Se você comprar por eles, o Cia dos Bichinhos pode receber uma comissão, sem custo adicional pra você. Como associados Amazon, ganhamos com compras qualificadas.
