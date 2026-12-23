@@ -1,7 +1,7 @@
 <!--
 Rascunho do /preparar de 22 e 23/12/2026 para o post de qua 23/12/2026 (afiliado). NÃO publicado.
 Dados preenchidos com o que o Mário colou das páginas da Amazon em 23/12/2026 (a Amazon bloqueia leitura automática). Sem preço. Frases de promessa dos anúncios NÃO repetidas ("alivia dor", "ampara as articulações", "melhora a qualidade do sono", "crivado de dor", "aliviando desconforto de cães com artrite").
-ATENÇÃO links: o Mário mandou dois links para "com encosto": B0hGGDpqo (mensagem de 23/12 cedo) e B0fZdM9Lz (junto da página colada). Usei B0fZdM9Lz, que é o da página colada (Petting Is Caring). Se o certo for o outro, trocar o href e os dados da cama 2.
+Link da cama 2 confirmado pelo Mário em 23/12: B0fZdM9Lz (Petting Is Caring).
 Foto do topo: Pexels 14236919 (cão dormindo em cama de vime), 50% 60%.
 Falta: revisão final do revisor-tecnico; tag dos links (Mário confere); textos do pin (social-media, após "aprovado").
 -->
