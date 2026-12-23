@@ -2,7 +2,7 @@
 Rascunho do /preparar de 22/12/2026 para o post de qua 23/12/2026 (afiliado). NÃO publicado. É um ESQUELETO: os marcadores [DADOS-Bn], [CAIXA Bn] e [TABELA] só se preenchem com o que o Mário colar dos anúncios (links do SiteStripe + título, medidas, espuma, capa, base, peso máximo).
 Slug: cama-ortopedica-para-cachorro-idoso-modelos-comparados. Título 55 caracteres, descrição 155.
 Produtos sugeridos (plano em estrategia/afiliados-camas-2026-12-23.md): B1 sem borda; B2 com encosto; B3 capa com forro impermeável.
-Falta: 3 links + dados dos anúncios; foto (horizontal, sem pessoas identificáveis); revisão do revisor-tecnico depois de preencher; textos do pin (social-media, após "aprovado"). Sem 3 links até hoje, o post sai com affiliate: false ou troca de lugar com "Gato com calor" de 01/01.
+Links dos 3 produtos recebidos em 23/12 (B1 link.amazon/B0fdSzkjO, B2 B0hGGDpqo, B3 B03B99BoB; tag não conferida; Amazon bloqueia leitura automática, então o título e os dados do anúncio precisam ser colados pelo Mário). Foto do topo: Pexels 14236919 (horizontal 4:3, cão dormindo em cama de vime, sem pessoas). Falta: título e dados dos 3 anúncios (marcadores [NOME DO ANÚNCIO], [DADOS-Bn], [TABELA]); revisão do revisor-tecnico depois de preencher; textos do pin (social-media, após "aprovado"). Sem 3 links até hoje, o post sai com affiliate: false ou troca de lugar com "Gato com calor" de 01/01.
 -->
 ---
 title: "Cama ortopédica para cachorro idoso: modelos comparados"
@@ -13,8 +13,9 @@ alsoIn: ["cachorro"]
 species: cachorro
 pilar: dormir
 tags: ["cama ortopédica", "cachorro idoso", "cama para cachorro idoso", "conforto", "comparativo"]
-heroImage: ""
-heroImageAlt: ""
+heroImage: "https://images.pexels.com/photos/14236919/pexels-photo-14236919.jpeg"
+heroImageAlt: "Cão de pelo caramelo e branco dormindo enrolado numa cama de vime com almofada felpuda cinza, num canto da sala com um armário claro e uma estrela pendurada"
+heroImagePosition: "50% 60%"
 pinBoard: cuidados-e-higiene
 affiliate: true
 ---
@@ -46,7 +47,16 @@ Não testamos os produtos: comparamos o que cada anúncio informa.
 
 [DADOS-B1: título, medidas, espuma, capa, base, peso máximo — colar do anúncio]
 
-[CAIXA B1]
+<aside class="affiliate-box" aria-label="Recomendação de produto patrocinada">
+<span class="badge badge-publicidade affiliate-box__badge">Publicidade</span>
+<div class="affiliate-box__content">
+<div class="affiliate-box__info">
+<p class="affiliate-box__product">[NOME DO ANÚNCIO B1 — colar o título]</p>
+<a class="btn btn-accent affiliate-box__cta" href="https://link.amazon/B0fdSzkjO" target="_blank" rel="sponsored nofollow noopener" data-affiliate="true" data-product="cama-sem-borda" data-post="cama-ortopedica-para-cachorro-idoso-modelos-comparados">Ver na Amazon</a>
+</div>
+</div>
+<p class="affiliate-box__disclosure">Este é um link de afiliado: se você comprar por ele, o Cia dos Bichinhos pode ganhar uma comissão, sem custo extra pra você. Saiba mais na nossa <a href="/disclosure/">página de disclosure</a>.</p>
+</aside>
 
 ### O que conferir antes de comprar
 
@@ -60,7 +70,16 @@ Não testamos os produtos: comparamos o que cada anúncio informa.
 
 [DADOS-B2: título, medidas, espuma, capa, base, peso máximo — colar do anúncio]
 
-[CAIXA B2]
+<aside class="affiliate-box" aria-label="Recomendação de produto patrocinada">
+<span class="badge badge-publicidade affiliate-box__badge">Publicidade</span>
+<div class="affiliate-box__content">
+<div class="affiliate-box__info">
+<p class="affiliate-box__product">[NOME DO ANÚNCIO B2 — colar o título]</p>
+<a class="btn btn-accent affiliate-box__cta" href="https://link.amazon/B0hGGDpqo" target="_blank" rel="sponsored nofollow noopener" data-affiliate="true" data-product="cama-com-encosto" data-post="cama-ortopedica-para-cachorro-idoso-modelos-comparados">Ver na Amazon</a>
+</div>
+</div>
+<p class="affiliate-box__disclosure">Este é um link de afiliado: se você comprar por ele, o Cia dos Bichinhos pode ganhar uma comissão, sem custo extra pra você. Saiba mais na nossa <a href="/disclosure/">página de disclosure</a>.</p>
+</aside>
 
 ### O que conferir antes de comprar
 
@@ -74,7 +93,16 @@ Não testamos os produtos: comparamos o que cada anúncio informa.
 
 [DADOS-B3: título, medidas, espuma, capa, base, peso máximo — colar do anúncio]
 
-[CAIXA B3]
+<aside class="affiliate-box" aria-label="Recomendação de produto patrocinada">
+<span class="badge badge-publicidade affiliate-box__badge">Publicidade</span>
+<div class="affiliate-box__content">
+<div class="affiliate-box__info">
+<p class="affiliate-box__product">[NOME DO ANÚNCIO B3 — colar o título]</p>
+<a class="btn btn-accent affiliate-box__cta" href="https://link.amazon/B03B99BoB" target="_blank" rel="sponsored nofollow noopener" data-affiliate="true" data-product="cama-capa-impermeavel" data-post="cama-ortopedica-para-cachorro-idoso-modelos-comparados">Ver na Amazon</a>
+</div>
+</div>
+<p class="affiliate-box__disclosure">Este é um link de afiliado: se você comprar por ele, o Cia dos Bichinhos pode ganhar uma comissão, sem custo extra pra você. Saiba mais na nossa <a href="/disclosure/">página de disclosure</a>.</p>
+</aside>
 
 ### O que conferir antes de comprar
 
