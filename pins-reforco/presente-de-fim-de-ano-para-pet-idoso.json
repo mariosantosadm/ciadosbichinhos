@@ -1,0 +1,16 @@
+[
+  {
+    "id": "r1",
+    "title": "Presente para gato idoso",
+    "subtitle": "Água fácil, caixa de areia baixa e um cantinho quente",
+    "image": "https://images.pexels.com/photos/9881128/pexels-photo-9881128.jpeg",
+    "position": "85% 50%"
+  },
+  {
+    "id": "r2",
+    "title": "Presente que não cansa o cão idoso",
+    "subtitle": "Tapete de farejar, de lamber e conforto",
+    "image": "https://images.pexels.com/photos/27176691/pexels-photo-27176691.jpeg",
+    "position": "5% 50%"
+  }
+]
