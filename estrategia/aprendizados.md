@@ -1,6 +1,6 @@
 # Aprendizados do time (memória)
 
-> Decisões e correções do Mário que não estão no `CLAUDE.md` nem em `estrategia/base.md`. Formato: `- AAAA-MM-DD — decisão — regra prática`. Decisão substituída sai da lista. Enxugado em 06/12/2026; atualizado em 19/12/2026.
+> Decisões e correções do Mário que não estão no `CLAUDE.md` nem em `estrategia/base.md`. Formato: `- AAAA-MM-DD — decisão — regra prática`. Decisão substituída sai da lista. Enxugado em 06/12/2026; atualizado em 26/12/2026.
 
 ## Pauta
 - 2026-12-06 — Novo posicionamento aprovado em 06/12/2026 (ver `estrategia/base.md`) — pilares e pesos valem para janeiro e para as reservas. O calendário de dezembro fica como está.
@@ -14,6 +14,9 @@
 - 2026-12-06 — Post informativo não vira post de afiliado: cria-se o comparativo à parte (ex.: cama ortopédica) e linka-se.
 - 2026-12-18 — Cria: a seção de prevenção ficou só nas rotas de fuga para não canibalizar o post de 28/12 (medo de fogos) — o `revisor-tecnico` checa canibalização entre pautas próximas e o post corta o trecho que é tema do outro.
 
+- 2026-12-24 — Erro de calendário: a ceia é dia 24/12 e o post sairia em 25/12; o ângulo virou "sobras da ceia" — antes de entregar a pauta, conferir se a data de publicação ainda faz sentido para o ângulo (ceia, Natal, Réveillon).
+- 2026-12-2x — Link da série de serviços gratuitos e 5 links internos aprovados — usar só os aprovados; link interno novo precisa de "aprovado".
+
 ## Texto
 - 2026-11 — Além de dose e diagnóstico, nada de calmante, floral, feromônio ou "induzir vômito em casa".
 - 2026-12-02 — Categoria "cuidados" para tema que vale para mais de uma espécie.
@@ -26,7 +29,8 @@
 - 2026-12-03 — Foto da Agência Brasília pode ser usada com crédito do fotógrafo — preencher `heroImageCredit`, que aparece no post e no pin.
 - 2026-12-02 — Pins automáticos pelos 4 feeds RSS (um por pasta) — não criar pin manual, porque duplica. O `social-media` preenche `pinterestTitle`, `pinterestDescription` e `pinBoard` antes do commit. Pin manual ("Salvar do URL") só como plano B, se um feed falhar. Posts até 02/12 ficam fora dos feeds (já pinados à mão).
 - 2026-12-03 — O título do Rich Pin vem do `og:title` sem o sufixo " | Cia dos Bichinhos" — não reintroduzir o sufixo.
-- 2026-12-06 — Pin de reforço permitido com arte e texto novos, sem duplicar pin existente. Post local continua saindo pelo feed do Pinterest.
+- 2026-12-06 / 12-23 — Pin de reforço: arte e texto novos, sem duplicar; o Mário agenda à mão no Pinterest (r1 gato 23/12, r2 cão 27/12) — o `social-media` entrega arte, título, descrição e texto alternativo, sem agendar por conta própria. Post local continua pelo feed.
+- 2026-12-2x — Fotos horizontais, sem rosto identificável em foco.
 
 ## Local
 - 2026-12-13 — Padrão de verificação: o Claude lê as páginas oficiais e monta a lista; o Mário confirma rodando no Chrome um prompt que devolve a tabela item | trecho | data "Atualizado em" — o que a tabela marca "não consta" não vai ao ar como fato.
@@ -42,7 +46,9 @@
 ## Afiliado
 - 2026-11 — Sem link do Mário até a véspera, o post sai com `affiliate: false` ou muda de data.
 - 2026-12-03 — Aviso da Amazon: 3 compras qualificadas em ~90 dias — priorizar compra com intenção clara nas datas fortes (Natal) e links internos dos posts com tráfego para os de afiliado.
-- 2026-12-12 — Pendente: links do presente de Natal até 20/12 e da cama ortopédica até 22/12 — sem link nessas datas, vale a regra da véspera.
+- 2026-12-12 / 12-23 — (substituído: links entregues) Presente e cama ortopédica saíram com links do Mário; comparativo de camas aprovado em 23/12 sem alterações — dados só do anúncio, sem promessa de saúde.
+- 2026-12-2x — Presente para pet idoso: tema trocado de Natal para fim de ano (produto pode chegar depois do Natal); o Mário aprova caixas de produto sem foto (só nome + botão) — não exigir imagem de produto.
+- 2026-12-2x — Só o Mário fornece links e dados de produto; a Amazon bloqueia leitura automática e ele cola o texto da página — nunca buscar nem inventar dado de produto.
 
 ## Processo e dados
 - 2026-12-07 — Rascunho do `/preparar` (redator + revisor) aprovado sem mudanças — manter esse fluxo nos dias de preparação.
