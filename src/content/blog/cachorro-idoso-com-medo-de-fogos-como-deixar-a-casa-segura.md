@@ -1,14 +1,3 @@
-<!--
-Revisão 28/12 aplicada (bronca 'costuma piorar', 'veterinário é quem pode avaliar', busca de fuga remetida ao Cria). Falta: foto (heroImage/heroImageAlt), aprovado do Mário, textos do pin (social-media).
-RASCUNHO (nao publicar). Falta:
-- heroImage e heroImageAlt: Mario envia a foto (horizontal, sem rosto identificavel em foco).
-- Aprovacao do Mario para texto e para os links internos novos (5 linkados).
-- Revisao do revisor-tecnico (checar canibalizacao com Cria, viagem e post de 30/12).
-- pinTitle/pinSubtitle sao sugestao; social-media confirma apos o "aprovado".
-- pinBoard escolhido: saude-e-seguranca (tema e casa segura/prevencao, nao comportamento).
-- Nao linkar o post de 30/12 (fogos no DF) antes de ele existir.
-- Antes do commit: astro check, build, preview, link do pin.
--->
 ---
 title: "Cachorro idoso com medo de fogos: como deixar a casa segura"
 description: "Cachorro idoso com medo de fogos: veja o que fazer antes, durante e depois, com cuidados extras para quem ouve pouco, anda pouco ou enxerga pouco."
@@ -17,12 +6,15 @@ category: cachorro
 species: cachorro
 pilar: cuidar
 tags: ["cachorro idoso", "medo de fogos", "réveillon", "casa segura", "rotina", "bem-estar"]
-heroImage: ""
-heroImageAlt: ""
+heroImage: "https://images.pexels.com/photos/33576658/pexels-photo-33576658.jpeg"
+heroImageAlt: "Cão de pelagem preta e caramelo deitado na grama seca ao sol, com a pata sobre o focinho e os olhos"
+heroImagePosition: "50% 50%"
 pinTitle: "Cachorro idoso com medo de fogos"
 pinSubtitle: "Checklist para deixar a casa segura"
 pinBoard: saude-e-seguranca
 affiliate: false
+pinterestTitle: "Cachorro idoso com medo de fogos: como deixar a casa segura antes da virada"
+pinterestDescription: "Veja o que preparar antes, durante e depois dos fogos para um cachorro idoso: refúgio fácil de alcançar, portas e portões fechados, cortinas puxadas e rotina mantida. Há cuidados extras para quem ouve, enxerga ou anda pouco. Se o medo for forte ou novo, converse com o veterinário com antecedência."
 ---
 
 ## Resposta rápida
