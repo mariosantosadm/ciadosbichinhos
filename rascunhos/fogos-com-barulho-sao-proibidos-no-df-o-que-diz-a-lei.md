@@ -40,7 +40,7 @@ Só que, no SINJ-DF, a Lei 7.870 aparece como "suspensa liminarmente" pelas ADIs
 
 ## O limite de 100 decibéis
 
-O Decreto 44.189/2023 traz o critério de estampido "que ultrapasse cem decibéis à distância de cem metros de sua deflagração". Ele consta no SINJ como "Sem Revogação Expressa". Na prática, medir isso costuma ser difícil para o tutor, sem equipamento específico.
+O Decreto 44.189/2023 traz o critério de estampido "que ultrapasse cem decibéis à distância de cem metros de sua deflagração". Ele consta no SINJ como "Sem Revogação Expressa", mas não conseguimos confirmar se esse critério depende de a Lei 6.647 estar valendo. Na prática, medir isso costuma ser difícil para o tutor, sem equipamento específico.
 
 ## Multa e fiscalização, se a 6.647 valer
 
