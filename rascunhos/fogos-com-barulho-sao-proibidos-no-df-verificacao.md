@@ -59,3 +59,13 @@ Se algo não constar, escreva "não consta". Não interprete nem complete.
 
 ## Decisão para o Mário
 Se o item 1 continuar ambíguo, o post pode sair no formato "lei vigente segundo a Sepan, lei nova suspensa, não afirmamos qual prevalece" (como em 01/12), ou entra a reserva. Os itens 2, 3 e 4 só entram como fato com a confirmação dele.
+
+
+## Resultado da conferência do Mário (Claude in Chrome, 30/12/2026) — fonte oficial
+- Lei 6.647/2020 (SINJ): "Sem Revogação Expressa" e, na mesma página, "Revogado(a) pelo(a) Lei 7870/2026". Art. 1º: proíbe fogos, "exceto os que produzem efeitos visuais sem estampido ou barulho de baixa intensidade". Art. 3º: multa de R$ 2.500,00, dobrada na reincidência.
+- Lei 7.870/2026 (SINJ): "Suspenso(a) liminarmente" pelas ADIs 0730828-58.2026 e 0725974-21.2026, em 13/07/2026. Alcance da suspensão: não consta (registro da ADI em manutenção). Art. 194, XVIII revoga a 6.647. Art. 161, XCVII traz exceção semelhante. Art. 195: vigência 180 dias após a publicação (DODF de 11/05/2026).
+- Portaria Conjunta SSP/IBRAM 4/2023: "Sem Revogação Expressa". Art. 24: Brasília Ambiental fiscaliza a 6.647 e aplica a multa. Art. 25: queima, soltura ou manuseio com estampido; multa, apreensão e cassação de alvará.
+- Decreto 44.189/2023: "cem decibéis à distância de cem metros"; "Sem Revogação Expressa".
+- Sepan/Agência Brasília (atualizada em 26/10/2026): "As denúncias de irregularidades podem ser feitas pelo telefone 197".
+- PCDF, página do 197: serve para "denunciar foragidos da justiça e crimes que já ocorreram", com opção de maus-tratos a animais; fogos: não consta.
+- Data da verificação para o post: 30/12/2026. Formato decidido: lei vigente segundo a Sepan, lei nova suspensa, sem afirmar qual prevalece.
