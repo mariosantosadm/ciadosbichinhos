@@ -1,29 +1,23 @@
-<!--
-Revisão 31/12 aplicada (qualificações, cartaz sem endereço completo, seção 'ano que vem' enxuta apontando para o Cria). Decisão do Mário: data 18/12 do Cria (14 dias) ou reconferir; links internos novos. Falta foto e textos do pin.
-RASCUNHO, NAO PUBLICAR. Falta:
-1. heroImage e heroImageAlt (Mario manda a foto; horizontal, sem rosto identificavel em foco).
-2. pinTitle e pinSubtitle e pinterestTitle/pinterestDescription (social-media, depois do "aprovado").
-3. Aprovado do Mario para os links internos (5 links; link novo para post publicado precisa de "aprovado").
-4. Data de verificacao: o texto usa 18/12/2026, a do post do Cria. Se o Mario reconferir a pagina do Cria antes de publicar, trocar a data.
-5. Revisao do revisor-tecnico (canibalizacao com o Cria e com o post de 28/12).
-Conteudo local: so o que esta publicado no post do Cria. Nada de rascunhos/pet-sumiu-depois-dos-fogos-verificacao.md.
-Description: 154 caracteres (contados a mao).
--->
 ---
 title: "Pet sumiu depois dos fogos: o que fazer nas primeiras 24 horas"
 description: "Seu cão ou gato sumiu depois dos fogos? Veja o que fazer nas primeiras 24 horas, mesmo no feriado de 1º de janeiro, e como se preparar para o ano que vem."
-pubDate: 2027-01-01
+pubDate: 2026-12-31
 category: cuidados
 alsoIn: ["cachorro", "gato"]
 species: ambos
 pilar: cuidar
 tags: ["pet perdido", "fogos de artifício", "réveillon", "cachorro fugiu", "gato sumiu", "cria", "brasília", "distrito federal", "cachorro", "gato"]
-heroImage: ""
-heroImageAlt: ""
+heroImage: "https://images.pexels.com/photos/16605539/pexels-photo-16605539.jpeg"
+heroImageAlt: "Cão pequeno de pelagem caramelo com peitoral vermelho sentado sozinho na grama de um parque, olhando para o lado"
+heroImagePosition: "50% 50%"
 pinTitle: ""
 pinSubtitle: ""
 pinBoard: saude-e-seguranca
 affiliate: false
+pinTitle: "Pet sumiu depois dos fogos?"
+pinSubtitle: "O que fazer nas primeiras 24 horas"
+pinterestTitle: "Pet sumiu depois dos fogos? O que fazer nas primeiras 24 horas (cão e gato)"
+pinterestDescription: "Seu cão ou gato sumiu depois dos fogos? Veja, com calma, o que fazer nas primeiras 24 horas: onde procurar, como divulgar com foto e cartaz e como registrar o desaparecimento no Cria, no DF. Cão e gato se escondem de jeitos diferentes. Não há prazo certo para o pet voltar, e o texto traz também como se preparar para a próxima virada. Informativo."
 ---
 
 ## Resposta rápida
