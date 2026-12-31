@@ -10,8 +10,6 @@ tags: ["pet perdido", "fogos de artifício", "réveillon", "cachorro fugiu", "ga
 heroImage: "https://images.pexels.com/photos/16605539/pexels-photo-16605539.jpeg"
 heroImageAlt: "Cão pequeno de pelagem caramelo com peitoral vermelho sentado sozinho na grama de um parque, olhando para o lado"
 heroImagePosition: "50% 50%"
-pinTitle: ""
-pinSubtitle: ""
 pinBoard: saude-e-seguranca
 affiliate: false
 pinTitle: "Pet sumiu depois dos fogos?"
